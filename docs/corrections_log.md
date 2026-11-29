@@ -45,3 +45,5 @@ Caveat: this chat was compacted at least once. Corrections from before the compa
 | 37 | Writing style (your preferences) | No dashes, active voice, certainty tags, skeptical, no fluff | Section 1.2 |
 
 Any correction you gave in earlier chats or before the compaction that isn't listed here: UNKNOWN.
+
+| 38 | Saturday ask switched to the weekly email on 11/29 | "Go back to offering the Free Low Back Guide. That's a better offer than a free email" | Saturday Quick Cues outro: FREE LOW BACK GUIDE / COMMENT BACK. Production Queue col X updated for W03 to W15 Saturdays (W08 stays Shoulder). No feed post asks for the email; the email story and newsletter signup line stay |
