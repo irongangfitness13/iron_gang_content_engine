@@ -1,0 +1,8 @@
+.env
+*.env
+secrets/
+*.mp4
+*.mov
+*.jpg
+*.png
+__pycache__/
