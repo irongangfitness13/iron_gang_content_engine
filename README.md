@@ -7,11 +7,16 @@ Prompts, rules and scripts for the Iron Gang Fitness social media engine. The en
 - `snapshots/2026-11-29/` Baseline copy of the five live scheduled task prompts as of 11/29/2026. Reference only; nothing reads these at run time.
 - `docs/handoff_2026-11-29.md` Full handoff from the claude.ai chat that built the engine: brand book snapshot, voice skill, corrections log, state, weak spots.
 
-Coming next:
+- `rules/` Shared rules every run reads: hard rules, sources, coaching guardrails, consent and health, myths, feed wording sources, guides and CTAs, email list, gear, manual stories, story text formula, Reel Studio Engine, message style.
+- `runs/` One file per scheduled task with only that run's steps. Done: `sunday.md`, `wednesday.md`. Still on snapshots: Tracker Status Sync, Daily Shot List, Daily Recording Rundown (small and self contained, so they move last).
+- `docs/corrections_log.md` Every correction Josh has given and the rule it made.
+- `docs/launcher_prompt.md` The short prompt each scheduled task gets when it switches to this repo.
 
-- `rules/` Shared rules every run reads (coaching guardrails, feed wording sources, guides and CTAs, story text formula, voice, corrections log).
-- `runs/` One short file per scheduled task with only the steps unique to that run.
-- `scripts/` Deterministic checks (banned words, dash punctuation, sheet vs Postiz ID matching).
+Coming next: `scripts/` for checks a script does better than a prompt (banned words, dash punctuation, sheet vs Postiz ID matching).
+
+## Changing a rule
+
+Edit the one file in `rules/` that owns it. Both runs read it on their next start. Add the correction to `docs/corrections_log.md` in the same commit.
 
 ## Rules for this repo
 

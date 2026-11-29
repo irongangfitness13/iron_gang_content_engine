@@ -1,0 +1,6 @@
+# Consent and client health
+
+Hard rules.
+
+- Consent: the "Client Consent" tab is the source. Tie each client clip to a row by its file name (it starts with the File Name Key in col B, or with an @handle that matches col E). A person you cannot tie to a row: flag and skip. Col C "No": skip. Never put a client's NAME or handle in on-screen text or captions (tags happen only through stickers Josh adds). Rows marked "Ask" in Client Questions col H stay anonymous.
+- CLIENT HEALTH CONTEXT: when the client's Client Consent row has col D "Yes", content may describe the injury, pain or discomfort being trained around, framed as coaching: what Josh noticed, what he changed, and why (e.g. "SHOULDER HATES PRESSING? WE CHANGE THE ANGLE."). Never: a diagnosis or medical term stated as fact about the client, "fixed", "cured", "healed", "rehabbed", "pain free", timelines, before and after outcomes or promised results, medications, lab results, or personal details unrelated to the training shown. When col D is "No" or blank, or the client can't be tied to a row, keep the problem framed to the viewer only. Josh's own clips may mention his own training issues the same way. This rule overrides the iron-gang-voice skill's ban on client health details (Josh confirmed every client consented on 11/18/2026); client names stay banned.
