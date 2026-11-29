@@ -10,6 +10,7 @@ Prompts, rules and scripts for the Iron Gang Fitness social media engine. The en
 - `rules/` Shared rules every run reads: hard rules, sources, coaching guardrails, consent and health, myths, feed wording sources, guides and CTAs, email list, gear, manual stories, story text formula, Reel Studio Engine, message style.
 - `runs/` One file per scheduled task with only that run's steps. Done: `sunday.md`, `wednesday.md`. Still on snapshots: Tracker Status Sync, Daily Shot List, Daily Recording Rundown (small and self contained, so they move last).
 - `vendor/social-media-skills/` Third party social media skills (MIT), pinned to one commit. rules/skills.md says which ones runs may load and that Josh's rules win.
+- Performance tracking: rules/performance.md plus Sunday step 13b log Postiz stats for each post to the tracker's Performance tab, one week after it goes live.
 - `docs/corrections_log.md` Every correction Josh has given and the rule it made.
 - `docs/launcher_prompt.md` The short prompt each scheduled task gets when it switches to this repo.
 
