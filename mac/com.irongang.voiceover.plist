@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.irongang.voiceover</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>__HOME__/IronGang/voiceover_watch.py</string>
+  </array>
+  <!-- every 10 minutes, and right away when a script lands in the folder -->
+  <key>StartInterval</key><integer>600</integer>
+  <key>WatchPaths</key>
+  <array><string>__HOME__/Dropbox/Iron Gang Content Engine/6 Voiceover Scripts</string></array>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/irongang-voiceover.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/irongang-voiceover.log</string>
+</dict>
+</plist>
