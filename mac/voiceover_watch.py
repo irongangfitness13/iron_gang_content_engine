@@ -64,7 +64,7 @@ def synthesize(cfg, text):
     """Text to speech with VoiceStudio. -> (audio bytes, alignment dict or None).
 
     Tries the ElevenLabs-style route first (VoiceStudio 0.5.9 and newer: audio plus word timings).
-    Older versions answer it with 404 Not Found; then it uses the OpenAI-style /v1/audio/speech route,
+    Older versions answer it with 404 Not Found or 405 Method Not Allowed; then it uses the OpenAI-style /v1/audio/speech route,
     which returns audio only (the engine transcribes the narration for captions instead).
     """
     base = cfg["voicestudio_url"].rstrip("/")
@@ -76,7 +76,7 @@ def synthesize(cfg, text):
             raise ValueError(f"no audio in VoiceStudio's answer (keys: {sorted(data)})")
         return base64.b64decode(data["audio_base64"]), data.get("alignment") or data.get("normalized_alignment")
     except urllib.error.HTTPError as e:
-        if e.code != 404 or b"voice_not_found" in (e.read() or b""):
+        if e.code not in (404, 405) or b"voice_not_found" in (e.read() or b""):
             raise
     audio = _post(f"{base}/v1/audio/speech",
                   {"model": "tts-1", "input": text, "voice": cfg["voice_id"], "response_format": "mp3"})
