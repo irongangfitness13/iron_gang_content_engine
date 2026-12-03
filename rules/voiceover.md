@@ -15,7 +15,7 @@ records his voice once in VoiceStudio on his Mac; mac/voiceover_watch.py turns s
 ## Folders (Dropbox)
 
 - Scripts: /Iron Gang Content Engine/6 Voiceover Scripts/<Clip ID>.txt (write with Dropbox create_file)
-- Audio back from Josh's Mac: /Iron Gang Content Engine/7 Voiceovers/<Clip ID>.vo.mp3 and <Clip ID>.vo.json
+- Audio back from Josh's Mac: /Iron Gang Content Engine/7 Voiceovers/<Clip ID>.vo.mp3, plus <Clip ID>.vo.json (word timings) when his VoiceStudio version provides them
 
 ## Writing the script
 
@@ -34,7 +34,8 @@ records his voice once in VoiceStudio on his Mac; mac/voiceover_watch.py turns s
 ## Using the audio in the edit
 
 - In the engine spec: "voiceover": {"file": "<Clip ID>.vo.mp3", "timing": "<Clip ID>.vo.json",
-  "fit": "hold", "duck": 0.15}, and "captions": {"y": "auto"} so captions follow the narration.
+  "fit": "hold", "duck": 0.15}. Leave out "timing" when there is no .vo.json; the engine then
+  transcribes the narration for the captions, and "captions": {"y": "auto"} so captions follow the narration.
   Engine v1.6.0 or newer (rules/reel_engine.md part a); with an older engine, skip voiceovers.
 - Keep the title overlay for the first 2 to 3 s. Drop per-rep cue overlays the narration already says,
   so text never stacks.

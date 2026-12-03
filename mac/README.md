@@ -13,8 +13,9 @@ Needs: an Apple Silicon Mac (M1 or newer), Dropbox syncing to `~/Dropbox`, the V
 2. Open it, go to **Voice cloning**, and add your voice: 20 to 30 seconds of you talking normally,
    in a quiet room, phone or mic about a foot away. Generate a test line and listen.
 3. Find your voice's id (VoiceStudio must be open):
-   `curl -s http://127.0.0.1:3900/elevenlabs/v1/voices`
-   Copy the `voice_id` of your cloned voice.
+   `curl -s http://127.0.0.1:3900/v1/audio/voices`
+   Copy the `voice_id` of your cloned voice. (VoiceStudio 0.5.9 and newer also answer at
+   `/elevenlabs/v1/voices`; the helper works with either version.)
 4. Save the settings file (replace YOUR_VOICE_ID):
    `echo '{"voice_id": "YOUR_VOICE_ID"}' > ~/.irongang-voiceover.json`
    If your Dropbox folder isn't `~/Dropbox`, add `"dropbox": "/path/to/Dropbox/Iron Gang Content Engine"`.

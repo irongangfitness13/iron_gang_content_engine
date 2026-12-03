@@ -25,7 +25,7 @@ CONFIG = Path.home() / ".irongang-voiceover.json"
 DEFAULTS = {
     "dropbox": str(Path.home() / "Dropbox" / "Iron Gang Content Engine"),
     "voicestudio_url": "http://127.0.0.1:3900",
-    "voice_id": "",                       # from: curl http://127.0.0.1:3900/elevenlabs/v1/voices
+    "voice_id": "",                       # from: curl -s http://127.0.0.1:3900/v1/audio/voices
     "output_format": "mp3_44100_128",
     "max_words": 120,                     # refuse scripts longer than this (about 50 s of speech)
 }
@@ -40,7 +40,7 @@ def load_config():
     if CONFIG.exists():
         cfg.update(json.loads(CONFIG.read_text()))
     if not cfg["voice_id"]:
-        sys.exit(f"Set voice_id in {CONFIG} (list voices: curl {cfg['voicestudio_url']}/elevenlabs/v1/voices)")
+        sys.exit(f"Set voice_id in {CONFIG} (list voices: curl -s {cfg['voicestudio_url']}/v1/audio/voices)")
     return cfg
 
 
@@ -50,21 +50,39 @@ def read_script(path):
     return " ".join(l for l in lines if l and not l.startswith("#")).strip()
 
 
-def synthesize(cfg, text):
-    """POST to VoiceStudio's ElevenLabs-compatible API. -> (audio bytes, alignment dict or None)."""
-    url = (f"{cfg['voicestudio_url'].rstrip('/')}/elevenlabs/v1/text-to-speech/"
-           f"{cfg['voice_id']}/with-timestamps?output_format={cfg['output_format']}")
-    req = urllib.request.Request(url, data=json.dumps({"text": text}).encode(), method="POST",
+def _post(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json"})
     key = os.environ.get("OMNIVOICE_API_KEY")
     if key:
         req.add_header("Authorization", f"Bearer {key}")
-        req.add_header("xi-api-key", key)
     with urllib.request.urlopen(req, timeout=600) as r:
-        data = json.loads(r.read())
-    if not data.get("audio_base64"):
-        raise ValueError(f"no audio in VoiceStudio's answer (keys: {sorted(data)})")
-    return base64.b64decode(data["audio_base64"]), data.get("alignment") or data.get("normalized_alignment")
+        return r.read()
+
+
+def synthesize(cfg, text):
+    """Text to speech with VoiceStudio. -> (audio bytes, alignment dict or None).
+
+    Tries the ElevenLabs-style route first (VoiceStudio 0.5.9 and newer: audio plus word timings).
+    Older versions answer it with 404 Not Found; then it uses the OpenAI-style /v1/audio/speech route,
+    which returns audio only (the engine transcribes the narration for captions instead).
+    """
+    base = cfg["voicestudio_url"].rstrip("/")
+    try:
+        raw = _post(f"{base}/elevenlabs/v1/text-to-speech/{cfg['voice_id']}/with-timestamps"
+                    f"?output_format={cfg['output_format']}", {"text": text})
+        data = json.loads(raw)
+        if not data.get("audio_base64"):
+            raise ValueError(f"no audio in VoiceStudio's answer (keys: {sorted(data)})")
+        return base64.b64decode(data["audio_base64"]), data.get("alignment") or data.get("normalized_alignment")
+    except urllib.error.HTTPError as e:
+        if e.code != 404 or b"voice_not_found" in (e.read() or b""):
+            raise
+    audio = _post(f"{base}/v1/audio/speech",
+                  {"model": "tts-1", "input": text, "voice": cfg["voice_id"], "response_format": "mp3"})
+    if len(audio) < 1000:
+        raise ValueError(f"VoiceStudio sent back {len(audio)} bytes, not audio: {audio[:200]!r}")
+    return audio, None
 
 
 def run(cfg, dry_run=False):
@@ -93,6 +111,9 @@ def run(cfg, dry_run=False):
             continue
         try:
             data, alignment = synthesize(cfg, text)
+        except urllib.error.HTTPError as e:
+            log(f"{clip}: VoiceStudio said {e.code}: {e.read()[:300]!r}")
+            continue
         except urllib.error.URLError as e:
             log(f"VoiceStudio isn't answering at {cfg['voicestudio_url']} ({e.reason}). Is the app open?")
             return 1
