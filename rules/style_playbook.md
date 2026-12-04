@@ -18,16 +18,17 @@ changes HOW the reel is told, never WHAT is claimed.
 
 ## The presets (source quality noted; Josh to correct what doesn't match)
 
-Profiles come from public write-ups, not from watching the videos (YouTube was not reachable). Josh's
-own summary of Conor Harris's video is the strongest source here.
+Updated 12/4/2026 from Instagram data and transcripts (docs/research/2026-12-04-creator-research.md).
+Conor's preset is confirmed by his own transcript. The data can't show cuts or visuals.
 
 | Code | Borrowed from | Hook | Pacing | Arc | Delivery |
 |---|---|---|---|---|---|
 | J | Josh (control) | Current: hook overlay, dry humor | Engine default | Hook, twist, fix | Coach cues per rep, freezes, splits |
-| C | Conor Harris (Josh's summary) | Problem stated in the first second, then shown on a relatable body | At least 2 cuts in the first 5 s, 3 in the first 10 s | Problem, connection (Josh frustrated or the bad position), disrupt the belief, visible fix (better range or posture) | Before and after, plain text |
-| H | Alex Hormozi (secondhand) | The outcome or claim first; "How I" framing over "How to" | Tight jump cuts, no pauses | Hook, short story or proof, one CTA | Every word captioned, big bold captions |
-| M | Jordan Shallow (secondhand) | A reframe of a common belief ("tightness isn't the muscle") | Medium | Name the joint or position, the mechanism in plain words, the demo | Mechanism first, coach authority |
-| S | James Smith (secondhand) | Blunt callout of a myth or industry nonsense | Medium, casual | Callout, the honest truth, what to do | Talking head, conversational, low polish |
+| C | Conor Harris (his transcript) | Problem stated in the first second, then shown on a relatable body | At least 2 cuts in the first 5 s, 3 in the first 10 s | Problem, connection (Josh frustrated or the bad position), disrupt the belief, visible fix (better range or posture) | Before and after, plain text; his winners run 2.5 to 3 min |
+| H | Alex Hormozi (transcripts) | Call out who it's for ("If you're someone who...") or a promise plus numbered parts ("Part one...") | Tight jump cuts, no pauses | Numbered steps, one keyword CTA | Every word captioned; caption's first line is the keyword CTA |
+| M | Jordan Shallow (transcript) | Straight into the mechanism, no setup | Medium | Name the joint or position, the mechanism in plain words, the demo | Mechanism first, coach authority. Low reach in the data: test last |
+| S | James Smith (data) | A hot take or a joke | Casual | Opinion or skit | Talking head or skit. His reach comes from comedy and podcast clips, not teaching reels |
+| L | Length test (data) | Same as J | Same as J | J's content, extended to 60 to 90 s with the full why and a second drill | Conor's teaching winners run 2.5 to 3 min; Josh's run 15 to 20 s |
 
 Presets H, M and S work best on footage where Josh talks to camera. On drill and B-roll footage they run as
 text and voiceover versions (rules/voiceover.md). Preset C needs one extra 2 to 3 s "connection" shot per
@@ -37,7 +38,8 @@ topic (Josh in the bad position, visibly frustrated); the shot list asks for it.
 
 Each trial changes against the main reel (J), which is the control.
 
-1. ROUND 1, presets (first 2 to 3 weeks): for each chosen main video, 4 trials: C, H, M, S.
+1. ROUND 1, presets (first 2 to 3 weeks): for each chosen main video, 4 trials: C, H, L, S.
+   M waits for a later round (lowest reach in the data).
    A preset needs at least 3 trials before it can be judged.
 2. ROUND 2, hybrids: the top 2 presets crossed (for example C arc with H captions), plus "J voice on the
    winning arc". At least 3 trials each.
