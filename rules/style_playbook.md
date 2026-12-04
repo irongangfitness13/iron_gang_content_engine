@@ -28,18 +28,24 @@ Conor's preset is confirmed by his own transcript. The data can't show cuts or v
 | H | Alex Hormozi (transcripts) | Call out who it's for ("If you're someone who...") or a promise plus numbered parts ("Part one...") | Tight jump cuts, no pauses | Numbered steps, one keyword CTA | Every word captioned; caption's first line is the keyword CTA |
 | M | Jordan Shallow (transcript) | Straight into the mechanism, no setup | Medium | Name the joint or position, the mechanism in plain words, the demo | Mechanism first, coach authority. Low reach in the data: test last |
 | S | James Smith (data) | A hot take or a joke | Casual | Opinion or skit | Talking head or skit. His reach comes from comedy and podcast clips, not teaching reels |
+| B | Boston Barbell (data and transcripts) | Cold open mid set with a client, or a belief flipped in one line ("Flexible people often squat the worst") | Live, unscripted coaching, few cuts | Change ONE setup variable on camera, the client says where they feel it, Josh explains why in one plain line with a hand or drawn line | Coach and client together, client's own words on camera; 60 to 75 s |
 | L | Length test (data) | Same as J | Same as J | J's content, extended to 60 to 90 s with the full why and a second drill | Conor's teaching winners run 2.5 to 3 min; Josh's run 15 to 20 s |
 
 Presets H, M and S work best on footage where Josh talks to camera. On drill and B-roll footage they run as
 text and voiceover versions (rules/voiceover.md). Preset C needs one extra 2 to 3 s "connection" shot per
 topic (Josh in the bad position, visibly frustrated); the shot list asks for it.
+Preset B needs a "feel test" take: a client on camera doing the same drill two ways (one setup change), saying out
+loud where they feel each one. It needs a Client Consent row with col C "Yes"; with col D "Yes" the client may also
+say what they are training around. Boston Barbell's own cues (for example "knees wide") are never borrowed: only the
+format. Josh's cue and mechanism come from his documents per rules/feed_wording_sources.md.
 
 ## The test ladder
 
 Each trial changes against the main reel (J), which is the control.
 
-1. ROUND 1, presets (first 2 to 3 weeks): for each chosen main video, 4 trials: C, H, L, S.
-   M waits for a later round (lowest reach in the data).
+1. ROUND 1, presets (first 2 to 3 weeks): for each chosen main video, 4 trials: C, H, L, B
+   (B only when a feel test take exists; otherwise S takes its slot). S and M wait for a later round:
+   S's reach comes from skits and podcast clips, not teaching reels, and M has the lowest reach in the data.
    A preset needs at least 3 trials before it can be judged.
 2. ROUND 2, hybrids: the top 2 presets crossed (for example C arc with H captions), plus "J voice on the
    winning arc". At least 3 trials each.

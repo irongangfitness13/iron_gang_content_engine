@@ -1,6 +1,6 @@
 # Creator research, 12/4/2026
 
-Source: ScrapeCreators API (Instagram reels lists and transcripts), 14 of Josh's 100 credits used.
+Source: ScrapeCreators API (Instagram reels lists and transcripts), 20 of Josh's 100 credits used (80 left).
 Two pages (about 24 reels) per creator, reels since 8/1/2026 only. Plays are lifetime counts on 12/4,
 so the newest reels are undercounted. Text and numbers only: the API can't show what is on screen or
 count cuts.
@@ -13,6 +13,7 @@ count cuts.
 | Alex Hormozi (@hormozi) | 22 | 344,135 | 74 s | 18 of 22 | 457 vs 336 |
 | James Smith (@jamessmith) | 22 | 99,420 | 61 s | 3 of 22 | 276 vs 29 |
 | Jordan Shallow (@the_muscle_doc) | 23 | 17,772 | 49 s | 0 of 23 | none vs 8 |
+| Boston Barbell (@bostonbarbellofficial), added 12/4 | 14 | 523,832 | 69 s | 0 of 14 | none vs 128 (median) |
 
 Top outliers (plays divided by that creator's median):
 - Conor: glute activation 10.0x (170 s), tight hip flexor fix 3.7x, neck relief 3.3x, TMJ 3.1x. Captions open with
@@ -47,3 +48,23 @@ Top outliers (plays divided by that creator's median):
    round 1 preset.
 4. James Smith's current reach comes from comedy skits, sponsorships and podcast clips, not short teaching reels.
    His preset is closer to Josh's humor than to a teaching format.
+
+## Boston Barbell (@bostonbarbellofficial), added 12/4/2026
+
+6 credits: two reels pages (14 reels since 8/1/2026, plus 2 older pinned) and 4 transcripts.
+
+- Highest median reach of the five (523,832 plays) on teaching reels alone: glute training, squat and hinge
+  mechanics. Every recent reel is 47 to 96 s, median 69 s. No keyword CTAs, yet 100 to 900 comments: the hooks
+  start arguments ("Reverse lunges can be pretty mid for building glutes").
+- Outliers: staggered stance deadlift variation 5.5x (912 comments), "why flexible people can't squat deep" 4.0x
+  (900), rotation glute drill 4.0x (778).
+- Transcripts: three of four are live coaching with a client, unscripted. The coach changes one setup variable
+  on camera, the client says where they feel it ("Yeah, I feel the glutes" / "Quads"), and the coach explains
+  the why in one line with a simple visual (a drawn vertical line, hand gestures for the pelvis or a muscle).
+  Openers: mid set ("Drive into that crowd"), or a flipped belief ("And this is why really flexible girls can't
+  squat deep"). Swearing throughout.
+- Coaching conflicts for Josh: "keeping your knees wide" (banned "knees out"), and squats framed around feeling
+  glutes. Borrow the format only.
+
+What it means: this is the closest match to Josh's niche and footage of the five. His client sessions can
+produce feel test takes. Length (60 to 75 s) backs up the L test. Preset B added to the style playbook.
