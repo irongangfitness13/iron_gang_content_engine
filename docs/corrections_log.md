@@ -47,3 +47,4 @@ Caveat: this chat was compacted at least once. Corrections from before the compa
 Any correction you gave in earlier chats or before the compaction that isn't listed here: UNKNOWN.
 
 | 38 | Saturday ask switched to the weekly email on 11/29 | "Go back to offering the Free Low Back Guide. That's a better offer than a free email" | Saturday Quick Cues outro: FREE LOW BACK GUIDE / COMMENT BACK. Production Queue col X updated for W03 to W15 Saturdays (W08 stays Shoulder). No feed post asks for the email; the email story and newsletter signup line stay |
+| 39 | Trial reel decision rule judged on views and shares | "Yes" (12/7/2026) to swapping shares for saves: every trial had 0 shares, so shares could not separate winners | Trial Reels col P is now Trial Saves 72h, col Q is Main Reel Views / Saves 72h, RULES row F12 updated, runs/sunday.md 11b updated |
