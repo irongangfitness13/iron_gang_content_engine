@@ -1,4 +1,7 @@
-# Voiceovers on your Mac
+# Voiceovers on your Mac (RETIRED 12/8/2026)
+
+Josh no longer has VoiceStudio. The Sunday run now makes voiceovers with the Artlist clone "Josh v2"
+(rules/voiceover.md). This folder is kept for reference only.
 
 The content runs write a narration script for each B-roll video into Dropbox. A small helper on
 your Mac sends each script to VoiceStudio in your cloned voice and puts the audio back in Dropbox.
