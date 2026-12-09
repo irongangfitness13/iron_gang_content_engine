@@ -48,7 +48,8 @@ better than the first clone. Still a little off, but much closer"). The VoiceStu
   leave it out and add the usual "JOSH: check wording" note. Rules in rules/coaching_guardrails.md
   apply word for word (big toe wording, squat cues, never invent).
 - Josh's voice (Brand Book, iron-gang-voice skill): first person, short, dry, spoken. Write for the
-  ear: no abbreviations, no symbols, numbers as words ("three sets"), no lists, no dash punctuation.
+  ear: no abbreviations, no symbols, numbers as words ("three sets"), no lists, no dash punctuation. Full sentences only
+  and no work or job metaphors (VOICE rule, rules/hard_rules.md).
   Read it out loud in your head; cut anything Josh wouldn't say in the gym.
 - Shape: hook (the problem, in the viewer's words), why it happens in one line, the fix or cue the video
   shows, then the column X CTA said naturally (keyword words BACK, SHOULDER, KNEE only for the free
