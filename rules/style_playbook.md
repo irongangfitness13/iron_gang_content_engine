@@ -8,7 +8,7 @@ message. This file is the plan; the Trial Reels tab is the log.
 
 Every variant follows every file in rules/ exactly as the main reel does: the coaching guardrails, the
 feed wording sources (never invent), the guides and CTA rules, consent, the voice rules in the Brand Book
-and iron-gang-voice skill, and Josh's humor rule (self deprecation as light seasoning only). A style test
+and iron-gang-voice skill, and Josh's humor rules (self deprecation as light seasoning only; the HUMOR rule in rules/hard_rules.md). A style test
 changes HOW the reel is told, never WHAT is claimed.
 
 - Borrow structure, pacing and format. Never imitate a person: never use their name, catchphrases,

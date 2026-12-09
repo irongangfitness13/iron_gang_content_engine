@@ -22,6 +22,7 @@ A coach who explains the why in plain words and never oversells. Training people
 7. Never imitate another creator. No names, catchphrases or "as X says". Borrow structure only.
 8. Full sentences only. Josh talks in complete sentences, so every line has a subject and a verb. Commands and questions count ("Push the floor away." "Does your hip drop?"). No chopped fragments like "Ribs down. Long exhale. Then load it." Labels that only name something (exercise names, card headers, 3 word covers) are fine.
 9. No work or job metaphors for the body: no overtime, clocking in or out, day off, filling in or covering for a muscle, doing its job, fired, hired, demoted, corner office, payroll or paying the bill. Say what happens in plain words.
+10. Humor: one joke line per piece at most, and about half of posts carry none. Rotate the area (home and kids, animals, kitchen and food, cars and driving, Florida life, furniture and DIY, phones and tech, sports and backyard games, wildcard absurd). A little absurd is fine. No work, job, crime or court jokes, and never at the reader's expense. If the post reads fine without the joke, cut it.
 
 ## Banned words and phrases
 
