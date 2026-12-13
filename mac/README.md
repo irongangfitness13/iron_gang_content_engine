@@ -31,7 +31,26 @@ command line developer tools the first time, say yes).
    `launchctl load ~/Library/LaunchAgents/com.irongang.vofetch.plist`
 5. If macOS asks whether python3 may access files in Dropbox, click Allow.
 
-Log: `~/Library/Logs/irongang-vofetch.log` (OK, FAIL or SKIP per video).
+Log: `~/Library/Logs/irongang-vofetch.log`. Every run writes a CHECK line (which folder, how many link
+files), then OK, FAIL or SKIP per video. No new CHECK line in the last 15 minutes while the Mac was awake
+means the helper isn't running.
+
+Update the helper: download the new `vo_fetch.py` and copy it over the old one with step 2. The
+scheduled job picks it up on its next run.
+
+## If the log says "can't read"
+
+macOS lets Terminal read your Dropbox folder but blocks background jobs from it until you allow them.
+Running the helper by hand in Terminal works; the scheduled run doesn't. To allow it:
+
+1. System Settings > Privacy & Security > Full Disk Access.
+2. Click +, press Cmd+Shift+G, type `/usr/bin/python3`, press Return, click Open, and turn it on.
+3. Run the job once: `launchctl start com.irongang.vofetch`, then check the log for a CHECK line.
+
+This gives every python3 script you run full disk access, not just this one. If the log still says
+"can't read", the Python that `/usr/bin/python3` hands off to needs the same switch: repeat step 2 with
+the path this prints:
+`/usr/bin/python3 -c "import sys; print(sys.base_prefix + '/Resources/Python.app')"`
 Stop it: `launchctl unload ~/Library/LaunchAgents/com.irongang.vofetch.plist`
 
 ## Changing a voiceover

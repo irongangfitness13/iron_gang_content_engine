@@ -65,8 +65,18 @@ def run(dry):
     if not vo.is_dir():
         log(f"STOP: folder not found: {vo} (is Dropbox syncing? set the path in {CONFIG})")
         return 1
+    # List the folder ourselves: Path.glob hides a macOS privacy block and returns nothing,
+    # which made a blocked run look like "nothing to do" (found 12/13/2026).
+    try:
+        names = os.listdir(vo)
+    except OSError as e:
+        log(f"STOP: can't read {vo}: {type(e).__name__}: {e}. macOS is blocking python3 from the "
+            "Dropbox folder; see 'If the log says can't read' in the README")
+        return 1
+    links = sorted(vo / n for n in names if n.endswith(".vo.url") and not n.startswith("."))
+    log(f"CHECK {vo}: {len(links)} link file(s)")
     problems = 0
-    for link_file in sorted(vo.glob("*.vo.url")):
+    for link_file in links:
         clip = link_file.name[: -len(".vo.url")]
         mp3 = vo / f"{clip}.vo.mp3"
         if mp3.exists() and mp3.stat().st_mtime >= link_file.stat().st_mtime:
