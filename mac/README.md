@@ -1,44 +1,46 @@
-# Voiceovers on your Mac (RETIRED 12/8/2026)
+# Voiceover downloads on your Mac (since 12/13/2026)
 
-Josh no longer has VoiceStudio. The Sunday run now makes voiceovers with the Artlist clone "Josh v2"
-(rules/voiceover.md). This folder is kept for reference only.
+The scheduled runs make your voiceovers with Artlist ("Josh v2"), but their cloud machine can't
+download the audio from Artlist. Your Mac can. So:
 
-The content runs write a narration script for each B-roll video into Dropbox. A small helper on
-your Mac sends each script to VoiceStudio in your cloned voice and puts the audio back in Dropbox.
-The next run mixes it into the video. You hear every voiceover before it posts, because feed videos
-stay Postiz drafts until you approve them.
+1. The Wednesday run makes next week's voiceovers and saves one small link file per video in
+   `Dropbox/Iron Gang Content Engine/7 Voiceovers/<Clip ID>.vo.url`.
+2. `vo_fetch.py` on your Mac checks that folder every 15 minutes and downloads each one to
+   `<Clip ID>.vo.mp3` in the same folder. Dropbox syncs it.
+3. The Sunday run picks up the mp3 and mixes it into the video.
 
-Needs: an Apple Silicon Mac (M1 or newer), Dropbox syncing to `~/Dropbox`, the VoiceStudio app.
+Your Mac has to be on (awake or waking up) with Dropbox running at least once between Wednesday
+morning and Sunday 4:23 AM. If it isn't, Sunday edits those videos without a voiceover and tells you.
 
-## One-time setup (about 20 minutes)
+Needs: Dropbox syncing on the Mac, and Python 3 (`/usr/bin/python3`; if macOS asks to install the
+command line developer tools the first time, say yes).
 
-1. Install VoiceStudio: `curl -fsSL https://voicestudio.sh/install | sh`
-2. Open it, go to **Voice cloning**, and add your voice: 20 to 30 seconds of you talking normally,
-   in a quiet room, phone or mic about a foot away. Generate a test line and listen.
-3. Find your voice's id (VoiceStudio must be open):
-   `curl -s http://127.0.0.1:3900/v1/audio/voices`
-   Copy the `voice_id` of your cloned voice. (VoiceStudio 0.5.9 and newer also answer at
-   `/elevenlabs/v1/voices`; the helper works with either version.)
-4. Save the settings file (replace YOUR_VOICE_ID):
-   `echo '{"voice_id": "YOUR_VOICE_ID"}' > ~/.irongang-voiceover.json`
-   If your Dropbox folder isn't `~/Dropbox`, add `"dropbox": "/path/to/Dropbox/Iron Gang Content Engine"`.
-5. Copy the helper and test it:
-   `mkdir -p ~/IronGang && cp voiceover_watch.py ~/IronGang/`
-   `python3 ~/IronGang/voiceover_watch.py --dry-run`
-6. Make it run on its own (every 10 minutes, and whenever a new script lands):
-   `sed "s#__HOME__#$HOME#g" com.irongang.voiceover.plist > ~/Library/LaunchAgents/com.irongang.voiceover.plist`
-   `launchctl load ~/Library/LaunchAgents/com.irongang.voiceover.plist`
+## One-time setup (about 5 minutes, in Terminal)
 
-Log: `~/Library/Logs/irongang-voiceover.log`. Stop it:
-`launchctl unload ~/Library/LaunchAgents/com.irongang.voiceover.plist`
+1. Get the files: download `vo_fetch.py` and `com.irongang.vofetch.plist` from this folder on GitHub
+   (github.com/irongangfitness13/iron_gang_content_engine, folder `mac`) into your Downloads folder.
+2. Copy the helper:
+   `mkdir -p ~/IronGang && cp ~/Downloads/vo_fetch.py ~/IronGang/`
+3. Test it (changes nothing):
+   `/usr/bin/python3 ~/IronGang/vo_fetch.py --dry-run`
+   It should print nothing, or "WOULD DOWNLOAD" lines. "folder not found" means your Dropbox isn't at
+   `~/Dropbox` or `~/Library/CloudStorage/Dropbox`: save the path once with
+   `echo '{"dropbox": "/path/to/Dropbox/Iron Gang Content Engine"}' > ~/.irongang-vo-fetch.json`
+4. Make it run on its own:
+   `sed "s#__HOME__#$HOME#g" ~/Downloads/com.irongang.vofetch.plist > ~/Library/LaunchAgents/com.irongang.vofetch.plist`
+   `launchctl load ~/Library/LaunchAgents/com.irongang.vofetch.plist`
+5. If macOS asks whether python3 may access files in Dropbox, click Allow.
 
-## What has to be true for it to work
-
-- The Mac is on and awake, VoiceStudio is open, and Dropbox is syncing. Scripts are written on
-  Wednesday for the next week, so there are several days for this to happen.
-- If a voiceover isn't back in time, the Sunday run drafts that video without one and tells you.
+Log: `~/Library/Logs/irongang-vofetch.log` (OK, FAIL or SKIP per video).
+Stop it: `launchctl unload ~/Library/LaunchAgents/com.irongang.vofetch.plist`
 
 ## Changing a voiceover
 
-Edit the script in `Dropbox/Iron Gang Content Engine/6 Voiceover Scripts/<Clip ID>.txt` and save.
-The helper re-voices any script newer than its audio. Lines starting with `#` are notes and aren't read.
+Edit the script in `Dropbox/Iron Gang Content Engine/6 Voiceover Scripts/<Clip ID>.txt` before the
+Wednesday run makes the audio. If you edit it after Wednesday, the Sunday run sees the script is newer
+than the audio, edits that video without a voiceover, and tells you.
+
+## Retired
+
+`voiceover_watch.py` and `com.irongang.voiceover.plist` are the old VoiceStudio helper (retired 12/8/2026,
+no VoiceStudio). Kept for reference only; don't install them.

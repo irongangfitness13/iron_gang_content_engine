@@ -1,9 +1,10 @@
 # Voiceovers
 
 Narration in Josh's cloned voice over videos where nobody talks to camera (Josh, 12/2/2026). Since
-12/8/2026 the Sunday run makes the audio itself with the Artlist voice clone "Josh v2" (Josh: "Clearly
-better than the first clone. Still a little off, but much closer"). The VoiceStudio route on Josh's Mac
-(mac/) is retired: Josh no longer has VoiceStudio. Never use the older Artlist clone "Josh Iron Gang".
+12/8/2026 the audio comes from the Artlist voice clone "Josh v2"; since 12/13/2026 the Wednesday run makes
+it and Josh's Mac downloads it into Dropbox (see "Making the audio") (Josh: "Clearly
+better than the first clone. Still a little off, but much closer"). The old VoiceStudio route on Josh's Mac
+(mac/voiceover_watch.py) is retired: Josh no longer has VoiceStudio. Never use the older Artlist clone "Josh Iron Gang".
 
 ## Which videos get one
 
@@ -17,25 +18,46 @@ better than the first clone. Still a little off, but much closer"). The VoiceStu
 ## Folders (Dropbox)
 
 - Scripts: /Iron Gang Content Engine/6 Voiceover Scripts/<Clip ID>.txt (write with Dropbox create_file)
-- Audio: made by the Sunday run (below), kept locally for the edit. /Iron Gang Content Engine/7 Voiceovers is
-  no longer filled (it was the Mac's drop folder); if Josh ever puts a <Clip ID>.vo.mp3 there himself, use his file instead.
+- Audio: /Iron Gang Content Engine/7 Voiceovers/<Clip ID>.vo.url (the link, from Wednesday) and
+  <Clip ID>.vo.mp3 (downloaded by Josh's Mac). If Josh drops in a <Clip ID>.vo.mp3 himself, it counts the same.
 
-## Making the audio (Sunday run)
+## Making the audio (Wednesday run, since 12/13/2026)
 
-- Artlist tools (the generate_voiceover, get_generation_status and list_voices tools of the Artlist connector).
-  Find the voice with list_voices custom true and pick the one NAMED "Josh v2"; never hard code an id, never
-  use any other voice. If the connector or the voice is missing, skip voiceovers and say so.
-- Text = the script without its "#" note lines. generate_voiceover with that voice and text, default settings
-  (English, speed 1). Then get_generation_status until it completes, and download the mp3 from the result's
-  asset URL with curl (hosts cms-toolkit-artifacts.artlist.io and mcp.artlist.io are allowed). Save it as
-  <Clip ID>.vo.mp3 next to the raw clip.
-- Cost: about 22 credits per 13 seconds of speech. If a call answers "confirmation_required", do NOT confirm
-  (nobody is there to approve): skip that voiceover and list it. Stop making voiceovers in a run once they
-  total 400 credits, and say so.
-- Check it: transcribe the .vo.mp3 (reel-engine transcribe) and compare with the script. A missing, garbled
-  or mispronounced word: regenerate once; still wrong, edit without the voiceover and list it.
-  If transcribe can't run (no speech model), keep the voiceover, hold that reel as a draft (runs/sunday.md 7e)
-  and say the check was skipped.
+The scheduled runs' cloud machine can't download from Artlist (its file hosts are blocked there, and
+Postiz and Firecrawl won't fetch mp3 files). So the Wednesday run makes the audio, and a helper on
+Josh's Mac (mac/vo_fetch.py, mac/README.md) downloads it into Dropbox for Sunday.
+
+- Which rows: every row that has a script written for next week (runs/wednesday.md 3b) and gets a
+  voiceover per "Which videos get one". The trial winner isn't known until Sunday, so make it for each
+  such row; a row whose winner isn't J just doesn't use it.
+- Skip a row whose /7 Voiceovers/<Clip ID>.vo.url already exists and is newer than its script.
+- Artlist tools (the generate_voiceover, get_generation_status and list_voices tools of the Artlist
+  connector, listed as ElevenLabs). Find the voice with list_voices custom true and pick the one NAMED
+  "Josh v2"; never hard code an id, never use any other voice. If the connector or the voice is
+  missing, skip voiceovers and say so.
+- Text = the script without its "#" note lines. generate_voiceover with that voice and text, default
+  settings (English, speed 1). Then get_generation_status until it completes and take the mp3 link
+  from the result (or list_generations kind "voice": the item's fileUrl, an https link on
+  cms-toolkit-artifacts.artlist.io).
+- Save the link with Dropbox create_file as /Iron Gang Content Engine/7 Voiceovers/<Clip ID>.vo.url,
+  two lines: "# <Clip ID> <date> Josh v2" and the link. Overwrite an older .vo.url for that clip.
+  Never try to curl the mp3 in the run; it is blocked.
+- Cost: about 22 to 33 credits per voiceover. If a call answers "confirmation_required", do NOT confirm
+  (nobody is there to approve): skip that voiceover and list it. Stop once the run has spent 400 credits
+  on voiceovers, and say so.
+
+## Using the audio (Sunday run)
+
+- For each row that gets a voiceover and whose picked style is J: look for
+  /7 Voiceovers/<Clip ID>.vo.mp3 and download it with Dropbox download_link and curl (Dropbox hosts are
+  allowed). Never generate a voiceover on Sunday: the run can't download it.
+- Missing mp3 but a .vo.url exists: Josh's Mac didn't download it in time. Missing both: Wednesday
+  didn't make it. Script (/6 Voiceover Scripts) modified after the mp3: the audio is stale. In all
+  three cases edit the video without a voiceover and list it under VOICEOVERS MISSING with that reason.
+- Check it: transcribe the .vo.mp3 (reel-engine transcribe) and compare with the script. A missing,
+  garbled or mispronounced word: edit without the voiceover and list it (it can't be regenerated in
+  time). If transcribe can't run (no speech model), keep the voiceover, hold that reel as a draft
+  (runs/sunday.md 7e) and say the check was skipped.
 - HOLD (Josh, 12/8/2026): every reel with a cloned voiceover stays a Postiz draft through the 12/20/2026 run,
   so Josh hears the first two weeks before they post (runs/sunday.md 7e). From 12/27/2026 they schedule
   like every other post.
