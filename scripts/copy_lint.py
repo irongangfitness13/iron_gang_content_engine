@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Mechanical copy check for Iron Gang runs (rules/review.md, step 1).
+
+Input: a JSON list of pieces, each {"id": "...", "kind": "...", "text": "..."}.
+Kinds:
+  overlay        on screen title, hook, cover text, story beat, carousel cover
+  label          exercise names, card headers, end card (exempt from length and sentence checks)
+  subject        email subject line
+  youtube_title  YouTube title
+  caption        Instagram or Facebook caption
+  caption_tiktok TikTok caption
+  slide          carousel slide body
+  story_text     story card text other than the three beats
+  script         talking head or voiceover script, spoken hook
+  email          email body (may sell paid offers)
+  gbp            Google Business post
+
+Usage:
+  python3 scripts/copy_lint.py review.json [--names "Name1,Name2"]
+  python3 scripts/copy_lint.py --self-test
+
+Prints one line per finding: BLOCK (must fix before scheduling) or WARN (look again).
+Exit code 1 if any BLOCK. It never prints anything but the piece id, the rule and the matched words.
+"""
+import json
+import re
+import sys
+
+POST_KINDS = {"overlay", "label", "subject", "youtube_title", "caption", "caption_tiktok",
+              "slide", "story_text", "script", "gbp"}
+NO_HASHTAG_KINDS = {"overlay", "label", "subject", "youtube_title", "slide", "story_text", "script", "email", "gbp"}
+HEADLINE_KINDS = {"overlay", "subject", "youtube_title"}
+
+I = re.IGNORECASE
+
+# (pattern, rule, severity, kinds it applies to or None for all)
+CHECKS = [
+    (re.compile(r"[‒–—―]"), "dash character (no dashes)", "BLOCK", None),
+    (re.compile(r"\s--?\s"), "hyphen used as a dash", "BLOCK", None),
+    (re.compile(r"\bJOSH:"), "JOSH: placeholder left in", "BLOCK", None),
+    # Guides and CTAs (posts only; emails may sell paid offers)
+    (re.compile(r"\b(plans?|programs?)\b", I), "say free guide, never plan or program", "BLOCK", POST_KINDS),
+    (re.compile(r"\b(rebuild plans?|low back rebuild|shoulder rebuild|knee rebuild|foundation build)\b", I),
+     "paid offer named in a post", "BLOCK", POST_KINDS),
+    (re.compile(r"\b(apply for coaching|book the consult|see if you'?re a fit)\b", I),
+     "website sales CTA in a post", "BLOCK", POST_KINDS),
+    (re.compile(r"(\$\s?\d|\bprice\b|\bpresale\b)", I), "price or presale in a post", "BLOCK", POST_KINDS),
+    (re.compile(r"irongangfit\.com/knee", I), "knee guide is not live", "BLOCK", None),
+    (re.compile(r"\b(?i:reply)\s+(?i:with\s+)?[\"']?(BACK|SHOULDER|KNEE)\b"), "emails never ask readers to reply BACK, SHOULDER or KNEE", "BLOCK", {"email"}),
+    # Coaching guardrails
+    (re.compile(r"\btripod\b", I), "tripod cue (say big-toe ball and inside heel)", "BLOCK", None),
+    (re.compile(r"\b(knees out|spread the floor)\b", I), "knees out cue", "BLOCK", None),
+    (re.compile(r"\b(big toe heavy|(press|push|drive)(ing)? (down )?(through|into) the big toe|pressure on the big toe)\b", I),
+     "big toe pressure cue (say under the big toe metatarsal)", "BLOCK", None),
+    (re.compile(r"\b(sit|sitting)( your| the)? hips back\b", I), "sit the hips back cue", "BLOCK", None),
+    (re.compile(r"\b(push|pushing|send|sending)( your| the)? hips back\b", I), "hips back cue: fine for a hinge, never for a squat", "WARN", None),
+    # Work and job metaphors (VOICE rule)
+    (re.compile(r"\b(overtime|clock(s|ed|ing)? (in|out)|call(s|ed|ing)? in sick|job description|corner office|payroll|paying the bill|demoted|promotion)\b", I),
+     "work or job metaphor", "BLOCK", None),
+    (re.compile(r"\b(day off|doing (its|their|his|her|the) job|fill(s|ed|ing)? in for|cover(s|ed|ing)? for|\bboss\b|employee|fired|hired|quit(s|ting)?)\b", I),
+     "possible work or job metaphor", "WARN", None),
+]
+
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿\U0001F000-\U0001F2FF]")
+HASHTAG = re.compile(r"(?<![\w&])#(\w+)")
+HEDGE = re.compile(r"\b(probably|most likely|for most people|in my experience|might|may)\b", I)
+DISRUPT = re.compile(r"\b(isn'?t|is not|aren'?t|won'?t|not your|not the|never|stop)\b", I)
+
+
+def words(text):
+    return [w for w in re.split(r"\s+", re.sub(r"[^\w'\s]", " ", text)) if w]
+
+
+def lint(pieces, names=()):
+    out = []
+    name_res = [re.compile(r"\b" + re.escape(n.strip()) + r"\b", I) for n in names if n.strip()]
+    for p in pieces:
+        pid, kind, text = str(p.get("id", "?")), p.get("kind", "caption"), p.get("text", "") or ""
+        for rx, rule, sev, kinds in CHECKS:
+            if kinds is not None and kind not in kinds:
+                continue
+            m = rx.search(text)
+            if m:
+                out.append((sev, pid, rule, m.group(0)))
+        for rx in name_res:
+            if rx.search(text):
+                out.append(("BLOCK", pid, "client name in copy", "(name hidden)"))
+        if EMOJI.search(text):
+            out.append(("WARN", pid, "emoji", EMOJI.search(text).group(0)))
+        tags = HASHTAG.findall(text)
+        if kind in NO_HASHTAG_KINDS:
+            bad = [t for t in tags if t.lower() != "ad"]
+            if bad:
+                out.append(("BLOCK", pid, "hashtag where none belong", "#" + bad[0]))
+        if kind == "caption_tiktok" and not 3 <= len(tags) <= 5:
+            out.append(("WARN", pid, "TikTok wants 3 to 5 hashtags", str(len(tags))))
+        if kind == "overlay":
+            for line in [l for l in re.split(r"\s*/\s*|\n", text) if l.strip()]:
+                n = len(words(line))
+                if n > 8:
+                    out.append(("BLOCK", pid, "on screen line over 8 words", str(n)))
+        if kind == "subject" and len(text) > 45:
+            out.append(("WARN", pid, "subject over about 45 characters", str(len(text))))
+        if kind == "youtube_title" and len(text) > 60:
+            out.append(("WARN", pid, "YouTube title over about 60 characters", str(len(text))))
+        if kind in HEADLINE_KINDS or kind == "script":
+            first = re.split(r"(?<=[.?!])\s|\n|\s/\s", text.strip(), maxsplit=1)[0]
+            if kind != "script":
+                first = text
+            if DISRUPT.search(first) and not HEDGE.search(first) and not first.rstrip().endswith("?"):
+                out.append(("WARN", pid, "disrupt may need one hedge (probably, most likely, for most people, in my experience)",
+                            DISRUPT.search(first).group(0)))
+    return out
+
+
+def self_test():
+    cases = [
+        ({"id": "a", "kind": "overlay", "text": "LOW BACK DOING YOUR TWISTING? / YOUR HIPS SHOULD STAY STILL."}, set()),
+        ({"id": "b", "kind": "overlay", "text": "Your core — not weak"}, {"dash character (no dashes)"}),
+        ({"id": "c", "kind": "caption", "text": "Grab the free plan in my bio."}, {"say free guide, never plan or program"}),
+        ({"id": "d", "kind": "email", "text": "The Low Back Rebuild plan opens Friday."}, set()),
+        ({"id": "e", "kind": "caption", "text": "Your glutes are pulling overtime."}, {"work or job metaphor"}),
+        ({"id": "f", "kind": "slide", "text": "Use a tripod foot and push knees out."}, {"tripod cue (say big-toe ball and inside heel)", "knees out cue"}),
+        ({"id": "g", "kind": "overlay", "text": "THIS IS A VERY LONG LINE THAT HAS TOO MANY WORDS"}, {"on screen line over 8 words"}),
+        ({"id": "h", "kind": "subject", "text": "Your core isn't weak"}, {"disrupt may need one hedge (probably, most likely, for most people, in my experience)"}),
+        ({"id": "i", "kind": "overlay", "text": "Your core (probably) isn't the problem"}, set()),
+        ({"id": "j", "kind": "caption", "text": "Squat with a plank first. Comment BACK and I'll send you the free guide."}, set()),
+        ({"id": "k", "kind": "story_text", "text": "Sit your hips back #squat"}, {"sit the hips back cue", "hashtag where none belong"}),
+        ({"id": "l", "kind": "email", "text": "Reply BACK to get in."}, {"emails never ask readers to reply BACK, SHOULDER or KNEE"}),
+        ({"id": "m", "kind": "caption", "text": "Sam asked me this."}, {"client name in copy"}),
+        ({"id": "n", "kind": "caption", "text": "Low-back pain? Push the floor away."}, set()),
+    ]
+    bad = 0
+    for piece, want in cases:
+        got = {r for s, i, r, x in lint([piece], names=["Sam"])}
+        if got != want:
+            bad += 1
+            print(f"FAIL {piece['id']}: want {sorted(want)} got {sorted(got)}")
+    print("self test:", "PASS" if not bad else f"{bad} FAILED")
+    return 1 if bad else 0
+
+
+def main(argv):
+    if "--self-test" in argv:
+        return self_test()
+    if not argv:
+        print(__doc__)
+        return 2
+    names = []
+    if "--names" in argv:
+        names = argv[argv.index("--names") + 1].split(",")
+    with open(argv[0], encoding="utf-8") as f:
+        pieces = json.load(f)
+    found = lint(pieces, names)
+    for sev, pid, rule, hit in found:
+        print(f"{sev} {pid}: {rule}: {hit}")
+    blocks = sum(1 for f in found if f[0] == "BLOCK")
+    print(f"{len(pieces)} pieces, {blocks} BLOCK, {len(found) - blocks} WARN")
+    return 1 if blocks else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

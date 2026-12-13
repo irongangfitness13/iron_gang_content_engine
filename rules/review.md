@@ -1,0 +1,33 @@
+# Review before scheduling
+
+(Josh, 12/13/2026: an independent check on every piece before it goes out. The writer and the reviewer are never the same pass.)
+
+WHEN: before each batch goes out. A batch is one of: the week's feed posts and carousel (before Postiz), stories (before any draft is switched to scheduled), trial reels (before Postiz), emails (before the MailerLite drafts are created), late feed clips on Wednesday. Run REVIEW once per batch, not per piece.
+
+## Step 1: the lint (mechanical)
+
+1. Write every piece of copy in the batch into review.json, one entry per piece: {"id": "<Clip ID or story date and slot> <what it is>", "kind": "<kind>", "text": "<exact words>"}. Kinds are listed at the top of scripts/copy_lint.py (overlay for on screen titles, hooks, covers and each story beat set written "BEAT 1 / BEAT 2 / BEAT 3"; label for card headers and exercise names; subject; youtube_title; caption; caption_tiktok; slide; story_text; script; email; gbp). Card formats (MYTH CHECK, ONE CUE, YOU ASKED) go in as story_text, not overlay.
+2. Run python3 scripts/copy_lint.py review.json --names "<first names from the Client Consent tab, comma separated>". Never print the names list in a message.
+3. Fix every BLOCK and run it again until there are none. Look at every WARN and fix it or leave a one line reason in the summary.
+
+## Step 2: the reviewer (judgment)
+
+Spawn ONE fresh subagent (Agent tool, general purpose) for the batch. Give it only: the path to this file, the path to review.json, and the clone path so it can open rules/headlines.md, rules/hard_rules.md, rules/coaching_guardrails.md and rules/guides_and_ctas.md. Do not give it your reasoning, your drafts' history or why you wrote anything. Ask it to answer, for each piece, PASS or FIX with the checklist line it failed and a one sentence reason. It does not rewrite anything and it does not touch Postiz, Dropbox, MailerLite or the sheet.
+
+If the Agent tool isn't available, do the checklist yourself as a separate pass: reread review.json from the file, not from memory, and answer the checklist for every piece before you fix anything.
+
+The checklist (each piece):
+1. Half asleep test: would someone scrolling with one thumb get the headline in one second and see their own problem? (rules/headlines.md)
+2. Plain words: no anatomy or coaching jargon in a headline or the first three spoken lines.
+3. Full sentences: every line Josh says or posts has a subject and a verb. Labels (exercise names, card headers, end card) are exempt. (VOICE, rules/hard_rules.md)
+4. One idea per headline, and Conor Harris' order where there's room: problem, connection, disrupt, fix.
+5. The disrupt carries exactly one hedge (probably, most likely, for most people, in my experience). Safety lines, red flags and guardrails carry none.
+6. Humor: one joke at most, never in a headline, cue or CTA, never about work, jobs, crimes or the reader; it points at the mechanism or the mistake. (HUMOR, rules/hard_rules.md)
+7. Coaching: nothing against rules/coaching_guardrails.md (hip driven knees, big-toe ball and inside heel, no sit back in a squat, no invented drill, test or claim, no diagnosis).
+8. CTA: the column X line word for word where a caption needs it; "free guide" only; no paid offer in a post. (rules/guides_and_ctas.md)
+9. Nothing private: no client name, handle or health detail beyond what consent allows.
+10. Does it make sense with zero context? Subject lines especially.
+
+## Step 3: fix and record
+
+Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.

@@ -1,0 +1,12 @@
+name: Copy lint self test
+on:
+  push:
+    paths: ['scripts/copy_lint.py', '.github/workflows/copy-lint-selftest.yml']
+  pull_request:
+    paths: ['scripts/copy_lint.py']
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/copy_lint.py --self-test
