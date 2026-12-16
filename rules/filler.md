@@ -20,9 +20,10 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 1. FILLER BANK clip (long-form sessions). New teaching on your feed, Josh's own words, and the biggest supply. Use the oldest READY entry that hasn't been used (see "Used" below) and whose topic isn't the same as a feed post in the last 14 days or the next 7.
 2. BODY ENGINEER lesson (Josh, 12/16/2026). A lesson video from /Iron Gang Content Engine/9 Body Engineer (see "Body Engineer lessons" below). Only when no READY bank entry fits.
 3. ATHLETIC REEL (Josh, 12/16/2026). One of Josh's athletic movement story clips, posted as a reel with ONE angle (see "Athletic reels" below). Only when nothing above fits.
-4. STORY ARCHIVE reel. Only when nothing above fits. Source: a file in /Iron Gang Content Engine/4 Stories Archive that shows Josh, or a client in Client Consent with col C "Yes" (tied by file name, per consent_and_health.md). A file named only with a date: look at a contact sheet and use it only if it shows Josh alone. Build it like a Saturday Quick Cues clip: muted, 15 to 30 s, the exercise name as a label, and ONE coach cue for that exact exercise taken from Josh's documents (FEED WORDING SOURCES level 1, matched by exercise name). No documented cue for that exercise: skip the file; never write a cue from general knowledge. Never a file used as a feed post in the last 90 days.
-5. REPOST. Not before 2027-01-15, and only after rules/performance.md allows recommendations. Candidates: a feed reel at least 60 days old whose Instagram skip rate and saves plus shares both beat Josh's own average for that platform (Performance tab, at least 3 rows to compare). Download it from Postiz or the Edited File Link, give it a NEW title overlay and a new first caption line (same claims, same coaching), and post it on Instagram and Facebook only. Never TikTok or YouTube: both tend to hold back re-uploads. Never repost the same video twice in 90 days.
-6. Nothing fits: leave the slot empty and put it at the top of the summary under GAPS NOT FILLED with the reason. An empty day is better than a post that breaks a rule.
+4. ANATOMY EXPLAINER (Josh, 12/16/2026). A reel built around one Anatomy Studio side by side clip: the ideal next to a compensation, what happens when technique is off, or where load and discomfort show up and the adjustment that changes it (see "Anatomy explainers" below). Only when nothing above fits.
+5. STORY ARCHIVE reel. Only when nothing above fits. Source: a file in /Iron Gang Content Engine/4 Stories Archive that shows Josh, or a client in Client Consent with col C "Yes" (tied by file name, per consent_and_health.md). A file named only with a date: look at a contact sheet and use it only if it shows Josh alone. Build it like a Saturday Quick Cues clip: muted, 15 to 30 s, the exercise name as a label, and ONE coach cue for that exact exercise taken from Josh's documents (FEED WORDING SOURCES level 1, matched by exercise name). No documented cue for that exercise: skip the file; never write a cue from general knowledge. Never a file used as a feed post in the last 90 days.
+6. REPOST. Not before 2027-01-15, and only after rules/performance.md allows recommendations. Candidates: a feed reel at least 60 days old whose Instagram skip rate and saves plus shares both beat Josh's own average for that platform (Performance tab, at least 3 rows to compare). Download it from Postiz or the Edited File Link, give it a NEW title overlay and a new first caption line (same claims, same coaching), and post it on Instagram and Facebook only. Never TikTok or YouTube: both tend to hold back re-uploads. Never repost the same video twice in 90 days.
+7. Nothing fits: leave the slot empty and put it at the top of the summary under GAPS NOT FILLED with the reason. An empty day is better than a post that breaks a rule.
 
 ## Body Engineer lessons
 
@@ -43,14 +44,27 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 - Log "FILLER: athletic <adult|golf> <file name>".
 - Golf posts on the Iron Gang accounts are allowed for this source only (Josh, 12/16/2026). Emails, Client Questions, humor and the bank's long form moments still leave golf to Killer Golf Performance.
 
+## Anatomy explainers
+
+Josh, 12/16/2026: "this could be great for showing compensations, what happens when technique is off, and pain/performance adjustments."
+
+- Topic: one Video Ideas row whose fault matches an Anatomy Studio pattern that exists now (reel-engine anatomy-clip --setup '{"Region": "<region>"}' --list, as in rules/reel_engine.md engine k 2). Match on the fault, never the topic alone. No matching pattern: no explainer (and no near miss note; that comes from real videos). Never the same pattern twice in 90 days, and never a fault that is the topic of a feed post in the last 14 days or the next 7.
+- Three kinds, one per post:
+  - COMPENSATION: what the body does instead (the low back finishing a hip lift, the knee caving to find depth).
+  - TECHNIQUE OFF: the fault next to the ideal, and the one cue that changes it.
+  - PAIN AND PERFORMANCE ADJUSTMENT: where the model shows the load landing, framed as "where you might feel it", and the adjustment from the row. Never say a fault causes pain, an injury or a condition, never promise a fix, and add "3D teaching model, not a diagnosis. Pain that sticks around: see a doctor or PT." as the caption's second to last line (COACHING GUARDRAILS).
+- Build (engine k 3 settings): "Side by side": true, "Left figure": "Ideal", the camera engine k names for that pattern, --loop 2 or 3 (6 to 9 s). Look at 3 frames: the fault must be visible; change the camera once, then drop it. Reel: 15 to 25 s, 1080x1920. Hook on screen for the first 2 to 3 s over the model (HEADLINES), then the side by side with the IDEAL and fault labels (engine k 4), then ONE cue for the fix from the row. When a demo or archive clip of Josh (or a client with Client Consent col C "Yes") shows the ideal of the same exercise, cut to 3 to 5 s of it after the model. Music per engine j, TRAIN WITH IRON GANG card, cover per engine i.
+- Wording: every line from the row and Josh's documents (FEED WORDING SOURCES). The model is a teaching model: never call it a measurement, a scan, a test or a diagnosis, and never put a number on screen. Say "big-toe ball and inside heel", never "tripod".
+- Log "FILLER: anatomy <Region> / <Pattern> (<kind>)" and the row it took its wording from.
+
 ## Every filler post
 
 - Keeps the slot's Production Queue col X CTA word for word as the last caption line (Friday's guide ask included). Saturday slots add the col X outro card exactly as a Quick Cues clip does (GUIDES AND CTAs).
 - Follows every feed rule: FEED WORDING SOURCES, HEADLINES, VOICE, HUMOR, COACHING GUARDRAILS, consent, music (engine j), cover (engine i), end card, REVIEW (rules/review.md) with the week's other feed posts or as its own batch on Wednesday, and the HOLD rule in runs/sunday.md 7e.
 - Bank clips post on all four platforms at the slot's normal times (runs/sunday.md 7c). Reposts post on Instagram and Facebook only.
-- No trial reels, no voiceover, no 3D anatomy cutaway unless the clip's own words name a fault engine k covers.
+- No trial reels, no voiceover, no 3D anatomy cutaway unless the clip's own words name a fault engine k covers (an anatomy explainer is built around one by design).
 - Stories that point at the slot's video (Monday and Wednesday AM teasers, Friday's teaser) use a still from the filler clip, never from the missing raw.
-- Logging: write the filler id ("FILLER: FB03", "FILLER: body engineer ...", "FILLER: athletic ...", "FILLER: archive <file name>" or "FILLER: repost <Clip ID>") and its Postiz ids into the original row's col S and col M, so the Performance step measures it. Performance rows for a filler get "filler" in col R Notes.
+- Logging: write the filler id ("FILLER: FB03", "FILLER: body engineer ...", "FILLER: athletic ...", "FILLER: anatomy ...", "FILLER: archive <file name>" or "FILLER: repost <Clip ID>") and its Postiz ids into the original row's col S and col M, so the Performance step measures it. Performance rows for a filler get "filler" in col R Notes.
 
 ## Used
 
