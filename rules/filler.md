@@ -9,6 +9,7 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 - A FEED VIDEO slot (not the Thursday carousel, not stories, not trial reels) whose raw file is still missing when the LAST run before its post date reaches its gap step.
   - Sunday run (step 12): Monday's slot only. Every later slot this week still has a chance to get its raw before Wednesday.
   - Wednesday run (step 3d): Wednesday's slot (if its 11:30 AM time is still ahead) through Saturday's.
+- Never fill an offer post's slot (Clip Type "Offer clip") with a filler, and never put the offer line or its column X CTA on a filler. The offer clip can be built from any finished movement check of Josh's plus the offer line as on screen text (GUIDES AND CTAs, OFFER SPOTS). If there is no such footage, leave the slot empty and flag it.
 - Never replace a slot whose raw exists, even if the edit failed: that is a HELD POST, not a gap.
 - The planned topic is not lost. Leave its Production Queue row as it is, add "<date>: no raw by <run>; slot filled with <filler id>; topic needs a new date" to col S, and list it under REPLAN in the summary. Josh picks the new date; never re-date a row yourself.
 
@@ -40,18 +41,18 @@ Target: at least 4 READY entries that haven't been used. When there are fewer, a
 2. Download the session into its own folder, extract the audio (ffmpeg -vn -ac 1 -ar 16000 audio.wav) and run reel-engine transcribe on the WAV. Never let the engine transcribe the whole video during a render: render from a cut (step 5).
 3. Pick moments where Josh explains ONE point out loud in 30 to 75 s, with a clean first sentence and a clean last sentence. Skip any moment with swearing, small talk, a client's health detail beyond Client Consent col D, golf (that is Killer Golf Performance), or a claim that isn't in Josh's documents (cut around it, as FB03 cut a quad muscle claim, or skip it).
 4. Frame check each moment: a contact sheet every 10 s through it. A bystander who is clearly identifiable (face visible and large enough to recognize) must be cropped out with "zoom" and "focus_x" and checked again on the render; if a crop can't do it, skip the moment. Josh leaving the frame for more than a few seconds: skip it, or mark it HOLD.
-5. Render once to check it: cut the moment first, ffmpeg -ss <in minus 1> -i SOURCE -t <length plus 2> -c:v libx264 -preset veryfast -crf 16 -c:a copy cut.mp4, then render cut.mp4 with in/out shifted by the same amount. Spec defaults from rules/reel_engine.md engine c (auto_correct, auto_frame, color auto, captions and overlays "y": "auto", dead_time speech 0.6, watermark, endcard, loudnorm, music at 0.12). Look at 5 frames of the render: hook readable, captions off the face, Josh in frame, no bystander.
+5. Render once to check it: cut the moment first, ffmpeg -ss <in minus 1> -i SOURCE -t <length plus 2> -c:v libx264 -preset veryfast -crf 16 -c:a copy cut.mp4, then render cut.mp4 with in/out shifted by the same amount. Spec defaults from rules/reel_engine.md engine c (auto_correct, auto_frame, color auto, captions and overlays "y": "auto", dead_time speech 0.6, watermark, "endcard": false, loudnorm, music at 0.12). Look at 5 frames of the render: hook readable, captions off the face, Josh in frame, no bystander.
 6. Write the copy: hook (3 to 8 words, HEADLINES), caption body (no CTA line; the slot adds it), YouTube title. Every cue and claim in the copy must be something Josh says in the clip itself or that his documents cover (FEED WORDING SOURCES). Run REVIEW (lint and reviewer) on the batch.
 7. Save the batch as a NEW Dropbox file /Iron Gang Content Engine/10 Filler Bank/filler_bank_<YYYY-MM-DD>.json, in the format of filler_bank.json there (id, topic, source, people, status, notes, hook, caption_body, youtube_title, cta, review, engine_spec with "source": "SOURCE", used_on). Ids continue from the highest existing FB number. Status READY only with no open question; anything Josh must decide is "HOLD: <reason>" and goes in the summary under FILLER BANK HOLDS.
 8. Delete the downloaded session and the renders before the run ends.
 
 ## Building a filler at fill time
 
-Download the entry's source, cut each clip in its engine_spec as in step 5 above, download the music track named in the spec from /Royalty Free Music, render, look at 5 frames, then cover, captions with the slot CTA, review and schedule like any feed video. About 15 minutes per filler including the download.
+Download the entry's source, cut each clip in its engine_spec as in step 5 above, download the music track named in the spec from /Royalty Free Music, render, look at 5 frames, then the TRAIN WITH IRON GANG card (GUIDES AND CTAs, END CARD; set "endcard": false even if the saved spec says true), cover, captions with the slot CTA, review and schedule like any feed video. About 15 minutes per filler including the download.
 
 ## What the pilot found (12/15/2026)
 
 - About 1 usable clip per 14 minutes of session; most losses were bystanders in frame or Josh walking out of a handheld shot.
 - The engine transcribes the whole source video before rendering a clip unless you render from a cut; on a 41 minute 4K file that is 15 minutes.
 - The cloud machine needed libEGL for pose tracking (apt-get install -y libegl1) and the Engine Assets folder for the speech model.
-- The engine's end card (Engine Assets/brand/iron-gang/endcard.mp4) reads APPLY FOR COACHING, which GUIDES AND CTAs bans in posts. Open question for Josh since 12/13; until he answers, list it once in the summary of any run that posts a filler.
+- The engine's end card (Engine Assets/brand/iron-gang/endcard.mp4) reads APPLY FOR COACHING, which only offer posts may use. Answered 12/16/2026: fillers get the TRAIN WITH IRON GANG card (GUIDES AND CTAs, END CARD).

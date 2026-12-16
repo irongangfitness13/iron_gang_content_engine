@@ -46,7 +46,7 @@ tested BEFORE it posts. Its trial set runs Sunday to Wednesday of the week befor
 run posts the winning style as the main reel (runs/sunday.md steps 3c and 11b).
 
 1. EVERY main reel gets a set: every Production Queue video row (self test, myth, mechanism, proof, drill, Quick
-   Cues). Not carousels (they aren't reels), not stories, not exercise demos.
+   Cues). Not carousels (they aren't reels), not stories, not exercise demos, not offer posts (Clip Type "Offer clip", always J).
 2. A set has 6 trials to start: J (Josh's own edit, the control, posted as a trial so it faces the same non
    follower audience) plus one PURE version per reference: C, H, M, S, B (as in the preset table). About 4 main
    reels a week, so about 24 trials a week.

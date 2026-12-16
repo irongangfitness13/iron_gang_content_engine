@@ -6,7 +6,7 @@ WHEN: before each batch goes out. A batch is one of: the week's feed posts and c
 
 ## Step 1: the lint (mechanical)
 
-1. Write every piece of copy in the batch into review.json, one entry per piece: {"id": "<Clip ID or story date and slot> <what it is>", "kind": "<kind>", "text": "<exact words>"}. Kinds are listed at the top of scripts/copy_lint.py (overlay for on screen titles, hooks, covers and each story beat set written "BEAT 1 / BEAT 2 / BEAT 3"; label for card headers and exercise names; subject; youtube_title; caption; caption_tiktok; slide; story_text; script; email; gbp). Card formats (MYTH CHECK, ONE CUE, YOU ASKED) go in as story_text, not overlay.
+1. Write every piece of copy in the batch into review.json, one entry per piece: {"id": "<Clip ID or story date and slot> <what it is>", "kind": "<kind>", "text": "<exact words>"}. Add "offer": true to a piece that is one of the OFFER SPOTS, and to nothing else. Kinds are listed at the top of scripts/copy_lint.py (overlay for on screen titles, hooks, covers and each story beat set written "BEAT 1 / BEAT 2 / BEAT 3"; label for card headers and exercise names; subject; youtube_title; caption; caption_tiktok; slide; story_text; script; email; gbp). Card formats (MYTH CHECK, ONE CUE, YOU ASKED) go in as story_text, not overlay.
 2. Run python3 scripts/copy_lint.py review.json --names "<first names from the Client Consent tab, comma separated>". Never print the names list in a message.
 3. Fix every BLOCK and run it again until there are none. Look at every WARN and fix it or leave a one line reason in the summary.
 
@@ -24,7 +24,7 @@ The checklist (each piece):
 5. The disrupt carries exactly one hedge (probably, most likely, for most people, in my experience). Safety lines, red flags and guardrails carry none.
 6. Humor: one joke at most, never in a headline, cue or CTA, never about work, jobs, crimes or the reader; it points at the mechanism or the mistake. (HUMOR, rules/hard_rules.md)
 7. Coaching: nothing against rules/coaching_guardrails.md (hip driven knees, big-toe ball and inside heel, no sit back in a squat, no invented drill, test or claim, no diagnosis).
-8. CTA: the column X line word for word where a caption needs it; "free guide" only; no paid offer in a post. (rules/guides_and_ctas.md)
+8. CTA: the column X line word for word where a caption needs it; "free guide" only; no paid offer in a post, except the three OFFER SPOTS, which use the offer line word for word and no price but $400. No hashtags except #ad. (rules/guides_and_ctas.md)
 9. Nothing private: no client name, handle or health detail beyond what consent allows.
 10. Does it make sense with zero context? Subject lines especially.
 

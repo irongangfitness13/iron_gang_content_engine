@@ -12,8 +12,11 @@ Kinds:
   slide          carousel slide body
   story_text     story card text other than the three beats
   script         talking head or voiceover script, spoken hook
-  email          email body (may sell paid offers)
+  email          email body (ends on the apply line)
   gbp            Google Business post
+
+Add "offer": true to a piece that is one of the OFFER SPOTS in rules/guides_and_ctas.md (the offer post,
+the weekly offer story, the newsletter). It may name The Foundation Build and $400, and no other price.
 
 Usage:
   python3 scripts/copy_lint.py review.json [--names "Name1,Name2"]
@@ -28,7 +31,6 @@ import sys
 
 POST_KINDS = {"overlay", "label", "subject", "youtube_title", "caption", "caption_tiktok",
               "slide", "story_text", "script", "gbp"}
-NO_HASHTAG_KINDS = {"overlay", "label", "subject", "youtube_title", "slide", "story_text", "script", "email", "gbp"}
 HEADLINE_KINDS = {"overlay", "subject", "youtube_title"}
 
 I = re.IGNORECASE
@@ -38,20 +40,22 @@ CHECKS = [
     (re.compile(r"[‒–—―]"), "dash character (no dashes)", "BLOCK", None),
     (re.compile(r"\s--?\s"), "hyphen used as a dash", "BLOCK", None),
     (re.compile(r"\bJOSH:"), "JOSH: placeholder left in", "BLOCK", None),
-    # Guides and CTAs (posts only; emails may sell paid offers)
+    # Guides and CTAs (posts only; pieces marked "offer" skip the rules in OFFER_OK)
     (re.compile(r"\b(plans?|programs?)\b", I), "say free guide, never plan or program", "BLOCK", POST_KINDS),
     (re.compile(r"\b(rebuild plans?|low back rebuild|shoulder rebuild|knee rebuild|foundation build)\b", I),
      "paid offer named in a post", "BLOCK", POST_KINDS),
     (re.compile(r"\b(apply for coaching|book the consult|see if you'?re a fit)\b", I),
      "website sales CTA in a post", "BLOCK", POST_KINDS),
     (re.compile(r"(\$\s?\d|\bprice\b|\bpresale\b)", I), "price or presale in a post", "BLOCK", POST_KINDS),
+    (re.compile(r"\$\s?\d[\d,]*\s*(/|a |per )\s*mo(nth)?\b", I), "monthly price in public copy", "BLOCK", None),
     (re.compile(r"irongangfit\.com/knee", I), "knee guide is not live", "BLOCK", None),
     (re.compile(r"\b(?i:reply)\s+(?i:with\s+)?[\"']?(BACK|SHOULDER|KNEE)\b"), "emails never ask readers to reply BACK, SHOULDER or KNEE", "BLOCK", {"email"}),
     # Coaching guardrails
     (re.compile(r"\btripod\b", I), "tripod cue (say big-toe ball and inside heel)", "BLOCK", None),
+    (re.compile(r"\b(metatarsals?|pinky)\b", I), "foot wording (say big-toe ball and inside heel)", "BLOCK", None),
     (re.compile(r"\b(knees out|spread the floor)\b", I), "knees out cue", "BLOCK", None),
     (re.compile(r"\b(big toe heavy|(press|push|drive)(ing)? (down )?(through|into) the big toe|pressure on the big toe)\b", I),
-     "big toe pressure cue (say under the big toe metatarsal)", "BLOCK", None),
+     "big toe pressure cue (say big-toe ball and inside heel)", "BLOCK", None),
     (re.compile(r"\b(sit|sitting)( your| the)? hips back\b", I), "sit the hips back cue", "BLOCK", None),
     (re.compile(r"\b(push|pushing|send|sending)( your| the)? hips back\b", I), "hips back cue: fine for a hinge, never for a squat", "WARN", None),
     # Work and job metaphors (VOICE rule)
@@ -60,6 +64,13 @@ CHECKS = [
     (re.compile(r"\b(day off|doing (its|their|his|her|the) job|fill(s|ed|ing)? in for|cover(s|ed|ing)? for|\bboss\b|employee|fired|hired|quit(s|ting)?)\b", I),
      "possible work or job metaphor", "WARN", None),
 ]
+
+OFFER_OK = {"say free guide, never plan or program", "paid offer named in a post",
+            "website sales CTA in a post", "price or presale in a post"}
+OFFER_BAD = re.compile(r"\b(plans?|rebuild plans?|low back rebuild|shoulder rebuild|knee rebuild|book the consult|"
+                       r"see if you'?re a fit|presale|discount|credited|spots? left)\b", I)
+PRICE = re.compile(r"\$\s?(\d+(?:,\d{3})*)")
+KEYWORD = re.compile(r"\b(BACK|SHOULDER|KNEE)\b(?=.{0,40}\bguide\b)")
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿\U0001F000-\U0001F2FF]")
 HASHTAG = re.compile(r"(?<![\w&])#(\w+)")
@@ -76,24 +87,30 @@ def lint(pieces, names=()):
     name_res = [re.compile(r"\b" + re.escape(n.strip()) + r"\b", I) for n in names if n.strip()]
     for p in pieces:
         pid, kind, text = str(p.get("id", "?")), p.get("kind", "caption"), p.get("text", "") or ""
+        offer = p.get("offer") is True
         for rx, rule, sev, kinds in CHECKS:
             if kinds is not None and kind not in kinds:
+                continue
+            if offer and rule in OFFER_OK:
                 continue
             m = rx.search(text)
             if m:
                 out.append((sev, pid, rule, m.group(0)))
+        if offer:
+            for rx, rule in ((OFFER_BAD, "not allowed in an offer spot"), (KEYWORD, "guide keyword in an offer spot")):
+                if kind != "email" and rx.search(text):
+                    out.append(("BLOCK", pid, rule, rx.search(text).group(0)))
+            for amount in PRICE.findall(text):
+                if amount != "400":
+                    out.append(("BLOCK", pid, "only $400 is allowed in an offer spot", "$" + amount))
         for rx in name_res:
             if rx.search(text):
                 out.append(("BLOCK", pid, "client name in copy", "(name hidden)"))
         if EMOJI.search(text):
             out.append(("WARN", pid, "emoji", EMOJI.search(text).group(0)))
-        tags = HASHTAG.findall(text)
-        if kind in NO_HASHTAG_KINDS:
-            bad = [t for t in tags if t.lower() != "ad"]
-            if bad:
-                out.append(("BLOCK", pid, "hashtag where none belong", "#" + bad[0]))
-        if kind == "caption_tiktok" and not 3 <= len(tags) <= 5:
-            out.append(("WARN", pid, "TikTok wants 3 to 5 hashtags", str(len(tags))))
+        bad = [t for t in HASHTAG.findall(text) if t.lower() != "ad"]
+        if bad:
+            out.append(("BLOCK", pid, "hashtag where none belong", "#" + bad[0]))
         if kind == "overlay":
             for line in [l for l in re.split(r"\s*/\s*|\n", text) if l.strip()]:
                 n = len(words(line))
@@ -128,6 +145,16 @@ def self_test():
         ({"id": "k", "kind": "story_text", "text": "Sit your hips back #squat"}, {"sit the hips back cue", "hashtag where none belong"}),
         ({"id": "l", "kind": "email", "text": "Reply BACK to get in."}, {"emails never ask readers to reply BACK, SHOULDER or KNEE"}),
         ({"id": "m", "kind": "caption", "text": "Sam asked me this."}, {"client name in copy"}),
+        ({"id": "o", "kind": "caption", "offer": True, "text": "Before I write you anything, I watch you move. The Foundation Build is a movement assessment and a custom four-week program. It's $400, one time, and I take six a month. Apply at irongangfit.com/apply. You'll hear back within two business days."}, set()),
+        ({"id": "p", "kind": "caption", "text": "Before I write you anything, I watch you move. The Foundation Build is a movement assessment and a custom four-week program. It's $400, one time, and I take six a month. Apply at irongangfit.com/apply. You'll hear back within two business days."},
+         {"say free guide, never plan or program", "paid offer named in a post", "price or presale in a post"}),
+        ({"id": "q", "kind": "story_text", "offer": True, "text": "The Foundation Build is $350."}, {"only $400 is allowed in an offer spot"}),
+        ({"id": "r", "kind": "email", "text": "Coaching is $50 a month."}, {"monthly price in public copy"}),
+        ({"id": "s", "kind": "caption_tiktok", "text": "try this first #squat"}, {"hashtag where none belong"}),
+        ({"id": "t", "kind": "caption_tiktok", "text": "try this first"}, set()),
+        ({"id": "u", "kind": "story_text", "text": "Affiliate link. #ad"}, set()),
+        ({"id": "v", "kind": "slide", "text": "Press under the big toe metatarsal."}, {"foot wording (say big-toe ball and inside heel)"}),
+        ({"id": "w", "kind": "caption", "offer": True, "text": "Comment BACK for the guide. Apply now."}, {"guide keyword in an offer spot"}),
         ({"id": "n", "kind": "caption", "text": "Low-back pain? Push the floor away."}, set()),
     ]
     bad = 0

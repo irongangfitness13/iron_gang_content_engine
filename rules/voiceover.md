@@ -13,6 +13,7 @@ better than the first clone. Still a little off, but much closer"). The old Voic
 - NO: talking heads (Clip Type "Myth clip", or What to Film / Notes say talking head), carousels,
   stories, exercise demos, trial reels (a voiceover would change more than the style being tested), and
   a main reel whose trial winner is not J (the version that won had no voiceover). Never use the cloned voice to fake Josh speaking on camera.
+- NO: offer posts (Clip Type "Offer clip"). Josh says the offer himself, or it runs as on screen text.
 - NO when the row's Notes (col S) say "no VO".
 
 ## Folders (Dropbox)
