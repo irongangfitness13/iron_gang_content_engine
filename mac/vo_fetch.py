@@ -79,9 +79,18 @@ def run(dry):
     for link_file in links:
         clip = link_file.name[: -len(".vo.url")]
         mp3 = vo / f"{clip}.vo.mp3"
-        if mp3.exists() and mp3.stat().st_mtime >= link_file.stat().st_mtime:
+        try:
+            if mp3.exists() and mp3.stat().st_mtime >= link_file.stat().st_mtime:
+                continue
+            url = read_link(link_file)
+        except OSError as e:
+            # Dropbox on macOS keeps new files online-only; a background job can't make Dropbox
+            # download them and gets "Resource deadlock avoided" (found 12/16/2026). Skip this one
+            # and keep going instead of crashing the whole run.
+            log(f"WAIT {clip}: can't open the link file yet ({type(e).__name__}: {e}). Make the "
+                "'7 Voiceovers' folder available offline in Dropbox; see the README")
+            problems += 1
             continue
-        url = read_link(link_file)
         host = urllib.request.urlparse(url).hostname if url.startswith("https://") else None
         if host not in ALLOWED_HOSTS:
             log(f"SKIP {clip}: link is not an https Artlist link")

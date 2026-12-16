@@ -53,6 +53,15 @@ the path this prints:
 `/usr/bin/python3 -c "import sys; print(sys.base_prefix + '/Resources/Python.app')"`
 Stop it: `launchctl unload ~/Library/LaunchAgents/com.irongang.vofetch.plist`
 
+## If the log says "Resource deadlock avoided" or WAIT
+
+Dropbox keeps new files "online only" on your Mac until something opens them, and macOS won't let a
+background job make Dropbox download them. Fix it once (found 12/16/2026):
+
+1. In Finder, open your Dropbox folder, then `Iron Gang Content Engine`.
+2. Right-click `7 Voiceovers` and choose Make available offline. Wait for the green checkmark.
+3. Run the job once: `launchctl start com.irongang.vofetch`, then check the log for OK lines.
+
 ## Changing a voiceover
 
 Edit the script in `Dropbox/Iron Gang Content Engine/6 Voiceover Scripts/<Clip ID>.txt` before the
