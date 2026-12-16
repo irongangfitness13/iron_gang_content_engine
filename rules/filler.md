@@ -2,6 +2,8 @@
 
 Josh, 12/15/2026: "If I'm late getting raw video files together, I want you to: 1. Repost higher-performing previous posts/videos 2. Take stories and turn them into reels/posts 3. Run my long-form Riverside videos through the video editor to chop them up into usable short-form content. The idea is that I don't want dead space to happen on my social media and a random post or 2 that doesn't line up exactly with the plan won't have a negative effect (people won't remember what's in the queue and probably don't care anyway). The above list is not in order of how I would want them run - use your best judgement."
 
+Josh, 12/16/2026, added two sources: "Any exercise run through the Human Body Engineer application" and "Reels content about the athletic movements I already have running for stories. Relate these to adult athletes & parents, as well as more golf-specific (not in the same post; content can be reused to suit both reference angles)". Asked where golf versions go, he chose to post them on the Iron Gang accounts; asked how Body Engineer videos may be used, he chose "use them freely".
+
 Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching moments, 3 clips, 1 READY and 2 HOLD. Read "What the pilot found" before building anything.
 
 ## When a slot gets a filler
@@ -16,9 +18,30 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 ## What fills it, in this order
 
 1. FILLER BANK clip (long-form sessions). New teaching on your feed, Josh's own words, and the biggest supply. Use the oldest READY entry that hasn't been used (see "Used" below) and whose topic isn't the same as a feed post in the last 14 days or the next 7.
-2. STORY ARCHIVE reel. Only when no READY bank entry fits. Source: a file in /Iron Gang Content Engine/4 Stories Archive that shows Josh, or a client in Client Consent with col C "Yes" (tied by file name, per consent_and_health.md). A file named only with a date: look at a contact sheet and use it only if it shows Josh alone. Build it like a Saturday Quick Cues clip: muted, 15 to 30 s, the exercise name as a label, and ONE coach cue for that exact exercise taken from Josh's documents (FEED WORDING SOURCES level 1, matched by exercise name). No documented cue for that exercise: skip the file; never write a cue from general knowledge. Never a file used as a feed post in the last 90 days.
-3. REPOST. Not before 2027-01-15, and only after rules/performance.md allows recommendations. Candidates: a feed reel at least 60 days old whose Instagram skip rate and saves plus shares both beat Josh's own average for that platform (Performance tab, at least 3 rows to compare). Download it from Postiz or the Edited File Link, give it a NEW title overlay and a new first caption line (same claims, same coaching), and post it on Instagram and Facebook only. Never TikTok or YouTube: both tend to hold back re-uploads. Never repost the same video twice in 90 days.
-4. Nothing fits: leave the slot empty and put it at the top of the summary under GAPS NOT FILLED with the reason. An empty day is better than a post that breaks a rule.
+2. BODY ENGINEER lesson (Josh, 12/16/2026). A lesson video from /Iron Gang Content Engine/9 Body Engineer (see "Body Engineer lessons" below). Only when no READY bank entry fits.
+3. ATHLETIC REEL (Josh, 12/16/2026). One of Josh's athletic movement story clips, posted as a reel with ONE angle (see "Athletic reels" below). Only when nothing above fits.
+4. STORY ARCHIVE reel. Only when nothing above fits. Source: a file in /Iron Gang Content Engine/4 Stories Archive that shows Josh, or a client in Client Consent with col C "Yes" (tied by file name, per consent_and_health.md). A file named only with a date: look at a contact sheet and use it only if it shows Josh alone. Build it like a Saturday Quick Cues clip: muted, 15 to 30 s, the exercise name as a label, and ONE coach cue for that exact exercise taken from Josh's documents (FEED WORDING SOURCES level 1, matched by exercise name). No documented cue for that exercise: skip the file; never write a cue from general knowledge. Never a file used as a feed post in the last 90 days.
+5. REPOST. Not before 2027-01-15, and only after rules/performance.md allows recommendations. Candidates: a feed reel at least 60 days old whose Instagram skip rate and saves plus shares both beat Josh's own average for that platform (Performance tab, at least 3 rows to compare). Download it from Postiz or the Edited File Link, give it a NEW title overlay and a new first caption line (same claims, same coaching), and post it on Instagram and Facebook only. Never TikTok or YouTube: both tend to hold back re-uploads. Never repost the same video twice in 90 days.
+6. Nothing fits: leave the slot empty and put it at the top of the summary under GAPS NOT FILLED with the reason. An empty day is better than a post that breaks a rule.
+
+## Body Engineer lessons
+
+- Sources: <video>.lesson.mp4 files in a session folder of /Iron Gang Content Engine/9 Body Engineer. When a video has revisions (<video>.lesson-r2.mp4, -r3 and so on), use only the highest revision. Read only; never make, change, move or delete anything there (rules/reel_engine.md engine l).
+- People: Josh's own sessions are free to use. A client's session follows engine l 2: Client Consent col C and col D both "Yes", or skip it. Folder names hold names: never copy one anywhere.
+- Look before you use it: a contact sheet every 2 s. Skip the file, and say why under FILLER, if any frame shows a number, score, percentage or angle on screen, a word like measurement, test, score or diagnosis, a bystander you can identify, or a burned in cue that breaks SQUAT CUES or BIG TOE WORDING. Burned in text can't be fixed, only skipped.
+- Post it as it is: no hook overlay on top of its own text, the TRAIN WITH IRON GANG end card, the slot's CTA. The caption and title follow FEED WORDING SOURCES (the lesson's own cue lines are drafts, never a source). It is a teaching model: never call it a measurement, a test or a diagnosis, and never quote its numbers.
+- One lesson per filler slot, and never the same video (front or side of one set counts as one video) twice in 90 days. Log "FILLER: body engineer <session folder date> <video>" (the date only, never the folder's name).
+
+## Athletic reels
+
+- Sources: Stories tab rows with Type "Clip (power)" (jumps, throws, slams, power lunges, landing and braking drills), using the same raw file and in and out seconds the row names, from 4 Stories Archive or wherever its Source column says. Consent as in step 4 (STORY ARCHIVE). A story used in the last 14 days or a file used as a feed post in the last 90 days: skip it.
+- ONE angle per post, never both:
+  - ADULT ATHLETE AND PARENT angle: adults who used to play, still play rec sports, or want to keep up with their kids. Source for every line: FEED WORDING SOURCES level 1 (the matching Video Ideas row, the Myth Bank power row, Josh's progression rule "control first, then load"). Never show or name Josh's kids, and never show any child.
+  - GOLF angle: the same clip, told for golfers. Golf lines come ONLY from Josh's golf writing: the Killer Golf Performance page (irongang-website repo, pages/kgp.html; for example "We do not coach the swing", power "your nervous system can produce on demand", rotation you can actually reach, durability for eighty swings and four miles of walking) and any Video Ideas or Client Questions row tagged Golf or KGP. Never claim a drill changes the swing, adds distance or clubhead speed, or fixes a swing fault; never show a swing imitation. Nothing in those sources covers this clip: post the adult athlete angle instead.
+- The other angle of the same clip may post no sooner than 14 days later. Alternate angles across athletic reels.
+- Build it like a Quick Cues clip (muted or with music, 15 to 30 s, exercise name as a label) plus a hook for the angle (HEADLINES) and ONE coach cue for that exercise from Josh's documents. The story's own on screen text is not a source by itself.
+- Log "FILLER: athletic <adult|golf> <file name>".
+- Golf posts on the Iron Gang accounts are allowed for this source only (Josh, 12/16/2026). Emails, Client Questions, humor and the bank's long form moments still leave golf to Killer Golf Performance.
 
 ## Every filler post
 
@@ -27,7 +50,7 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 - Bank clips post on all four platforms at the slot's normal times (runs/sunday.md 7c). Reposts post on Instagram and Facebook only.
 - No trial reels, no voiceover, no 3D anatomy cutaway unless the clip's own words name a fault engine k covers.
 - Stories that point at the slot's video (Monday and Wednesday AM teasers, Friday's teaser) use a still from the filler clip, never from the missing raw.
-- Logging: write the filler id ("FILLER: FB03", "FILLER: archive <file name>" or "FILLER: repost <Clip ID>") and its Postiz ids into the original row's col S and col M, so the Performance step measures it. Performance rows for a filler get "filler" in col R Notes.
+- Logging: write the filler id ("FILLER: FB03", "FILLER: body engineer ...", "FILLER: athletic ...", "FILLER: archive <file name>" or "FILLER: repost <Clip ID>") and its Postiz ids into the original row's col S and col M, so the Performance step measures it. Performance rows for a filler get "filler" in col R Notes.
 
 ## Used
 
