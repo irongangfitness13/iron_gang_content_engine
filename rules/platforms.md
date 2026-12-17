@@ -32,6 +32,15 @@ Picking a platform champion (Sunday run, after step 13b, once 2026-12-27 has pas
 | YouTube | Instagram winner (default) | 12/17/2026 | none yet |
 | Facebook | Instagram winner (default) | 12/17/2026 | none yet |
 
+## Music on YouTube
+
+Josh, 12/17/2026: "Swap and add rule". On 12/17/2026 YouTube blocked the FB01 Short worldwide: Content ID matched "Dramatic HipHop" by Frostime (a track from the Royalty Free Music folder) to Elite Alliance Music. Tracks from that folder can be registered with Content ID even when their license allows commercial use.
+- Every video that goes to YouTube (main reels, filler, challengers, story reposts, Quick Cues, exercise demos) renders with NO music: drop "music" from the spec for the YouTube file. Instagram, Facebook and TikTok keep music per engine j.
+- Keep the voiceover or Josh's own voice when the video has one. Otherwise keep the gym audio only if no other person's voice or a song can be heard; else the file is silent.
+- A voice video can't have its music removed afterward, so render the YouTube file separately from the start. A video with no voice can just drop its audio track.
+- When Josh's own YouTube Audio Library tracks are added to Engine Assets in a folder named "YouTube Safe Music", YouTube files may use those, and only those.
+- If a claim email or a blocked video shows up, list it under HELD POSTS with the track name, and never reuse that track on any platform.
+
 ## Answer clips open on movement
 
 "You Asked" answer clips (CLIENT QUESTIONS) never open on Josh talking. The first frame shows the movement or position with the question on screen; Josh's answer comes as voiceover or after the first 2 seconds.
