@@ -38,7 +38,10 @@ Josh, 12/17/2026: "Swap and add rule". On 12/17/2026 YouTube blocked the FB01 Sh
 - Every video that goes to YouTube (main reels, filler, challengers, story reposts, Quick Cues, exercise demos) renders with NO music: drop "music" from the spec for the YouTube file. Instagram, Facebook and TikTok keep music per engine j.
 - Keep the voiceover or Josh's own voice when the video has one. Otherwise keep the gym audio only if no other person's voice or a song can be heard; else the file is silent.
 - A voice video can't have its music removed afterward, so render the YouTube file separately from the start. A video with no voice can just drop its audio track.
-- When Josh's own YouTube Audio Library tracks are added to Engine Assets in a folder named "YouTube Safe Music", YouTube files may use those, and only those.
+- YOUTUBE MUSIC (Josh, 12/17/2026: "I just uploaded several music clips from YouTubes free-use library into the royalty free folder. I added a tab specifically for YouTube"). YouTube files may use music ONLY from the Dropbox subfolder /Iron Gang Content Engine/Royalty Free Music/YouTube (tracks Josh took from the YouTube Audio Library). Never a track from the root Royalty Free Music folder on YouTube. Same volume, start and spacing rules as engine j; never the same track on two YouTube posts in the same week. A voice video still needs its own YouTube render (mix the YouTube track, not the IG one).
+- These YouTube tracks go to YouTube ONLY. Instagram, Facebook and TikTok never use them (their license was checked for YouTube, not the other apps); those keep picking from the root folder.
+- CREDIT: any YouTube track whose file name starts with "Kevin MacLeod" goes at the end of the YouTube description as "Music: <title> by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0". If a file name in the YouTube folder starts with "CREDIT", put "Music: <title> by <artist> (YouTube Audio Library)" at the end of the description. Other tracks need no line.
+- Log "YT music: <file name>" in the row's Notes. If the YouTube folder is empty or a download fails, the YouTube file goes out with no music (the rules above), not with a root-folder track.
 - If a claim email or a blocked video shows up, list it under HELD POSTS with the track name, and never reuse that track on any platform.
 
 ## Answer clips open on movement
