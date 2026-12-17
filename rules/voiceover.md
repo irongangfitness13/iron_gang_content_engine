@@ -15,6 +15,13 @@ better than the first clone. Still a little off, but much closer"). The old Voic
   a main reel whose trial winner is not J (the version that won had no voiceover). Never use the cloned voice to fake Josh speaking on camera.
 - NO: offer posts (Clip Type "Offer clip"). Josh says the offer himself, or it runs as on screen text.
 - NO when the row's Notes (col S) say "no VO".
+- YES: story reposts (Clip Type "Story repost", rules/platforms.md) that the Wednesday run picked.
+
+## AI labels (Josh, 12/17/2026: "Label AI voice posts")
+
+- Any post whose audio uses the Josh v2 clone gets the platform's AI label: TikTok setting "video_made_with_ai": true (works with DIRECT_POST only), YouTube setting "made_with_ai": true. Check integrationSchema first; if a setting is missing or renamed, create that post as a draft and list it under HELD POSTS.
+- Posts without the clone (no voiceover, Josh's own voice, a trial reel) get no label.
+- Log "AI label: TT, YT" in Production Queue col S.
 
 ## Folders (Dropbox)
 

@@ -58,15 +58,15 @@ Build (Sunday run, step 11c):
 - NO MUSIC (Josh, 12/17/2026: "Try this for now"). Keep the gym audio only if no other person's voice or a song can be heard; otherwise muted.
 - On screen text: the story's three lines (problem, why, cue), reworded only where they pointed at stories or the email. Hook on screen from frame 1. Keep all text out of the bottom fifth and the right side strip, where TikTok and YouTube put their buttons and caption.
 - End on a frame close to the first, so it loops. No end card on reposts; the caption carries the CTA.
-- Voiceover: not yet. Josh asked about adding his cloned voice to these; that waits on his decision about AI labels (below).
+- Voiceover (Josh, 12/17/2026: "This could also be a good use for automated voice overlay?" and "Label AI voice posts"): yes, in Josh v2 per VOICEOVERS, when the Wednesday run picked the clip and made the audio (runs/wednesday.md step 3a2). A repost Sunday picks itself, or whose audio is missing or fails the check, posts without one. Script: what the clip shows, the story's cue said for the ear, 35 to 55 words for 15 to 25 s. The on screen text then drops any line the narration already says.
 - REVIEW (rules/review.md) and the HOLD rule apply.
 
 Schedule and log:
-- Tuesday, Thursday and Sunday. TikTok at 6:30 PM ET (tiktok-business, DIRECT_POST, as in step 7b). YouTube at 3:15 AM ET the same day (public, title per above), so it stays clear of the upload quota.
+- Tuesday, Thursday and the following Sunday. TikTok at 6:30 PM ET (tiktok-business, DIRECT_POST, as in step 7b). YouTube at 3:15 AM ET the same day (public, title per above), so it stays clear of the upload quota.
 - Caption: the question first, one or two plain lines in Josh's voice, then a question back to the viewer. YouTube description the same.
 - Add a Production Queue row per repost: Clip ID "R-<MMDD>", Series "Story Repost", Clip Type "Story repost", TikTok and YouTube boxes only, Status "Scheduled", col S Notes "From story <date> <slot>: <file>". Step 13b measures them like any Posted row; they never count toward platform champions.
 - In the Stories row's Notes add "Reposted <Clip ID>".
 
-## AI labels (decision pending)
+## AI labels
 
-TikTok (video_made_with_ai) and YouTube (made_with_ai) have labels for realistic AI audio or video, and Postiz's YouTube instructions say to ask Josh before setting it. Main reels with the "Josh v2" cloned voiceover have posted to TikTok and YouTube without a label since 12/8/2026. Until Josh decides, nothing changes on main reels, and story reposts get no voiceover.
+Josh, 12/17/2026: "Label AI voice posts". Every post whose audio uses the Josh v2 clone, main reels and story reposts alike, sets the AI label: TikTok "video_made_with_ai": true, YouTube "made_with_ai": true. Details in VOICEOVERS "AI labels".
