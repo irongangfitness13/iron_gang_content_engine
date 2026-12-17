@@ -41,7 +41,7 @@ For each planned slot, rewrite the Production Queue row (keep Clip ID, Week, Pos
 - E Series: "You Asked".
 - F Idea: the question, shortened to a hook a viewer would type or say, still in the client's words (HEADLINES for length and the hedge).
 - G Clip Type: "Answer clip" for videos, "Carousel" for Thursday.
-- H What to Film: one talking head take of Josh answering in under 30 seconds, built from col E. If col E names a drill, test or exercise, add a short demo of it (the filming specs in runs/sunday.md step 13 apply). If Josh's footage already shows it (Exercise Demo Videos, 2 Raw Archive), name the file and skip the new demo. Carousel: "No filming. Built from Client Questions row: <question>".
+- H What to Film: the movement or position FIRST (PLATFORMS "Answer clips open on movement"), then one talking head take of Josh answering in under 30 seconds, built from col E. If col E names a drill, test or exercise, film a short demo of it to open on; if it names none, film the position or fault the question is about (the filming specs in runs/sunday.md step 13 apply). If Josh's footage already shows it (Exercise Demo Videos, 2 Raw Archive), name the file and skip the new demo. Carousel: "No filming. Built from Client Questions row: <question>".
 - I Client / Consent: "N/A (Josh demos)" unless the demo needs a client, then follow CONSENT AND HEALTH.
 - K Status: "To Film" ("To Build" for the carousel).
 - S Notes: "Client Questions: <question>", plus the Video Ideas row when col F names one.

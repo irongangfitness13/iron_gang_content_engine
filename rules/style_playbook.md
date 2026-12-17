@@ -79,7 +79,7 @@ Compare each trial with the J trial in its OWN set, never across topics. At 72 h
   more views and saves not lower.
 - Two or more codes beat J: more saves wins, then the lower skip rate.
 - Nothing beats J, J has no numbers, or the set never ran: the main reel is J.
-- The winner's style is re-cut from raw as the main reel on every platform (runs/sunday.md step 4).
+- The winner's style is re-cut from raw as the Instagram main reel. TikTok, YouTube and Facebook post their own platform champion, or the weekly challenger (rules/platforms.md); until a platform has a champion, it posts this winner (runs/sunday.md step 4).
 
 One set is one data point, and trial audiences vary a lot from post to post. A single win picks that week's
 reel; it does not change Josh's default style. That takes the weekly audit below.

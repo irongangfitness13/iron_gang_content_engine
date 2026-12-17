@@ -9,6 +9,7 @@ How runs measure feed posts. Added by Josh on 11/29/2026. The reading rules borr
 - YouTube: Views, Likes, Comments, Favorites. No watch time.
 - Facebook: Plays, Reactions, Engagement only.
 - Google Business: nothing (empty result).
+- Style: Performance col S holds the preset code posted on that platform (rules/platforms.md). Platform champions are picked from it.
 - Stories: not checked yet. Try once; if empty, log one Notes line and stop asking for story data.
 
 Watch time, retention, profile visits and link clicks for TikTok, YouTube and Facebook live only in each app's own dashboard. Never estimate them.
