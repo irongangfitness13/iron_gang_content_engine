@@ -55,9 +55,13 @@ Josh, 12/17/2026: "Swap and add rule". On 12/17/2026 YouTube blocked the FB01 Sh
 - Instagram and Facebook: the caption as now (step 6).
 - Still no hashtags anywhere except the required "#ad" (HARD RULE).
 
+## One post per day per platform
+
+Josh, 12/19/2026: "Keep it to one post per day". Each platform gets at most ONE feed post per calendar day (ET): Instagram, Facebook, TikTok and YouTube each. Feed posts (WEEKLY LAYOUT) come first; a story repost only goes to a platform on a day that platform has no feed post. Not counted: stories, Instagram trial reels (they go to non followers only, and their timing is set in runs/sunday.md step 11b) and the weekly Google Business post. Before scheduling anything, check postsListTool for that platform and day; if a post is already there, don't add another, and list the clash in the summary.
+
 ## Story reposts (TikTok and YouTube only)
 
-The 5:30 PM training clips in stories are short teaching videos already. Up to 3 a week also post as their own TikTok and YouTube posts.
+The 5:30 PM training clips in stories are short teaching videos already. Up to 3 a week also post as their own TikTok and YouTube posts, only on days those platforms have no feed post (ONE POST PER DAY).
 
 Which:
 - Stories rows with Type "Clip" or "Clip (power)" that ran at least 7 days ago, with a raw file that still exists (4 Stories Archive, or wherever the Source column says).
@@ -74,7 +78,7 @@ Build (Sunday run, step 11c):
 - REVIEW (rules/review.md) and the HOLD rule apply.
 
 Schedule and log:
-- Tuesday, Thursday and the following Sunday. TikTok at 6:30 PM ET (tiktok-business, DIRECT_POST, as in step 7b). YouTube at 3:15 AM ET the same day (public, title per above), so it stays clear of the upload quota.
+- Days: only days with no feed post on that platform (ONE POST PER DAY). Through week 7 that is Tuesday and the following Sunday on TikTok, and Tuesday, Thursday and the following Sunday on YouTube. From week 8 (WEEKLY LAYOUT) TikTok has a feed post every day, so reposts go to YouTube only, on Tuesday and Thursday (the carousel days, which have no YouTube post): at most 2 a week. A repost goes to each platform that has the day free; skip the platforms that don't. TikTok at 6:30 PM ET (tiktok-business, DIRECT_POST, as in step 7b). YouTube at 3:15 AM ET the same day (public, title per above), so it stays clear of the upload quota.
 - Caption: the question first, one or two plain lines in Josh's voice, then a question back to the viewer. YouTube description the same.
 - Add a Production Queue row per repost: Clip ID "R-<MMDD>", Series "Story Repost", Clip Type "Story repost", TikTok and YouTube boxes only, Status "Scheduled", col S Notes "From story <date> <slot>: <file>". Step 13b measures them like any Posted row; they never count toward platform champions.
 - In the Stories row's Notes add "Reposted <Clip ID>".

@@ -34,7 +34,9 @@ The list keeps growing, and it's also the map for what to post next. When step 1
 - The answer must come from Josh's notes in that row's col E, the Video Ideas row it names, or FEED WORDING SOURCES level 1 or 2. If answering it needs anything else, don't use it; list it under JOSH ANSWERS as "Suggested question: <question> (from row <n>)" so Josh can answer it.
 - Spoken and on screen, open with the question itself. Never "I get asked this a lot" or "someone asked me": nobody asked this one.
 - Production Queue col S: "Related to Client Questions row <n>". Never add it to the Client Questions tab (that tab holds only questions people really asked) and never fill that row's col I again.
-- At most 2 related questions a week, so the real questions stay the core.
+- No weekly cap (Josh, 12/19/2026, on thin answer notes: "This is where adding more that are similar in nature comes in"). Related questions can fill any of the five question slots, but a READY real question always takes a slot first when one fits.
+- Grow the list on purpose: each Sunday run, add up to 5 new related questions to the summary under SIMILAR QUESTIONS, each built from an answered row and already answerable from Josh's notes. Plan them into slots as needed; unused ones carry to next week.
+- Spread rules still apply: related questions count toward the same body area and theme limits as real ones.
 
 ## Question carousel (Tuesday)
 
