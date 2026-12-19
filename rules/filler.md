@@ -8,7 +8,8 @@ Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching 
 
 ## When a slot gets a filler
 
-- A FEED VIDEO slot (not the Thursday carousel, not stories, not trial reels) whose raw file is still missing when the LAST run before its post date reaches its gap step.
+- The Sunday video slot from week 8 (WEEKLY LAYOUT, rules/weekly_layout.md) is always built from the sources below, in their order, with no gap needed; it still follows every rule here.
+- A FEED VIDEO slot (not the Tuesday or Thursday carousel, not stories, not trial reels) whose raw file is still missing when the LAST run before its post date reaches its gap step.
   - Sunday run (step 12): Monday's slot only. Every later slot this week still has a chance to get its raw before Wednesday.
   - Wednesday run (step 3d): Wednesday's slot (if its 11:30 AM time is still ahead) through Saturday's.
 - Never fill an offer post's slot (Clip Type "Offer clip") with a filler, and never put the offer line or its column X CTA on a filler. The offer clip can be built from any finished movement check of Josh's plus the offer line as on screen text (GUIDES AND CTAs, OFFER SPOTS). If there is no such footage, leave the slot empty and flag it.

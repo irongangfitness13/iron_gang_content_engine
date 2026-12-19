@@ -2,6 +2,8 @@
 
 (Josh, 12/17/2026: "I want to have less of a highly planned and organized posting calendar and move more toward one that addresses client questions and general better information... The previous highly planned, sequenced social media felt too calculated and disingenuous." Approved as "Write question rules".)
 
+WEEKLY LAYOUT (rules/weekly_layout.md, Josh 12/19/2026) sets the days from week 8: Mon, Wed, Fri and Sun videos, a Tuesday question carousel, a Thursday technique carousel and the Saturday Quick Cue. Where this file says "the Thursday carousel", read "the Tuesday question carousel", and every question slot follows that file's order (READY rows, then related questions, then the topic pool).
+
 The feed answers real questions, one post at a time. The days, times, trial reels, offer posts, guide weeks and Saturday Quick Cues stay as they are. What goes away is the weekly series: no more one topic stretched across Monday, Wednesday, Thursday and Friday, no "part 2 next week", no cliffhangers.
 
 ## Where the questions live
@@ -64,7 +66,7 @@ Each Sunday summary lists up to 3 rows under JOSH ANSWERS: rows that aren't READ
 
 ## When the questions run low
 
-Count READY rows in every Sunday summary ("Questions ready: <n>, about <n / 4> weeks"). When a week can't fill all four slots with READY rows, fill the rest from the topic pool: the Video Ideas rows already named in later Production Queue weeks (week 8 onward, oldest first). Each pool topic becomes ONE standalone post written the same way, not a four post week, with S Notes "Pool: Video Ideas row <n>". A topic noted that way anywhere in the Production Queue is out of the pool. Never delete rows.
+Count READY rows in every Sunday summary ("Questions ready: <n>, about <n / 5> weeks"). When a week can't fill all four slots with READY rows, fill the rest from the topic pool: the Video Ideas rows already named in later Production Queue weeks (week 8 onward, oldest first). Each pool topic becomes ONE standalone post written the same way, not a four post week, with S Notes "Pool: Video Ideas row <n>". A topic noted that way anywhere in the Production Queue is out of the pool. Never delete rows.
 
 ## Logging
 

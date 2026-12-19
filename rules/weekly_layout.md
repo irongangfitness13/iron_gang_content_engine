@@ -1,0 +1,59 @@
+# Weekly layout: one post a day
+
+Josh, 12/19/2026: "Given the broader spectrum or range from which we are pulling video content from, I want to start posting daily." His layout: "One carousel that breaks down a common technique flaw that disrupts common coaching/trainer logic", one more carousel, and "5 video posts from the various sources". On the second carousel: "use client questions first, and use that list (it will continue growing) to expand into similar topics or questions. Replace my initial myth carousel with the client questions list".
+
+Starts week 8 (1/4/2027), the first week the Sunday run plans under CLIENT QUESTIONS (rules/client_questions.md). Weeks 6 and 7 stay as planned. This file decides WHAT posts on each day; CLIENT QUESTIONS decides which question each slot answers; FILLER (rules/filler.md) supplies footage when a slot has none.
+
+## The week (Monday to Sunday)
+
+| Day | Post | Source |
+|---|---|---|
+| Mon | Video | Question first; Josh films it ("To Film") |
+| Tue | QUESTION CAROUSEL | A Client Questions row (or a related question, below) |
+| Wed | Video | Question first; Josh films it |
+| Thu | TECHNIQUE CAROUSEL | A common technique flaw where the usual trainer cue or logic is the problem |
+| Fri | Video | Question first; Josh films it (guide weeks: low back or shoulder per CLIENT QUESTIONS) |
+| Sat | Video | Quick Cue, as now |
+| Sun | Video | Question first; NO new filming: built from the FILLER sources in their order (bank clip, Body Engineer, athletic reel, anatomy explainer, story archive) |
+
+Josh's filming load stays the same (Mon, Wed, Fri plus Quick Cues). Offer rows (W08, W12, W16 Wed) keep their day and count as that day's video. Case File weeks (W09, W13, W17): the Case File carousel takes Thursday when the client's issue was a technique flaw; otherwise it takes Tuesday.
+
+## Questions first, for every slot
+
+Each Mon, Tue, Wed, Fri and Sun slot answers one question, picked in this order:
+1. A READY Client Questions row (CLIENT QUESTIONS "Picking the questions" and its spread rules, applied across all five slots).
+2. A RELATED QUESTION (below).
+3. The topic pool (CLIENT QUESTIONS "When the questions run low").
+4. Sunday only: any FILLER source that fits the week's spread rules, with no question.
+The Thursday carousel also takes a READY row when one is about a technique flaw; otherwise it comes from a Video Ideas row (see "Technique carousel").
+
+## Related questions
+
+The list keeps growing, and it's also the map for what to post next. When step 1 has nothing that fits a slot:
+- Write ONE related question from an answered Client Questions row: the next thing a viewer with that question would ask (the same movement under another load, the same fault in another exercise, "what if it still hurts after that", the regression or progression). Keep it in plain viewer words.
+- The answer must come from Josh's notes in that row's col E, the Video Ideas row it names, or FEED WORDING SOURCES level 1 or 2. If answering it needs anything else, don't use it; list it under JOSH ANSWERS as "Suggested question: <question> (from row <n>)" so Josh can answer it.
+- Spoken and on screen, open with the question itself. Never "I get asked this a lot" or "someone asked me": nobody asked this one.
+- Production Queue col S: "Related to Client Questions row <n>". Never add it to the Client Questions tab (that tab holds only questions people really asked) and never fill that row's col I again.
+- At most 2 related questions a week, so the real questions stay the core.
+
+## Question carousel (Tuesday)
+
+- Built like the "You Asked" carousel (runs/sunday.md step 5), 7 to 10 slides, from the question's notes. Pick the week's question with the longest, most step by step notes for it; short one point answers go to video.
+- Posts Tuesday 11:30 AM ET to Instagram, Facebook and TikTok (photo post); no YouTube.
+- Nutrition, supplement, sleep and hormone questions: Josh's col E answer is the only source (no research of your own). Never a dose, a brand, a meal plan or "take this". End the carousel and caption with: "Talk to a registered dietitian or your doctor about what fits you." At most one of these a week (CLIENT QUESTIONS spread rule).
+
+## Technique carousel (Thursday)
+
+- One common technique flaw where the standard trainer cue or logic causes or hides the problem (for example a cue that fixes what you see but moves the fault somewhere else). Slides: the fault, the usual cue and why it falls short, what's really happening, the fix, a self check.
+- Source: a READY Client Questions row about a technique flaw first; then a Video Ideas row whose cues, mechanism and fault are Josh's (the row wins over the studio and over anything else). The "why the usual cue falls short" part must come from Josh's notes or FEED WORDING SOURCES level 1 or 2; never invent a contrarian take, and never name or mock another coach.
+- Posts Thursday 11:30 AM ET to Instagram, Facebook and TikTok (photo post); no YouTube. Google Business keeps Friday and uses this carousel's cover.
+
+## Sunday video
+
+- Planned with the rest of its week (the week runs Monday to Sunday), built and scheduled by the Sunday run that builds that week, at 11:30 AM ET (YouTube 3:15 AM ET) like every video.
+- Production Queue row "<week>-Sun", Clip Type "Answer clip" (or the filler type when it has no question), Status "To Build", What to Film "No filming: <source and file>".
+- If no FILLER source fits, the day stays empty and goes under GAPS NOT FILLED. An empty day is better than a weak post.
+
+## Check after 4 weeks
+
+On the first Sunday run after 2/1/2027, compare the Tuesday and Sunday posts with the Mon, Wed and Fri ones (Performance tab). If Tuesday or Sunday averages less than half their reach on Instagram, say so at the top of the summary and suggest dropping that day. Don't drop it yourself.
