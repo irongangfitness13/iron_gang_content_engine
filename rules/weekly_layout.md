@@ -50,6 +50,17 @@ The list keeps growing, and it's also the map for what to post next. When step 1
 - Source: a READY Client Questions row about a technique flaw first; then a Video Ideas row whose cues, mechanism and fault are Josh's (the row wins over the studio and over anything else). The "why the usual cue falls short" part must come from Josh's notes or FEED WORDING SOURCES level 1 or 2; never invent a contrarian take, and never name or mock another coach.
 - Posts Thursday 11:30 AM ET to Instagram, Facebook and TikTok (photo post); no YouTube. Google Business keeps Friday and uses this carousel's cover.
 
+## Carousel visuals and filming
+
+Josh, 12/20/2026: "When exercise execution or pain/injury/discomfort carousels are created, use still images and videos to help build a visual reference around the words and explanations used. Add these to the filming queue when they come up in the plan."
+- Applies to every Tuesday and Thursday carousel about how an exercise is done, or about pain, injury or discomfort (and any Case File carousel of either kind).
+- PLAN (Sunday run step 12b, 15 to 20 days out): go slide by slide through the planned carousel and list the shot each slide needs: the fault rep for the problem and why slides, the correct rep for the fix and cue slides, the setup for a drill, each rung of a ladder, the position for a self check. Pain carousels: Josh shows the position that provokes it and the change that eases it; never a client in pain, and never a face showing distress (COACHING GUARDRAILS, CONSENT AND HEALTH).
+- Reuse first: if Josh's footage already shows a slide's shot clearly (1 To Edit, 2 Raw Archive, 3 Stories Raw, Exercise Demo Videos, the week's own raws), name the file and seconds. Only the shots still missing go to filming.
+- Filming queue: put the missing shots in the carousel row's col H What to Film as "Carousel shots: slide <n> <shot>, ..." (side or 45 degree angle, whole body in frame, 3 to 5 s per shot, one clean rep each, no music in the room), set Status "To Film" and Film By like any row, and they appear in that week's shot list (step 13) under the carousel's Clip ID. When every shot is reused, keep "To Build".
+- BUILD (step 5): every slide that names a position, fault, test, drill, cue or rung gets a still from that footage (step 5a2, MOVEMENT CAROUSELS). Up to 2 slides may be short video instead (3 to 6 s, the rep the slide describes, slide text burned in by the engine, muted): on Instagram and Facebook only. TikTok photo posts take images only, so TikTok gets the still of that slide. If Postiz rejects a mixed carousel, use the stills everywhere and log "Video slides dropped" in col S.
+- Anatomy Studio side by sides can back up a slide (it is a teaching model, not a measurement or a diagnosis; keep that wording), but never replace Josh's real footage where the slide shows a movement.
+- If a shot still isn't filmed by build day, that slide uses an existing still or goes text only; never a generated image of a movement or a body. List it under CAROUSEL SHOTS MISSING in the summary.
+
 ## Sunday video
 
 - Planned with the rest of its week (the week runs Monday to Sunday), built and scheduled by the Sunday run that builds that week, at 11:30 AM ET (YouTube 3:15 AM ET) like every video.
