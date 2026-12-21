@@ -6,6 +6,17 @@ Josh, 12/16/2026, added two sources: "Any exercise run through the Human Body En
 
 Piloted 12/15/2026 on one 41 minute session with a consented client: 5 teaching moments, 3 clips, 1 READY and 2 HOLD. Read "What the pilot found" before building anything.
 
+## First: the YouTube demo library (overdue filming)
+
+Josh, 12/21/2026: "if a filming date runs overdue, use my YouTube library to find a suitable video to use (as long as one exists)".
+
+- When: a Production Queue row with Status "To Film" whose Film By date (col J) has passed and whose raw is still missing. Check it at Sunday step 12 (every row of the coming week) and again at Wednesday step 3d, BEFORE the filler order below. It also covers a carousel's missing "Carousel shots".
+- The library: Josh's own exercise demos already on his YouTube channel. Find them in the "Demo Library" tab (col A exercise, col B raw file, col C YouTube title) and in published YouTube posts titled "| Exercise Demo" (postsListTool). Build from the col B raw file in /Exercise Demo Videos/Raw Archive, never a download of the YouTube upload.
+- Suitable means the SAME exercise as the missing shot (col H or V): same equipment, same movement, same body position. A close relative (same muscles, different exercise) is not suitable when the script, on screen text or caption names the original exercise; list it under SUBSTITUTE NEEDS YES with the line that would have to change, and leave the row for the filler order. Never generate or rerecord a voiceover to make a demo fit.
+- Use only the missing shots. Shots the row already reuses stay as planned, and the post keeps its planned topic, script, caption and CTA, so it is NOT a filler.
+- Log it: col L gets the raw file path, col S "<date>: Film By passed; shot <n> from Demo Library row <r> (<YouTube title>)", and the summary lists it under DEMO LIBRARY USED.
+- Nothing suitable: say so in col S ("<date>: no demo match for shot <n>") and go on to the filler order below.
+
 ## When a slot gets a filler
 
 - The Sunday video slot from week 8 (WEEKLY LAYOUT, rules/weekly_layout.md) is always built from the sources below, in their order, with no gap needed; it still follows every rule here.
