@@ -116,6 +116,11 @@ def lint(pieces, names=()):
                 n = len(words(line))
                 if n > 8:
                     out.append(("BLOCK", pid, "on screen line over 8 words", str(n)))
+        if kind == "story_text" and not offer:
+            for sentence in re.split(r"(?<=[.?!])\s+|\s+/\s+|\n|\b(?:THE LIE|THE TRUTH):", text):
+                n = len(words(sentence))
+                if n > 10:
+                    out.append(("BLOCK", pid, "story card sentence over 10 words", str(n)))
         if kind == "subject" and len(text) > 45:
             out.append(("WARN", pid, "subject over about 45 characters", str(len(text))))
         if kind == "youtube_title" and len(text) > 60:
@@ -155,6 +160,8 @@ def self_test():
         ({"id": "u", "kind": "story_text", "text": "Affiliate link. #ad"}, set()),
         ({"id": "v", "kind": "slide", "text": "Press under the big toe metatarsal."}, {"foot wording (say big-toe ball and inside heel)"}),
         ({"id": "w", "kind": "caption", "offer": True, "text": "Comment BACK for the guide. Apply now."}, {"guide keyword in an offer spot"}),
+        ({"id": "x", "kind": "story_text", "text": "THE LIE: The hip machine is useless. / THE TRUTH: It builds those muscles fine. It probably just doesn't teach you to stay level on one leg."}, {"story card sentence over 10 words"}),
+        ({"id": "y", "kind": "story_text", "text": "My clients don't need the hip machine. / I train them to stand strong on one leg."}, set()),
         ({"id": "n", "kind": "caption", "text": "Low-back pain? Push the floor away."}, set()),
     ]
     bad = 0

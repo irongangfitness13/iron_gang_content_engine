@@ -21,12 +21,14 @@ The checklist (each piece):
 2. Plain words: no anatomy or coaching jargon in a headline or the first three spoken lines.
 3. Full sentences: every line Josh says or posts has a subject and a verb. Labels (exercise names, card headers, end card) are exempt. (VOICE, rules/hard_rules.md)
 4. One idea per headline, and Conor Harris' order where there's room: problem, connection, disrupt, fix.
-5. The disrupt carries exactly one hedge (probably, most likely, for most people, in my experience). Safety lines, red flags and guardrails carry none.
+5. The disrupt carries exactly one hedge (probably, most likely, for most people, in my experience). What Josh thinks his own clients need carries none. Safety lines, red flags and guardrails carry none.
 6. Humor: one joke at most, never in a headline, cue or CTA, never about work, jobs, crimes or the reader; it points at the mechanism or the mistake. (HUMOR, rules/hard_rules.md)
 7. Coaching: nothing against rules/coaching_guardrails.md (hip driven knees, big-toe ball and inside heel, no sit back in a squat, no invented drill, test or claim, no diagnosis).
 8. CTA: the column X line word for word where a caption needs it; "free guide" only; no paid offer in a post, except the three OFFER SPOTS, which use the offer line word for word and no price but $400. No hashtags except #ad. (rules/guides_and_ctas.md)
 9. Nothing private: no client name, handle or health detail beyond what consent allows.
 10. Does it make sense with zero context? Subject lines especially.
+11. On screen text (story cards included): one plain idea, understood on the first read. FIX any line that gives both sides, uses a double negative or needs the caption. (On screen text carries one plain idea, rules/headlines.md)
+12. Viewpoint: if the piece takes a side, is it Josh's side, stated first and plainly, for the people he trains? FIX a piece that defends what he sees no value in, or puts his view as THE LIE. (Say what Josh thinks, rules/headlines.md)
 
 ## Step 3: fix and record
 

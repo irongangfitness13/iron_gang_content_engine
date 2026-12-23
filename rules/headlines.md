@@ -20,6 +20,28 @@ Josh, 12/5/2026, after Alex Hormozi. When a headline or line pushes back on what
 - The same goes for strong claims in captions, story beats and emails.
 - Never hedge safety lines, red flags or the COACHING GUARDRAILS.
 
+## Say what Josh thinks (his viewpoint comes first)
+
+Josh, 12/23/2026, after pulling a story that called the hip abduction machine "useless" THE LIE and then defended the machine: "It wasn't strong enough in how it presented my viewpoint: for the people I train, it doesn't hold value. I'm not trying to put competitors on stage, I'm trying to build strong, resilient, 'athletes'."
+
+- Who Josh trains: people who want to be strong, resilient and athletic. Not physique or bodybuilding competitors getting ready for a stage. Judge every exercise, machine and method by what it does for them.
+- When a piece compares two ways to train, state Josh's side plainly, first. Never open by defending the thing he sees no value in, and never make his own view THE LIE on a myth card.
+- The people he trains are the limit on the claim, so the stance needs no hedge: "My clients don't need the hip machine." Hedge claims about the viewer or about what a method does to everyone (the section above). Never hedge what Josh thinks his own clients need.
+- Stay true. "It has no value for the people I train" is his view. "It does nothing" is false, because the machine does build muscle. The fair credit goes in the caption or a carousel slide, in one sentence, after his view.
+- Don't mock competitors or anyone who uses the machine. They have a different goal.
+- Never invent a stance. It comes from Josh's own words (this file, Video Ideas, Client Questions, Myth Bank col D he wrote or confirmed). If a row only gives both sides, use another topic for the story and ask him in the summary.
+
+## On screen text carries one plain idea
+
+Josh, 12/23/2026: "The wording was also confusing. Make the text overlays exceedingly understandable. Leave the nuance and deeper context to captions or carousels."
+
+- Applies to all on screen text: story cards (the body lines too, not only the title), story beats, reel overlays and covers.
+- One idea for the whole card or clip. The viewer gets it on the first read, with no caption and no earlier post.
+- 8 words or fewer per overlay line. 10 or fewer per sentence in story card text (scripts/copy_lint.py blocks longer ones).
+- No double negatives, no "it does X but it doesn't Y", and no pronoun whose meaning sits in another line.
+- Exceptions, fair credit, the mechanism and the evidence go in the caption or a carousel. A story has no caption, so if the idea needs a "but", it is not a story. Make it a feed post or a carousel, and pick a simpler idea for the story.
+- Red flags and safety lines are never cut to save words. If one doesn't fit, the idea isn't a story.
+
 ## Scripts too
 
 Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Production Queue col W Script / Talking Points, Trial Reels col F Spoken Hook, and any script written for Josh) follows this whole file.
@@ -34,6 +56,7 @@ Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Pr
 
 - "HIPS SPIN WHEN YOU ROTATE? / THEN YOUR LOW BACK TAKES THE TWIST." -> "LOW BACK DOING YOUR TWISTING? / YOUR HIPS SHOULD STAY STILL."
 - "MACHINES NEVER TEACH STANDING CONTROL." -> "THE HIP MACHINE DOESN'T TRAIN THIS."
+- Myth card, pulled by Josh 12/23/2026: "THE LIE: The hip machine is useless. THE TRUTH: It builds those muscles fine. It probably just doesn't teach you to stay level on one leg." -> "My clients don't need the hip machine. / I train them to stand strong on one leg."
 - "STRONG LEGS STILL NEED A STEADY PELVIS." -> "IT'S NOT YOUR BALANCE. IT'S YOUR HIPS."
 - "Your core isn't weak." (teaser) -> "Crunches not working?"
 - "IT'S NOT A BRIDGE" (reel title) -> "Core work hits your low back?"
