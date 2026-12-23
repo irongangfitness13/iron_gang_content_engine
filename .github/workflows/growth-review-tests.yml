@@ -1,0 +1,12 @@
+name: Growth review tests
+on:
+  push:
+    paths: ['scripts/growth_review.py', 'tests/test_growth_review.py', '.github/workflows/growth-review-tests.yml']
+  pull_request:
+    paths: ['scripts/growth_review.py', 'tests/test_growth_review.py']
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest tests.test_growth_review

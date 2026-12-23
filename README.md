@@ -12,6 +12,7 @@ Prompts, rules and scripts for the Iron Gang Fitness social media engine. The en
 - `vendor/social-media-skills/` Third party social media skills (MIT), pinned to one commit. rules/skills.md says which ones runs may load and that Josh's rules win.
 - Voiceovers: rules/voiceover.md, Wednesday step 3b (scripts) and Sunday step 3b (audio in the edit). `mac/` holds the helper that turns scripts into Josh's cloned voice with VoiceStudio; setup in mac/README.md.
 - Performance tracking: rules/performance.md plus Sunday step 13b log Postiz stats for each post to the tracker's Performance tab, one week after it goes live.
+- Growth review: runs/saturday.md picks at most one small change a week from the Performance tab (rules/growth_review.md, scripts/growth_review.py), logs it in the Growth Log tab, and Sunday step 12b applies it.
 - `docs/corrections_log.md` Every correction Josh has given and the rule it made.
 - `docs/launcher_prompt.md` The short prompt each scheduled task gets when it switches to this repo.
 
@@ -31,6 +32,7 @@ Edit the one file in `rules/` that owns it. Both runs read it on their next star
 | Task | Schedule |
 |---|---|
 | Sunday Content Check-In | Sun 7:47 AM |
+| Saturday Growth Review | Sat 8:37 PM |
 | Wednesday Stories Run | Wed 7:23 AM |
 | Tracker Status Sync | Daily 5:13 AM |
 | Daily Shot List | Mon to Sat 4:38 AM |

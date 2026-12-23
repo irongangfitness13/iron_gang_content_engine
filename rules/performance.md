@@ -30,4 +30,4 @@ Views and likes are context, not goals.
 - Compare a post with Josh's own recent posts on the same platform, never with other accounts or industry benchmarks.
 - Correlation is not cause. Say "posts with X tended to do Y", never "X caused Y".
 - COLLECTION PERIOD: until 2026-12-27 (four weeks of data), report the numbers only and make NO recommendations.
-- After that, at most 3 recommendations per week, each naming the posts that support it. Recommendations go to Josh. Never change the Production Queue, Series Playbook, schedule or any rule because of them.
+- After that, at most 3 recommendations per week, each naming the posts that support it. Recommendations go to Josh. The only change a run makes on its own because of the numbers is the one rules/growth_review.md allows (Josh, 12/23/2026). Never change a rule, the schedule, the Series Playbook, or a filmed or scheduled post because of them.
