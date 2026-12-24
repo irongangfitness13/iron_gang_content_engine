@@ -12,3 +12,16 @@
 - Voice: Josh's, blunt, dry, short (the James Smith style of plain talk). Lead with the payoff (the Hormozi rule: call out who it's for in the first second, then deliver, no wind up). Full sentences only and no work or job metaphors (VOICE rule, rules/hard_rules.md): "DOES YOUR HIP DROP ON ONE LEG?", not "HIP DROPS ON ONE LEG?"; "YOUR LOW BACK TAKES OVER WHEN YOUR ABS DON'T HOLD", not "YOUR LOW BACK NEVER CLOCKS OUT". No dashes, hashtags, emojis, names or handles.
 - If Josh is talking to camera with captions on: show only beat 1 at the top for the first 3 s and let his words carry the rest; if his words don't cover why it matters and the fix, add beats 2 and 3 as overlays when the captions pause.
 - Placement "y": "auto"; never over the face or the coached joint; out of the sticker band on manual stories. Log the three beats in Stories col E separated by " / ".
+
+## Background people (Josh, 12/24/2026)
+
+(every story: videos, photos, card stills, manual, gear, guide, email and offer stories, and any story reused as a repost)
+- A bystander is anyone in frame who isn't Josh or the client being coached. No bystander a viewer could recognize goes out: face visible and large enough to know who it is.
+- Look twice. Before the edit: a contact sheet of the raw stretch, one frame per second. After the render: full size frames, one per second, with the background enlarged. Small thumbnails hide faces.
+- If someone is recognizable, fix it in this order and stop at the first one that works:
+  1. Use another stretch of the same clip without them.
+  2. Crop them out with "zoom" and "focus_x", keeping the whole movement and the coached joint in frame.
+  3. Blur the area they move through. Josh or the client stays sharp in front, and the audio stays. Check the blurred file at least 3 frames per second, plus every moment someone crosses in front of them: no sharp face, arm or hair, and no ragged edge on Josh or the client.
+  4. Skip the file and use the next one. Name the skipped file and why in the summary.
+- Reflections in mirrors and windows count.
+- Log it in Stories col J: "Bystander: none", "cropped", "blurred" or "skipped <file>". If the raw clip still shows them, add "blur or skip if reused". Never describe or name the person.
