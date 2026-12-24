@@ -24,7 +24,7 @@ The checklist (each piece):
 5. The disrupt carries exactly one hedge (probably, most likely, for most people). Safety lines, red flags and guardrails carry none.
 6. Humor: one joke at most, never in a headline, cue or CTA, never about work, jobs, crimes or the reader; it points at the mechanism or the mistake. (HUMOR, rules/hard_rules.md)
 7. Coaching: nothing against rules/coaching_guardrails.md (hip driven knees, big-toe ball and inside heel, no sit back in a squat, no invented drill, test or claim, no diagnosis).
-8. CTA: the column X line word for word where a caption needs it; "free guide" only; no paid offer in a post, except the three OFFER SPOTS, which use the offer line word for word and no price but $400. No hashtags except #ad. (rules/guides_and_ctas.md)
+8. CTA: the column X line word for word where a caption needs it (a filler follows "Filler CTA" in rules/filler.md: FIX a closing question that isn't about what its own video shows); "free guide" only; no paid offer in a post, except the three OFFER SPOTS, which use the offer line word for word and no price but $400. No hashtags except #ad. (rules/guides_and_ctas.md)
 9. Nothing private: no client name, handle or health detail beyond what consent allows.
 10. Does it make sense with zero context? Subject lines especially.
 11. On screen text (story cards included): one plain idea, understood on the first read. FIX any line that gives both sides, uses a double negative or needs the caption. (On screen text carries one plain idea, rules/headlines.md)

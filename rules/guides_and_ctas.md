@@ -1,7 +1,7 @@
 # Guides and CTAs
 
 (Josh, 11/22/2026; source: Brand Book > CTA Copy > "Free guide CTAs (social posts)", plus the Series Playbook "Guide CTA rules" and "Email list rules" rows)
-- Every post's CTA is in Production Queue column X. Use it word for word as the closing line of every caption on every platform (TikTok lowercase). If column X is blank, use the series engagement CTA from the Series Playbook.
+- Every post's CTA is in Production Queue column X. Use it word for word as the closing line of every caption on every platform (TikTok lowercase). If column X is blank, use the series engagement CTA from the Series Playbook. Only a filler post may swap the line, per "Filler CTA" in rules/filler.md.
 - Friday posts carry the week's guide ask ("Comment BACK and I'll send you the free guide."). Extra guide mentions are fine when the place or wording differs: the Saturday Quick Cues outro card, the last carousel slide in low back weeks, the Tuesday guide story, and the Friday Google Business post.
 - Guide weeks (Josh, 12/16/2026): BACK in weeks 9, 10, 14 and 16, SHOULDER in week 11. Every other week from week 6 to 17 the Friday post asks a question, and Saturday has no guide card. Column X always has the exact line. From week 8 the weeks are question led (rules/client_questions.md): the guide weeks stay, and the run puts a low back question (BACK) or a shoulder question (SHOULDER) in that week's Friday slot so the guide line fits.
 - Keyword words BACK, SHOULDER and KNEE in posts only ever mean "send me the free guide". Never put them next to buying, presale, price or "plan". Josh's nurture emails use reply BACK for a paid presale, so posts must never sound like that.
