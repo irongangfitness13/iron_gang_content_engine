@@ -6,3 +6,15 @@
   2. JOSH'S REFERENCES (the three lists in rules/myths.md, by category), only for a point his documents don't cover. Say it in Josh's voice, never name a reference in a post, and note in Production Queue col S which reference you used with its link. Never invent, guess or stretch a reference's view. If a reference disagrees with his documents, his documents win; note the disagreement in col S.
   3. RESEARCH: never on your own for feed posts. When neither his documents nor his references cover a cue, mechanism or claim the post needs, STOP before researching: leave that line out (or cut it back to what his documents support), write "JOSH: check wording: <the point, and where it would go>" in col S, and list it in the summary under WORDING CHECKS. Josh checks it and decides whether to answer it himself or have you research it.
 - This applies to feed posts only. Myth cards, the email Myth Check and fact check Client Questions rows still follow rules/myths.md.
+
+## Nutrition
+
+(Josh, 12/24/2026: "I recently made a major update in the training and nutrition workbooks. review those workbooks and make any necessary updates to the social media schedule".)
+
+The source is "NUTRITION TEMPLATE.md" (rules/sources.md item 8). It is private. Read it before writing any nutrition post, story, myth card or email.
+- Only the rules in its section 7 are Josh's decisions. Everything else in the file, and in the topic files next to it, is a working draft or course notes: never use it as the reason for a claim in a post.
+- Never write a line that breaks a section 7 rule or repeats a section 9 line. If a planned line does, cut it and list it under WORDING CHECKS.
+- For a question post, Josh's own answer in Client Questions col E still comes first and stays the only source of the answer (rules/client_questions.md, rules/weekly_layout.md). Section 7 is the check on that answer. If the two disagree, don't post it: list the row under JOSH ANSWERS with the rule number.
+- Never name a course, book or teacher from the notes in public copy, and never copy their text, quotes or study numbers.
+- Never turn a rule into advice for one person: no calorie target, meal plan, supplement dose or lab reading. Protein, fat and calorie numbers stay out of posts unless Josh wrote that number in col E.
+- Name the rule number in Production Queue col S when you use one.

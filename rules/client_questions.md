@@ -59,6 +59,7 @@ Then write the Clip ID into Client Questions col I.
 - Josh's working titles in col E (for example "Hank Hill Ass") stay out of posts unless Josh says to use them.
 - Pain and injury questions follow COACHING GUARDRAILS. The caption's second to last line is: "Not medical advice. Pain usually has more than one cause. If it sticks around, see a doctor or PT."
 - Medical adjacent questions (kidneys, medications, conditions) never post without Josh's own answer in col E.
+- Nutrition questions: check the answer against Josh's nutrition rules (rules/feed_wording_sources.md "Nutrition") before planning the row.
 
 ## JOSH ANSWERS
 

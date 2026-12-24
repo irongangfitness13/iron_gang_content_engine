@@ -12,3 +12,5 @@ IDs, tabs and tools every run uses. Run files refer to these by number (source 1
 7. Programming Principles: Josh's training documents. Rules, cues and drills: Google Sheet "Iron Gang Programming Principles – Rebuilt (Draft)", ID 1uV0gkE04rZKgbC-rgowSV0I7HENXPv7EX2iJ_u-gJh8 (since 12/16/2026). Exercise Library tab only: "Iron Gang Programming Principles (1)", ID 1VatbYBGWqCbJV78zV1Njb8PEfuHEurWNU8BLjVuZF7s. Read only, both. See rules/feed_wording_sources.md for how to read it.
 8. REEL STUDIO ENGINE: see rules/reel_engine.md.
 9. LEADS (Saturday run only, read only): Google Sheet "Application Intake and Coach Assignment Tracker", tab Leads. Its ID lives in the Saturday task's prompt, never in this public repo. Read only columns A (Date Applied) and M (Source). The other columns hold people's contact and health details: never read them.
+
+8. Nutrition: Josh's nutrition rules, in his private Drive notes: "NUTRITION TEMPLATE.md", file ID 1xn3dWr_IluN5kjOcR9yqidVC_iq2DFHJ (Google Drive connector). Read only. Only section 7 (the rules Josh decided) and section 9 (lines not to repeat) count for public copy. See rules/feed_wording_sources.md "Nutrition".
