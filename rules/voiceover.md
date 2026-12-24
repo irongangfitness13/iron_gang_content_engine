@@ -77,7 +77,8 @@ Josh's Mac (mac/vo_fetch.py, mac/README.md) downloads it into Dropbox for Sunday
 - Every cue, mechanism and claim follows rules/feed_wording_sources.md. If a line would need research,
   leave it out and add the usual "JOSH: check wording" note. Rules in rules/coaching_guardrails.md
   apply word for word (big toe wording, squat cues, never invent).
-- Josh's voice (Brand Book, iron-gang-voice skill): first person, short, dry, spoken. Write for the
+- Josh's voice (Brand Book, iron-gang-voice skill): short, dry, spoken straight to one viewer as "you", never about Josh or
+  his clients ("Talk to the viewer, not about Josh", rules/headlines.md). Write for the
   ear: no abbreviations, no symbols, numbers as words ("three sets"), no lists, no dash punctuation. Full sentences only
   and no work or job metaphors (VOICE rule, rules/hard_rules.md).
   Read it out loud in your head; cut anything Josh wouldn't say in the gym.

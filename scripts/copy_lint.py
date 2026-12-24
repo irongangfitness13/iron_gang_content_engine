@@ -58,6 +58,9 @@ CHECKS = [
      "big toe pressure cue (say big-toe ball and inside heel)", "BLOCK", None),
     (re.compile(r"\b(sit|sitting)( your| the)? hips back\b", I), "sit the hips back cue", "BLOCK", None),
     (re.compile(r"\b(push|pushing|send|sending)( your| the)? hips back\b", I), "hips back cue: fine for a hinge, never for a squat", "WARN", None),
+    # Talk to the viewer, not about Josh (rules/headlines.md)
+    (re.compile(r"\b(my clients?|(people|clients) I (train|coach|work with)|I (don'?t )?(train|coach)|I want them|in my experience)\b", I),
+     "about Josh (say it to the viewer as you)", "BLOCK", None),
     # Work and job metaphors (VOICE rule)
     (re.compile(r"\b(overtime|clock(s|ed|ing)? (in|out)|call(s|ed|ing)? in sick|job description|corner office|payroll|paying the bill|demoted|promotion)\b", I),
      "work or job metaphor", "BLOCK", None),
@@ -74,7 +77,7 @@ KEYWORD = re.compile(r"\b(BACK|SHOULDER|KNEE)\b(?=.{0,40}\bguide\b)")
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿\U0001F000-\U0001F2FF]")
 HASHTAG = re.compile(r"(?<![\w&])#(\w+)")
-HEDGE = re.compile(r"\b(probably|most likely|for most people|in my experience|might|may)\b", I)
+HEDGE = re.compile(r"\b(probably|most likely|for most people|might|may)\b", I)
 DISRUPT = re.compile(r"\b(isn'?t|is not|aren'?t|won'?t|not your|not the|never|stop)\b", I)
 
 
@@ -130,7 +133,7 @@ def lint(pieces, names=()):
             if kind != "script":
                 first = text
             if DISRUPT.search(first) and not HEDGE.search(first) and not first.rstrip().endswith("?"):
-                out.append(("WARN", pid, "disrupt may need one hedge (probably, most likely, for most people, in my experience)",
+                out.append(("WARN", pid, "disrupt may need one hedge (probably, most likely, for most people)",
                             DISRUPT.search(first).group(0)))
     return out
 
@@ -144,7 +147,7 @@ def self_test():
         ({"id": "e", "kind": "caption", "text": "Your glutes are pulling overtime."}, {"work or job metaphor"}),
         ({"id": "f", "kind": "slide", "text": "Use a tripod foot and push knees out."}, {"tripod cue (say big-toe ball and inside heel)", "knees out cue"}),
         ({"id": "g", "kind": "overlay", "text": "THIS IS A VERY LONG LINE THAT HAS TOO MANY WORDS"}, {"on screen line over 8 words"}),
-        ({"id": "h", "kind": "subject", "text": "Your core isn't weak"}, {"disrupt may need one hedge (probably, most likely, for most people, in my experience)"}),
+        ({"id": "h", "kind": "subject", "text": "Your core isn't weak"}, {"disrupt may need one hedge (probably, most likely, for most people)"}),
         ({"id": "i", "kind": "overlay", "text": "Your core (probably) isn't the problem"}, set()),
         ({"id": "j", "kind": "caption", "text": "Squat with a plank first. Comment BACK and I'll send you the free guide."}, set()),
         ({"id": "k", "kind": "story_text", "text": "Sit your hips back #squat"}, {"sit the hips back cue", "hashtag where none belong"}),
@@ -161,7 +164,9 @@ def self_test():
         ({"id": "v", "kind": "slide", "text": "Press under the big toe metatarsal."}, {"foot wording (say big-toe ball and inside heel)"}),
         ({"id": "w", "kind": "caption", "offer": True, "text": "Comment BACK for the guide. Apply now."}, {"guide keyword in an offer spot"}),
         ({"id": "x", "kind": "story_text", "text": "THE LIE: The hip machine is useless. / THE TRUTH: It builds those muscles fine. It probably just doesn't teach you to stay level on one leg."}, {"story card sentence over 10 words"}),
-        ({"id": "y", "kind": "story_text", "text": "My clients don't need the hip machine. / I train them to stand strong on one leg."}, set()),
+        ({"id": "y", "kind": "story_text", "text": "You probably don't need the hip machine. / Get strong on one leg instead."}, set()),
+        ({"id": "z", "kind": "caption", "text": "My clients don't need the hip machine."}, {"about Josh (say it to the viewer as you)"}),
+        ({"id": "aa", "kind": "caption", "text": "Tell me in the comments and I'll send you the free guide."}, set()),
         ({"id": "n", "kind": "caption", "text": "Low-back pain? Push the floor away."}, set()),
     ]
     bad = 0

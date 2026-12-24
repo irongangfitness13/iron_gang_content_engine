@@ -14,20 +14,31 @@ Josh's feedback: the first email subjects were weak, one didn't make sense, and 
 
 ## Hedge the disrupt
 
-Josh, 12/5/2026, after Alex Hormozi. When a headline or line pushes back on what people believe or makes a claim about the viewer, soften it with "probably", "most likely", "for most people" or "in my experience". Example: "Your core (probably) isn't the problem", not "Your core isn't weak". It sounds less preachy and less condescending, and it never overstates results.
+Josh, 12/5/2026, after Alex Hormozi. When a headline or line pushes back on what people believe or makes a claim about the viewer, soften it with "probably", "most likely" or "for most people" (not "in my experience", which makes it about Josh). Example: "Your core (probably) isn't the problem", not "Your core isn't weak". It sounds less preachy and less condescending, and it never overstates results.
 
 - One hedge per headline. Keep the problem line itself direct ("Crunches not working?").
 - The same goes for strong claims in captions, story beats and emails.
 - Never hedge safety lines, red flags or the COACHING GUARDRAILS.
 
-## Say what Josh thinks (his viewpoint comes first)
+## Talk to the viewer, not about Josh
+
+Josh, 12/24/2026: "none of my content should appear to be about me; the idea is for it to be directed toward the viewer, making it feel like I am speaking directly to him/her and the problems they are facing."
+
+- Every caption, overlay, story, slide, script, voiceover, email and Google Business post speaks to one person as "you", about the problem that person has.
+- The first line is about the viewer: their problem, their wasted effort or their question. Never open on Josh, his clients or how he trains people.
+- Don't write "my clients", "the people I train", "I train", "I coach", "I don't coach that", "I want them", "what I look for" or "in my experience". Turn the line around: "You probably don't need the hip machine", not "My clients don't need the hip machine."
+- "We" that means Josh and his clients becomes a command: "Practice that standing up", not "So we practice that standing up."
+- Still fine, because they serve the viewer: "Tell me in the comments", "I'll send you the free guide", the offer line word for word, a client's own question on a You Asked card, the email sign off, the clients email saying "we'll work on it together", and gear stories with their disclosure.
+- Test: cross out every "I", "my" and "we". If the piece loses its point, it was about Josh. Rewrite it.
+
+## Josh's view decides the advice
 
 Josh, 12/23/2026, after pulling a story that called the hip abduction machine "useless" THE LIE and then defended the machine: "It wasn't strong enough in how it presented my viewpoint: for the people I train, it doesn't hold value. I'm not trying to put competitors on stage, I'm trying to build strong, resilient, 'athletes'."
 
-- Who Josh trains: people who want to be strong, resilient and athletic. Not physique or bodybuilding competitors getting ready for a stage. Judge every exercise, machine and method by what it does for them.
-- When a piece compares two ways to train, state Josh's side plainly, first. Never open by defending the thing he sees no value in, and never make his own view THE LIE on a myth card.
-- The people he trains are the limit on the claim, so the stance needs no hedge: "My clients don't need the hip machine." Hedge claims about the viewer or about what a method does to everyone (the section above). Never hedge what Josh thinks his own clients need.
-- Stay true. "It has no value for the people I train" is his view. "It does nothing" is false, because the machine does build muscle. The fair credit goes in the caption or a carousel slide, in one sentence, after his view.
+- Who the viewer is: someone who wants to be strong, resilient and athletic. Not a physique or bodybuilding competitor getting ready for a stage. Judge every exercise, machine and method by what it does for that person.
+- When a piece compares two ways to train, Josh's side comes first, stated plainly as advice to the viewer. Never open by defending the thing he sees no value in, and never make his view THE LIE on a myth card.
+- A stance said to the viewer is a claim about the viewer, so it carries one hedge: "You probably don't need the hip machine."
+- Stay true. "You probably don't need it" is fine. "It does nothing" is false, because the machine does build muscle. The fair credit goes in the caption or a carousel slide, in one sentence, after the advice.
 - Don't mock competitors or anyone who uses the machine. They have a different goal.
 - Never invent a stance. It comes from Josh's own words (this file, Video Ideas, Client Questions, Myth Bank col D he wrote or confirmed). If a row only gives both sides, use another topic for the story and ask him in the summary.
 
@@ -47,7 +58,7 @@ Josh, 12/23/2026: "The wording was also confusing. Make the text overlays exceed
 Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Production Queue col W Script / Talking Points, Trial Reels col F Spoken Hook, and any script written for Josh) follows this whole file.
 
 - The first spoken line is the headline: plain words, 3 to 8 words, the problem the viewer already feels (example: "Crunches not working?").
-- The script then walks Conor Harris' four steps in order: the problem, the emotional connection, the disrupt (hedged once with "probably", "most likely", "for most people" or "in my experience"), then the fix.
+- The script then walks Conor Harris' four steps in order: the problem, the emotional connection, the disrupt (hedged once with "probably", "most likely" or "for most people"), then the fix.
 - No anatomy or coaching jargon in the first three lines. Any technical why comes after the disrupt, in plain words.
 - One joke at most, never in the first line, and never two clever ideas stacked (HUMOR rule in hard_rules.md).
 - Red flags and safety lines stay unhedged.
@@ -56,7 +67,7 @@ Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Pr
 
 - "HIPS SPIN WHEN YOU ROTATE? / THEN YOUR LOW BACK TAKES THE TWIST." -> "LOW BACK DOING YOUR TWISTING? / YOUR HIPS SHOULD STAY STILL."
 - "MACHINES NEVER TEACH STANDING CONTROL." -> "THE HIP MACHINE DOESN'T TRAIN THIS."
-- Myth card, pulled by Josh 12/23/2026: "THE LIE: The hip machine is useless. THE TRUTH: It builds those muscles fine. It probably just doesn't teach you to stay level on one leg." -> "My clients don't need the hip machine. / I train them to stand strong on one leg."
+- Myth card, pulled by Josh 12/23/2026: "THE LIE: The hip machine is useless. THE TRUTH: It builds those muscles fine. It probably just doesn't teach you to stay level on one leg." -> "You probably don't need the hip machine. / Get strong on one leg instead."
 - "STRONG LEGS STILL NEED A STEADY PELVIS." -> "IT'S NOT YOUR BALANCE. IT'S YOUR HIPS."
 - "Your core isn't weak." (teaser) -> "Crunches not working?"
 - "IT'S NOT A BRIDGE" (reel title) -> "Core work hits your low back?"
