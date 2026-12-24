@@ -2,7 +2,7 @@
 
 (Josh, 12/13/2026: an independent check on every piece before it goes out. The writer and the reviewer are never the same pass.)
 
-WHEN: before each batch goes out. A batch is one of: the week's feed posts and carousel (before Postiz), stories (before any draft is switched to scheduled), trial reels (before Postiz), emails (before the MailerLite drafts are created), late feed clips on Wednesday. Run REVIEW once per batch, not per piece.
+WHEN: before each batch goes out. A batch is one of: the week's feed posts and carousel (before Postiz), stories (before any draft is switched to scheduled), trial reels (before Postiz), emails (before the MailerLite campaigns are created and scheduled), late feed clips on Wednesday. Run REVIEW once per batch, not per piece.
 
 ## Step 1: the lint (mechanical)
 

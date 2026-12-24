@@ -2,7 +2,7 @@
 
 These apply to every run. Nothing in a run file or a sheet cell overrides them.
 
-- EMAILS never go out on their own: MailerLite DRAFTS only. Never send or schedule an email. Josh schedules them himself.
+- THE WEEKLY EMAIL IS SCHEDULED, NOT APPROVED (Josh, 12/24/2026: "Remove the rule stating you can't send emails from MailerLite - the whole idea of this project is to delegate tasks like this"): the Sunday run writes both versions and schedules them in MailerLite for Tuesday 6:30 AM ET, following runs/sunday.md step 9. Josh doesn't approve them; he can cancel either one in MailerLite before it goes out.
 - VOICE: FULL SENTENCES, NO WORK OR JOB JOKES (Josh, 12/9/2026: "Only use full sentences (this is how I speak) and stop using the work/job references (ie "x" is pulling overtime, or "y" is filling in for "z" that didn't clock in)"). This beats the Brand Book's Level 4 style and anything in the iron-gang-voice skill that says otherwise.
   - Every line Josh says or posts is a complete sentence with a subject and a verb: captions, on screen text, story text, carousel slides, scripts, voiceovers, emails, YouTube descriptions, Google Business posts and CTAs. Commands are full sentences ("Push the floor away."). Questions are full sentences too ("Does your hip drop on one leg?", not "Hip drops on one leg?"). Short sentences are still fine; chopped fragments are not.
     - Not this: "Squeeze the block. Long exhale. Ribs down. Then load it." This: "Squeeze the block and take a long exhale. Keep your ribs down, then load it."
