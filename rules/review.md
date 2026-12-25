@@ -20,7 +20,7 @@ The checklist (each piece):
 1. Half asleep test: would someone scrolling with one thumb get the headline in one second and see their own problem? (rules/headlines.md)
 2. Plain words: no anatomy or coaching jargon in a headline or the first three spoken lines.
 3. Full sentences: every line Josh says or posts has a subject and a verb. Labels (exercise names, card headers, end card) are exempt. (VOICE, rules/hard_rules.md)
-4. One idea per headline, and Conor Harris' order where there's room: problem, connection, disrupt, fix.
+4. One idea per headline, and Problem → Pain → Disrupt → Solution in every piece (rules/headlines.md). FIX a one line headline with no felt problem and pain in it, and FIX a caption or script that skips a step or puts the hedge after the fix.
 5. The disrupt carries exactly one hedge (probably, most likely, for most people). Safety lines, red flags and guardrails carry none.
 6. Humor: one joke at most, never in a headline, cue or CTA, never about work, jobs, crimes or the reader; it points at the mechanism or the mistake. (HUMOR, rules/hard_rules.md)
 7. Coaching: nothing against rules/coaching_guardrails.md (hip driven knees, big-toe ball and inside heel, no sit back in a squat, no invented drill, test or claim, no diagnosis).
