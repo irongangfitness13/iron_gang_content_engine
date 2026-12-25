@@ -21,7 +21,7 @@
 - If someone is recognizable, fix it in this order and stop at the first one that works:
   1. Use another stretch of the same clip without them.
   2. Crop them out with "zoom" and "focus_x", keeping the whole movement and the coached joint in frame.
-  3. Blur the area they move through. Josh or the client stays sharp in front, and the audio stays. Check the blurred file at least 3 frames per second, plus every moment someone crosses in front of them: no sharp face, arm or hair, and no ragged edge on Josh or the client.
+  3. Blur the whole background, gently (Josh, 12/25/2026: "If we blur the background, make it a gentle blur of the entire background"). Blurring only the bystander, or only the area they move through, looked fake, so never do that. Josh or the client stays sharp with a soft, feathered edge, like a phone's portrait mode, and everything behind them gets the same light blur: about a 7 px Gaussian on a 1080 wide frame (scripts/blur_full.py, sigma 14 on a 4K source, applied to the raw cut before the engine render so the text stays sharp). Don't make it stronger to hide someone: if a face is still recognizable at that strength, go to step 4. The audio stays. Check the blurred file at least 3 frames per second at full size: no recognizable face, and no ragged edge or halo on Josh or the client.
   4. Skip the file and use the next one. Name the skipped file and why in the summary.
 - Reflections in mirrors and windows count.
 - Log it in Stories col J: "Bystander: none", "cropped", "blurred" or "skipped <file>". If the raw clip still shows them, add "blur or skip if reused". Never describe or name the person.
