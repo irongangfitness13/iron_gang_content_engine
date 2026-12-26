@@ -4,7 +4,7 @@ Josh, 12/5/2026. Moved here from the two scheduled task prompts on 12/13/2026 so
 
 Josh's feedback: the first email subjects were weak, one didn't make sense, and some lead-up story titles were too complicated or too technical. Every title, subject and headline must be EXTREMELY simple and easy to understand.
 
-- Applies to: email subject lines and email headings, story cards and the three story beats, reel title overlays and covers, carousel covers, trial reel on screen hooks, YouTube titles, and the first line of the Google Business post.
+- Applies to: email subject lines and email headings, story cards and the story lines, reel title overlays and covers, carousel covers, trial reel on screen hooks, YouTube titles, and the first line of the Google Business post.
 - Plain words a tired client would use. No anatomy or coaching jargon in a headline (not "anterior", "lateral hip stability", "rib flare", "pressure management", "diaphragm"). Save the technical why for the body, caption or slide 3 onward.
 - One idea per headline. On screen: 3 to 8 words. Email subjects: under about 45 characters. YouTube titles: under about 60 characters, problem first.
 - Use Conor Harris' order, Problem → Pain → Disrupt → Solution (see "Problem → Pain → Disrupt → Solution" below). No piece skips a step.
@@ -20,7 +20,10 @@ Josh, 12/25/2026, after the 12/25 calf raise post (hook "Are your feet working o
 - Applies to every title overlay, cover, YouTube title, trial reel hook, subject line, story card, caption, script, voiceover, carousel and email, feed posts and fillers alike.
 - One line pieces (title overlay, cover, YouTube title, subject line, story card title) carry Problem plus Pain in that one line ("Calf raises doing nothing for you?"). A neutral question with no problem and no pain in it fails ("Are your feet working on calf raises?"). The rest of the order follows right after it, in the caption, script or next slides.
 - Captions (IG, FB, TikTok) and scripts walk all four in order, one step per line or sentence: the hook line (problem plus pain), the disrupt, then the fix, then the CTA. The hedge sits on the disrupt, before the fix, never tacked on after it.
-- Three story beats: beat 1 Problem plus Pain, beat 2 Disrupt, beat 3 Solution.
+- Stories: one line per step, four lines, in order (rules/story_text_formula.md, which also covers the cards; only a teaser leaves the solution to the video it points to).
+- The hook test (Josh, 12/26/2026, on "HIPS FEEL WOBBLY ON ONE LEG?"): would a client complain about this to a friend, and does it cost them something? If not, it isn't a problem and pain yet.
+- The disrupt names the likely limiting factor: what isn't being used, isn't in position to be used, or isn't being trained. Saying what a muscle does isn't a disrupt.
+- The solution helps the viewer with that problem: what to train, change or stop, and what it's for. A setup cue for the exercise on screen isn't a solution outside an exercise demo.
 - Copy written before 12/25/2026 (filler bank entries, Video Ideas hooks, Production Queue col W) is a draft: check it against this order before it posts, and rewrite it if a step is missing.
 
 ## Hedge the disrupt
@@ -84,6 +87,7 @@ Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Pr
 - "IT'S NOT A BRIDGE" (reel title) -> "Core work hits your low back?"
 - Carousel cover (Josh's own edit): "Crunches not working? / Your core (probably) isn't the problem"
 - "Weak Core? Your Ribs Might Be Flared (Self Test)" (YouTube) -> "Weak Core? Take This Test Before More Crunches"
+- Copenhagen side plank story, 12/25/2026, faulted by Josh on all three lines: "HIPS FEEL WOBBLY ON ONE LEG? / YOUR INNER THIGH PROBABLY HOLDS YOU UP. / PRESS YOUR TOP LEG INTO THE BOX." (no real pain; the second line describes the exercise; the third is a setup cue) -> "DO YOUR HIPS ALWAYS FEEL TIGHT? / YOU STRETCH THEM AND IT COMES RIGHT BACK. / YOUR INNER THIGHS PROBABLY AREN'T BEING USED. / TRAIN YOUR INNER THIGHS TO STEADY YOUR HIPS." (shows the order; Josh hasn't approved these exact words, so don't post them as is)
 - Email subject -> "Weak core? Crunches won't fix it."
 - Calf raise filler, 12/25/2026, pulled by Josh as confusing: "Are your feet working on calf raises?" (no problem, no pain) -> "Calf raises doing nothing for you?"
 

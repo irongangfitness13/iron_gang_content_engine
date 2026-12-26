@@ -72,7 +72,7 @@ Which:
 Build (Sunday run, step 11c):
 - Re-cut from the raw file through the engine with the Stories row's in and out seconds, widened to 15 to 25 s if the footage allows. 9:16.
 - NO MUSIC (Josh, 12/17/2026: "Try this for now"). Keep the gym audio only if no other person's voice or a song can be heard; otherwise muted.
-- On screen text: the story's three lines (problem, why, cue), reworded only where they pointed at stories or the email. Hook on screen from frame 1. Keep all text out of the bottom fifth and the right side strip, where TikTok and YouTube put their buttons and caption.
+- On screen text: the story's lines (Problem → Pain → Disrupt → Solution). A story from before 12/26/2026 may miss a step: rewrite its lines per STORY TEXT FORMULA first. Otherwise reword only where they pointed at stories or the email. Hook on screen from frame 1. Keep all text out of the bottom fifth and the right side strip, where TikTok and YouTube put their buttons and caption.
 - End on a frame close to the first, so it loops. No end card on reposts; the caption carries the CTA.
 - Voiceover (Josh, 12/17/2026: "This could also be a good use for automated voice overlay?" and "Label AI voice posts"): yes, in Josh v2 per VOICEOVERS, when the Wednesday run picked the clip and made the audio (runs/wednesday.md step 3a2). A repost Sunday picks itself, or whose audio is missing or fails the check, posts without one. Script: what the clip shows, the story's cue said for the ear, 35 to 55 words for 15 to 25 s. The on screen text then drops any line the narration already says.
 - REVIEW (rules/review.md) and the HOLD rule apply.

@@ -3,14 +3,17 @@
 
 Input: a JSON list of pieces, each {"id": "...", "kind": "...", "text": "..."}.
 Kinds:
-  overlay        on screen title, hook, cover text, story beat, carousel cover
+  story          every story clip, card, guide or photo (rules/story_text_formula.md). Also needs
+                 "card" (clip, talking, cue, myth, ask, guide, teaser, photo), "shows" (what the viewer sees) and
+                 the four steps "problem", "pain", "disrupt", "solution", in the exact words of "text"
+  overlay        on screen title, hook, cover text, carousel cover
   label          exercise names, card headers, end card (exempt from length and sentence checks)
   subject        email subject line
   youtube_title  YouTube title
   caption        Instagram or Facebook caption
   caption_tiktok TikTok caption
   slide          carousel slide body
-  story_text     story card text other than the three beats
+  story_text     story text exempt from the four steps (offer, or "exempt": "email" or "gear")
   script         talking head or voiceover script, spoken hook
   email          email body (ends on the apply line)
   gbp            Google Business post
@@ -30,7 +33,7 @@ import re
 import sys
 
 POST_KINDS = {"overlay", "label", "subject", "youtube_title", "caption", "caption_tiktok",
-              "slide", "story_text", "script", "gbp"}
+              "slide", "story_text", "story", "script", "gbp"}
 HEADLINE_KINDS = {"overlay", "subject", "youtube_title"}
 
 I = re.IGNORECASE
@@ -80,9 +83,51 @@ HASHTAG = re.compile(r"(?<![\w&])#(\w+)")
 HEDGE = re.compile(r"\b(probably|most likely|for most people|might|may)\b", I)
 DISRUPT = re.compile(r"\b(isn'?t|is not|aren'?t|won'?t|not your|not the|never|stop)\b", I)
 
+# Stories: Problem, Pain, Disrupt, Solution, in that order (Josh, 12/26/2026)
+STORY_STEPS = {c: ("problem", "pain", "disrupt", "solution") for c in ("clip", "talking", "cue", "myth", "ask", "guide", "photo")}
+STORY_STEPS["teaser"] = ("problem", "pain", "disrupt")
+STORY_ID = re.compile(r"\bstor(?:y|ies)\b|\b(?:AM|PM|Midday)\b", I)
+STORY_EXEMPT = {"email", "gear"}
+
 
 def words(text):
     return [w for w in re.split(r"\s+", re.sub(r"[^\w'\s]", " ", text)) if w]
+
+
+def flat(text):
+    return " ".join(words(str(text or "").lower()))
+
+
+def lint_story(p, pid, text):
+    """The four steps are all there, on screen and in order."""
+    card = p.get("card")
+    if card not in STORY_STEPS:
+        return [("BLOCK", pid, "story needs a card type", str(card))]
+    out = []
+    if not flat(p.get("shows")):
+        out.append(("BLOCK", pid, "story needs shows (what the viewer sees)", "missing"))
+    screen, at, seen = " " + flat(text) + " ", 0, set()
+    for step in STORY_STEPS[card]:
+        said = flat(p.get(step))
+        if not said:
+            out.append(("BLOCK", pid, "story step missing", step))
+            continue
+        if said in seen:
+            out.append(("BLOCK", pid, "two story steps use the same words", step))
+            continue
+        seen.add(said)
+        if card == "talking" and step != "problem":
+            continue  # his spoken words may carry it
+        found = screen.find(" " + said + " ", at)
+        if found < 0:
+            out.append(("BLOCK", pid, "story step not on screen in order", step))
+        else:
+            at = found + len(said) + 1
+    if "disrupt" in STORY_STEPS[card] and flat(p.get("disrupt")) and not HEDGE.search(str(p["disrupt"])):
+        out.append(("BLOCK", pid, "story disrupt needs one hedge", "none"))
+    if len(HEDGE.findall(text)) > 1:
+        out.append(("WARN", pid, "more than one hedge in a story", str(len(HEDGE.findall(text)))))
+    return out
 
 
 def lint(pieces, names=()):
@@ -114,12 +159,16 @@ def lint(pieces, names=()):
         bad = [t for t in HASHTAG.findall(text) if t.lower() != "ad"]
         if bad:
             out.append(("BLOCK", pid, "hashtag where none belong", "#" + bad[0]))
-        if kind == "overlay":
+        if kind == "story":
+            out.extend(lint_story(p, pid, text))
+        elif kind in ("overlay", "story_text") and not offer and p.get("exempt") not in STORY_EXEMPT and STORY_ID.search(pid):
+            out.append(("BLOCK", pid, "story must use kind story with its four steps", kind))
+        if kind == "overlay" or (kind == "story" and p.get("card") in ("clip", "talking", "photo")):
             for line in [l for l in re.split(r"\s*/\s*|\n", text) if l.strip()]:
                 n = len(words(line))
                 if n > 8:
                     out.append(("BLOCK", pid, "on screen line over 8 words", str(n)))
-        if kind == "story_text" and not offer:
+        if (kind == "story_text" and not offer) or (kind == "story" and p.get("card") not in ("clip", "talking", "photo")):
             for sentence in re.split(r"(?<=[.?!])\s+|\s+/\s+|\n|\b(?:THE LIE|THE TRUTH):", text):
                 n = len(words(sentence))
                 if n > 10:
@@ -168,6 +217,24 @@ def self_test():
         ({"id": "z", "kind": "caption", "text": "My clients don't need the hip machine."}, {"about Josh (say it to the viewer as you)"}),
         ({"id": "aa", "kind": "caption", "text": "Tell me in the comments and I'll send you the free guide."}, set()),
         ({"id": "n", "kind": "caption", "text": "Low-back pain? Push the floor away."}, set()),
+        ({"id": "1/2 PM story", "kind": "story", "card": "clip", "shows": "A side plank with the top leg on a box.",
+          "problem": "Do your hips always feel tight?", "pain": "You stretch them and it comes right back.",
+          "disrupt": "Your inner thighs probably aren't being used.", "solution": "Train your inner thighs to steady your hips.",
+          "text": "DO YOUR HIPS ALWAYS FEEL TIGHT? / YOU STRETCH THEM AND IT COMES RIGHT BACK. / YOUR INNER THIGHS PROBABLY AREN'T BEING USED. / TRAIN YOUR INNER THIGHS TO STEADY YOUR HIPS."}, set()),
+        ({"id": "s2", "kind": "story", "card": "clip", "shows": "A side plank.", "problem": "Hips feel wobbly on one leg?",
+          "disrupt": "Your inner thigh probably holds you up.", "solution": "Press your top leg into the box.",
+          "text": "HIPS FEEL WOBBLY ON ONE LEG? / YOUR INNER THIGH PROBABLY HOLDS YOU UP. / PRESS YOUR TOP LEG INTO THE BOX."}, {"story step missing"}),
+        ({"id": "s3", "kind": "story", "card": "myth", "problem": "your hamstrings are still tight", "pain": "Stretching and",
+          "disrupt": "They're not short.", "solution": "Fix your hip position first.",
+          "text": "Stretching and your hamstrings are still tight? / They're not short. / Fix your hip position first."},
+         {"story needs shows (what the viewer sees)", "story step not on screen in order", "story disrupt needs one hedge"}),
+        ({"id": "12/27 PM beats", "kind": "overlay", "text": "HIPS FEEL WOBBLY ON ONE LEG?"}, {"story must use kind story with its four steps"}),
+        ({"id": "12/28 PM email story", "kind": "story_text", "exempt": "email", "text": "One email a week."}, set()),
+        ({"id": "s6", "kind": "story", "card": "teaser", "shows": "A calf raise.", "problem": "Calf raises", "pain": "doing nothing for you?",
+          "disrupt": "It's probably how your foot moves.", "text": "Calf raises doing nothing for you? / It's probably how your foot moves."}, set()),
+        ({"id": "s8", "kind": "story", "card": "talking", "shows": "Josh talks to camera.", "problem": "Do your hips feel tight", "pain": "even after stretching?",
+          "disrupt": "It's probably not the muscle.", "solution": "Train your inner thighs.", "text": "DO YOUR HIPS FEEL TIGHT EVEN AFTER STRETCHING?"}, set()),
+        ({"id": "s7", "kind": "story", "text": "HELLO"}, {"story needs a card type"}),
     ]
     bad = 0
     for piece, want in cases:

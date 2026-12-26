@@ -6,13 +6,13 @@ WHEN: before each batch goes out. A batch is one of: the week's feed posts and c
 
 ## Step 1: the lint (mechanical)
 
-1. Write every piece of copy in the batch into review.json, one entry per piece: {"id": "<Clip ID or story date and slot> <what it is>", "kind": "<kind>", "text": "<exact words>"}. Add "offer": true to a piece that is one of the OFFER SPOTS, and to nothing else. Kinds are listed at the top of scripts/copy_lint.py (overlay for on screen titles, hooks, covers and each story beat set written "BEAT 1 / BEAT 2 / BEAT 3"; label for card headers and exercise names; subject; youtube_title; caption; caption_tiktok; slide; story_text; script; email; gbp). Card formats (MYTH CHECK, ONE CUE, YOU ASKED) go in as story_text, not overlay.
+1. Write every piece of copy in the batch into review.json, one entry per piece: {"id": "<Clip ID or story date and slot> <what it is>", "kind": "<kind>", "text": "<exact words>"}. Add "offer": true to a piece that is one of the OFFER SPOTS, and to nothing else. Kinds are listed at the top of scripts/copy_lint.py (overlay for on screen titles, hooks, covers; label for card headers and exercise names; subject; youtube_title; caption; caption_tiktok; slide; story_text; script; email; gbp). Every story (clip, card, guide or photo) goes in as kind "story" with its four steps spelled out ("Write the four steps first", rules/story_text_formula.md), never as overlay or story_text. Only the exempt stories listed there use story_text.
 2. Run python3 scripts/copy_lint.py review.json --names "<first names from the Client Consent tab, comma separated>". Never print the names list in a message.
 3. Fix every BLOCK and run it again until there are none. Look at every WARN and fix it or leave a one line reason in the summary.
 
 ## Step 2: the reviewer (judgment)
 
-Spawn ONE fresh subagent (Agent tool, general purpose) for the batch. Give it only: the path to this file, the path to review.json, and the clone path so it can open rules/headlines.md, rules/hard_rules.md, rules/coaching_guardrails.md and rules/guides_and_ctas.md. Do not give it your reasoning, your drafts' history or why you wrote anything. Ask it to answer, for each piece, PASS or FIX with the checklist line it failed and a one sentence reason. It does not rewrite anything and it does not touch Postiz, Dropbox, MailerLite or the sheet.
+Spawn ONE fresh subagent (Agent tool, general purpose) for the batch. Give it only: the path to this file, the path to review.json, and the clone path so it can open rules/headlines.md, rules/story_text_formula.md, rules/hard_rules.md, rules/coaching_guardrails.md and rules/guides_and_ctas.md. Do not give it your reasoning, your drafts' history or why you wrote anything. Ask it to answer, for each piece, PASS or FIX with the checklist line it failed and a one sentence reason. It does not rewrite anything and it does not touch Postiz, Dropbox, MailerLite or the sheet.
 
 If the Agent tool isn't available, do the checklist yourself as a separate pass: reread review.json from the file, not from memory, and answer the checklist for every piece before you fix anything.
 
@@ -30,7 +30,14 @@ The checklist (each piece):
 11. On screen text (story cards included): one plain idea, understood on the first read. FIX any line that gives both sides, uses a double negative or needs the caption. (On screen text carries one plain idea, rules/headlines.md)
 12. Viewpoint: if the piece takes a side, is it Josh's side, stated first and plainly, as advice to the viewer? FIX a piece that defends what he sees no value in, or puts his view as THE LIE. (Josh's view decides the advice, rules/headlines.md)
 13. Viewer first: does every line talk to one person about their problem? FIX any line about Josh, his clients or how he trains people. (Talk to the viewer, not about Josh, rules/headlines.md)
+14. Stories, step by step (rules/story_text_formula.md). Read "shows", then answer each one in the reason. FIX if any answer is no:
+    a. Problem: would a client complain about this to a friend, in these words?
+    b. Pain: does it say what the problem costs them?
+    c. Disrupt: does it name a likely reason they haven't thought of, and does it still make sense while watching what "shows" describes? A line that only says what the exercise or muscle does is a FIX.
+    d. Solution: does it help with the problem in line 1, for someone who never does the exercise on screen? A setup or form cue is a FIX (a cue card may use a cue they can try right away).
+    (A teaser has no solution line: the video holds it. On a talking clip, his spoken words can carry a step.)
+    e. Do the lines connect, each one about the same problem as line 1?
 
 ## Step 3: fix and record
 
-Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.
+Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. Item 14 has no override: rewrite the story until it passes, or leave the slot empty and say so. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.
