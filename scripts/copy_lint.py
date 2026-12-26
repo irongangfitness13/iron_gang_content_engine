@@ -10,11 +10,14 @@ Kinds:
   label          exercise names, card headers, end card (exempt from length and sentence checks)
   subject        email subject line
   youtube_title  YouTube title
-  caption        Instagram or Facebook caption
-  caption_tiktok TikTok caption
+  caption        Instagram or Facebook feed caption. Also needs "problem", "pain", "disrupt" and "solution",
+                 each in the exact words of "text", in that order
+  caption_tiktok TikTok feed caption (same four steps)
+  description    YouTube description or trial reel caption (too short for the four steps; never a feed caption)
   slide          carousel slide body
   story_text     story text exempt from the four steps (offer, or "exempt": "email" or "gear")
-  script         talking head or voiceover script, spoken hook
+  script         whole talking head or voiceover script (same four steps as a caption)
+  spoken_hook    a trial reel's spoken first line on its own
   email          email body (ends on the apply line)
   gbp            Google Business post
 
@@ -33,7 +36,8 @@ import re
 import sys
 
 POST_KINDS = {"overlay", "label", "subject", "youtube_title", "caption", "caption_tiktok",
-              "slide", "story_text", "story", "script", "gbp"}
+              "slide", "story_text", "story", "script", "gbp", "description", "spoken_hook"}
+STEP_KINDS = {"caption", "caption_tiktok", "script"}
 HEADLINE_KINDS = {"overlay", "subject", "youtube_title"}
 
 I = re.IGNORECASE
@@ -95,7 +99,29 @@ def words(text):
 
 
 def flat(text):
-    return " ".join(words(str(text or "").lower()))
+    return " ".join(words(str(text or "").lower().replace("\u2019", "'")))
+
+
+def lint_steps(p, pid, text):
+    """A caption or script carries all four steps, in its own words and in order."""
+    out, body, at, seen = [], " " + flat(text) + " ", 0, set()
+    for step in ("problem", "pain", "disrupt", "solution"):
+        said = flat(p.get(step))
+        if not said:
+            out.append(("BLOCK", pid, "caption or script step missing", step))
+            continue
+        if said in seen:
+            out.append(("BLOCK", pid, "two steps use the same words", step))
+            continue
+        seen.add(said)
+        found = body.find(" " + said + " ", at)
+        if found < 0:
+            out.append(("BLOCK", pid, "step not in the text in order", step))
+        else:
+            at = found + len(said) + 1
+    if flat(p.get("disrupt")) and not HEDGE.search(str(p["disrupt"])):
+        out.append(("WARN", pid, "disrupt has no hedge", "none"))
+    return out
 
 
 def lint_story(p, pid, text):
@@ -165,6 +191,8 @@ def lint(pieces, names=()):
         bad = [t for t in HASHTAG.findall(text) if t.lower() != "ad"]
         if bad:
             out.append(("BLOCK", pid, "hashtag where none belong", "#" + bad[0]))
+        if kind in STEP_KINDS and not offer:
+            out.extend(lint_steps(p, pid, text))
         if kind == "story":
             out.extend(lint_story(p, pid, text))
         elif kind in ("overlay", "story_text") and not offer and p.get("exempt") not in STORY_EXEMPT and STORY_ID.search(pid):
@@ -183,14 +211,21 @@ def lint(pieces, names=()):
             out.append(("WARN", pid, "subject over about 45 characters", str(len(text))))
         if kind == "youtube_title" and len(text) > 60:
             out.append(("WARN", pid, "YouTube title over about 60 characters", str(len(text))))
-        if kind in HEADLINE_KINDS or kind == "script":
+        if kind in HEADLINE_KINDS or kind in ("script", "spoken_hook"):
             first = re.split(r"(?<=[.?!])\s|\n|\s/\s", text.strip(), maxsplit=1)[0]
-            if kind != "script":
+            if kind in HEADLINE_KINDS:
                 first = text
             if DISRUPT.search(first) and not HEDGE.search(first) and not first.rstrip().endswith("?"):
                 out.append(("WARN", pid, "disrupt may need one hedge (probably, most likely, for most people)",
                             DISRUPT.search(first).group(0)))
     return out
+
+
+HIP = {"problem": "Does one hip drop when you climb the stairs?", "pain": "Does it still drop after all those reps on the hip machine?",
+       "disrupt": "You probably don't need that machine.", "solution": "Train it standing up.",
+       "text": "Does one hip drop when you climb the stairs? Does it still drop after all those reps on the hip machine? "
+               "You probably don't need that machine. The seat holds you still, and the stairs don't. Train it standing up. "
+               "Send this to the friend who lives on the hip abduction machine"}
 
 
 def self_test():
@@ -248,11 +283,24 @@ def self_test():
           "pain": "It happens daily.", "disrupt": "It's probably not your age.", "solution": "You can build it back.",
           "text": "Do you ever get to the top of the stairs and feel completely worn out? / It happens daily. / It's probably not your age. / You can build it back."}, {"story line too long (problem, 11 words)"}),
         ({"id": "s11", "kind": "caption", "text": "Join my program."}, {"say free guide, never plan or program"}),
+        ({"id": "c1", "kind": "caption", **HIP}, set()),
+        ({"id": "c2", "kind": "caption_tiktok", **HIP, "text": HIP["text"].lower()}, set()),
+        ({"id": "c3", "kind": "script", **HIP, "pain": ""}, {"caption or script step missing"}),
+        ({"id": "c4", "kind": "caption", "text": HIP["text"]}, {"caption or script step missing"}),
+        ({"id": "c5", "kind": "caption", **HIP, "pain": HIP["problem"]}, {"two steps use the same words"}),
+        ({"id": "c6", "kind": "caption", **HIP, "disrupt": HIP["solution"], "solution": HIP["disrupt"]},
+         {"step not in the text in order", "disrupt has no hedge"}),
+        ({"id": "c7", "kind": "script", **HIP, "pain": "It costs you your balance."}, {"step not in the text in order"}),
+        ({"id": "c8", "kind": "script", **HIP, "text": "# W06-Wed hip drop\n" + HIP["text"].replace("'", "\u2019")}, set()),
+        ({"id": "c9", "kind": "description", "text": "Hip drops on the stairs? Train it standing up."}, set()),
+        ({"id": "c10", "kind": "spoken_hook", "text": "Does your hip drop on the stairs?"}, set()),
         ({"id": "s7", "kind": "story", "text": "HELLO"}, {"story needs a card type"}),
     ]
     bad = 0
     for piece, want in cases:
         got = {r for s, i, r, x in lint([piece], names=["Sam"])}
+        if "problem" not in piece and "caption or script step missing" not in want:
+            got.discard("caption or script step missing")  # these cases only test the word rules
         if got != want:
             bad += 1
             print(f"FAIL {piece['id']}: want {sorted(want)} got {sorted(got)}")

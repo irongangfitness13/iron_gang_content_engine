@@ -82,8 +82,11 @@ Josh's Mac (mac/vo_fetch.py, mac/README.md) downloads it into Dropbox for Sunday
   ear: no abbreviations, no symbols, numbers as words ("three sets"), no lists, no dash punctuation. Full sentences only
   and no work or job metaphors (VOICE rule, rules/hard_rules.md).
   Read it out loud in your head; cut anything Josh wouldn't say in the gym.
-- Shape: hook (the problem, in the viewer's words), why it happens in one line, the fix or cue the video
-  shows, then the column X CTA said naturally (keyword words BACK, SHOULDER, KNEE only for the free
+- Shape (Josh, 12/26/2026): Problem, Pain, Disrupt, Solution, in that order, one or two short sentences each,
+  written the way rules/headlines.md "Hooks and disrupts" shows. Problem: a question from the viewer's day.
+  Pain: a line that makes it sting. Disrupt: the real reason, hedged once. Solution: the way out, with the cue
+  the video shows if it has one. Running long? Cut words, never a step. Put the four steps in review.json with
+  the script (rules/review.md step 1); the lint blocks a script that misses one. End on the column X CTA said naturally (keyword words BACK, SHOULDER, KNEE only for the free
   guide, per rules/guides_and_ctas.md). No client names. No product mentions.
 
 ## Using the audio in the edit
