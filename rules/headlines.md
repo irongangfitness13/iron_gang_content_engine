@@ -6,7 +6,7 @@ Josh's feedback: the first email subjects were weak, one didn't make sense, and 
 
 - Applies to: email subject lines and email headings, story cards and the story lines, reel title overlays and covers, carousel covers, trial reel on screen hooks, YouTube titles, and the first line of the Google Business post.
 - Plain words a tired client would use. No anatomy or coaching jargon in a headline (not "anterior", "lateral hip stability", "rib flare", "pressure management", "diaphragm"). Save the technical why for the body, caption or slide 3 onward.
-- One idea per headline. On screen: 3 to 8 words. Email subjects: under about 45 characters. YouTube titles: under about 60 characters, problem first.
+- One idea per headline. On screen: 3 to 8 words (story lines: see "Hooks and disrupts" for their lengths). Email subjects: under about 45 characters. YouTube titles: under about 60 characters, problem first.
 - Use Conor Harris' order, Problem → Pain → Disrupt → Solution (see "Problem → Pain → Disrupt → Solution" below). No piece skips a step.
 - Email subject lines, Alex Hormozi style: call out the problem or the person; one clear payoff or one curiosity gap; specific beats clever; contrast with what they've been told ("X won't fix it"); no puns, no inside jokes, no wordplay that needs a second read; it must make sense with zero context. Write 5 options, pick one, and list the other 4 in the summary to Josh. Run the pick through MailerLite validate_subject_lines when that tool is available.
 - Half asleep scroll test before using any headline: would someone half asleep, scrolling with one thumb, understand it in one second and recognize their own problem? If they'd have to think, rewrite it. Never stack two clever ideas.
@@ -23,8 +23,28 @@ Josh, 12/25/2026, after the 12/25 calf raise post (hook "Are your feet working o
 - Stories: one line per step, four lines, in order (rules/story_text_formula.md, which also covers the cards; only a teaser leaves the solution to the video it points to).
 - The hook test (Josh, 12/26/2026, on "HIPS FEEL WOBBLY ON ONE LEG?"): would a client complain about this to a friend, and does it cost them something? If not, it isn't a problem and pain yet.
 - The disrupt names the likely limiting factor: what isn't being used, isn't in position to be used, or isn't being trained. Saying what a muscle does isn't a disrupt.
-- The solution helps the viewer with that problem: what to train, change or stop, and what it's for. A setup cue for the exercise on screen isn't a solution outside an exercise demo.
+- The solution helps the viewer with that problem: what kind of training changes it, or what they can stop dreading, said as a way out (see "Hooks and disrupts"). A setup cue for the exercise on screen isn't a solution outside an exercise demo or a cue card.
 - Copy written before 12/25/2026 (filler bank entries, Video Ideas hooks, Production Queue col W) is a draft: check it against this order before it posts, and rewrite it if a step is missing.
+
+## Hooks and disrupts
+
+Josh, 12/26/2026, rewriting three stories himself, and pointing to Conor Harris and James Smith (docs/research/2026-12-26-hooks-and-disrupts.md). Applies to stories, reel hooks, captions, scripts, carousels and subject lines. His examples show the direction ("not necessarily final products"), so write new lines like these and don't paste them onto another story.
+
+| Step | Josh's words | Weak version he replaced |
+|---|---|---|
+| Problem | "Do you fall over when you put your pants on?" / "Are your kids beating you in races?" | "Wobbly on one leg?" / "Do you feel slower than you used to?" |
+| Pain | "Have you been forced to sit down to put them on?" / "Are you strong in the gym, but weak & slow where it counts?" | "Lifting hasn't made you feel any faster." |
+| Disrupt | "You've probably lost the athleticism to have your hips keeping you steady" / "It's not your hamstrings' fault; the position your hips are in keep the hamstrings tight" | "Your inner thighs probably aren't being used." |
+| Solution | "But this can be reversed if you train it the right way" / "You don't have to change your whole program to rebuild your athleticism" / "Train to get into better positions so your inner thighs don't feel so weak" | "Train a few fast reps to build speed." / "Train your inner thighs to steady your hips." |
+
+- PROBLEM: put the viewer in a scene from their day, outside the gym when you can (getting dressed, stairs, the floor, the car, playing with the kids, the morning after). A feeling with no scene ("feel slower") is weak. Ask it as a question.
+- PAIN: a second question or line that makes the first one sting. Three ways: what they've had to give up or work around (sitting down to get dressed); credit, then the gap (strong in the gym, slow where it counts); the fix they already tried that never lasts (stretching). It adds something new. It never repeats line 1.
+- DISRUPT: clear the viewer and the muscle, then name the real reason. Answer "why is it tight, weak or slow in the first place?" The answer is usually position, control or athleticism they stopped training. Name the failed fix when there is one ("Most people stretch it"). "Isn't being used" alone is too thin: say why.
+- SOLUTION: a way out that feels doable. Say it can change, say what kind of training changes it, or remove the thing they dread (starting over, a new program, more stretching). A bare instruction ("Train X to do Y") reads like a label. Still no promises: no timelines, no "for good", no "cured", and hedge a big claim ("you can build it back").
+- Talk like a person. The four lines read out loud as one short conversation, each line answering the one before it. "It" and "them" may point to the line right before.
+- Length: a story hook may run 11 words and the other lines 14, 45 for the whole story (Josh's own lines do). Reel title overlays and covers stay at 8. Short is still better when nothing is lost.
+- Write 3 versions of the hook from 3 different scenes, then keep the one a stranger would answer out loud. Don't open two stories in the same week with the same scene or the same first three words.
+- Never invent a number, study or client to make a line hit harder. A joke about almost falling is fine. Real falls, dizziness or numbness are red flags, not hooks.
 
 ## Hedge the disrupt
 
@@ -62,9 +82,9 @@ Josh, 12/23/2026: "The wording was also confusing. Make the text overlays exceed
 
 - Applies to all on screen text: story cards (the body lines too, not only the title), story beats, reel overlays and covers.
 - One idea for the whole card or clip. The viewer gets it on the first read, with no caption and no earlier post.
-- 8 words or fewer per overlay line. 10 or fewer per sentence in story card text (scripts/copy_lint.py blocks longer ones).
-- No double negatives, no "it does X but it doesn't Y", and no pronoun whose meaning sits in another line.
-- Exceptions, fair credit, the mechanism and the evidence go in the caption or a carousel. A story has no caption, so if the idea needs a "but", it is not a story. Make it a feed post or a carousel, and pick a simpler idea for the story.
+- 8 words or fewer per reel overlay or cover line. Stories: 11 words for the hook, 14 for each other line, 45 in all (scripts/copy_lint.py blocks longer ones).
+- No double negatives, no "it does X but it doesn't Y", and no pronoun a viewer has to hunt for (in a story it may point to the line right before). A contrast inside the pain line is fine ("strong in the gym, but slow where it counts").
+- Exceptions, fair credit, the mechanism and the evidence go in the caption or a carousel. A story has no caption, so if the idea needs an exception explained, it is not a story. Make it a feed post or a carousel, and pick a simpler idea for the story.
 - Red flags and safety lines are never cut to save words. If one doesn't fit, the idea isn't a story.
 
 ## Scripts too
@@ -87,7 +107,7 @@ Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Pr
 - "IT'S NOT A BRIDGE" (reel title) -> "Core work hits your low back?"
 - Carousel cover (Josh's own edit): "Crunches not working? / Your core (probably) isn't the problem"
 - "Weak Core? Your Ribs Might Be Flared (Self Test)" (YouTube) -> "Weak Core? Take This Test Before More Crunches"
-- Copenhagen side plank story, 12/25/2026, faulted by Josh on all three lines: "HIPS FEEL WOBBLY ON ONE LEG? / YOUR INNER THIGH PROBABLY HOLDS YOU UP. / PRESS YOUR TOP LEG INTO THE BOX." (no real pain; the second line describes the exercise; the third is a setup cue) -> "DO YOUR HIPS ALWAYS FEEL TIGHT? / YOU STRETCH THEM AND IT COMES RIGHT BACK. / YOUR INNER THIGHS PROBABLY AREN'T BEING USED. / TRAIN YOUR INNER THIGHS TO STEADY YOUR HIPS." (shows the order; Josh hasn't approved these exact words, so don't post them as is)
+- Copenhagen side plank story, 12/25/2026, faulted by Josh on every line: "HIPS FEEL WOBBLY ON ONE LEG? / YOUR INNER THIGH PROBABLY HOLDS YOU UP. / PRESS YOUR TOP LEG INTO THE BOX." -> see Josh's examples in "Hooks and disrupts".
 - Email subject -> "Weak core? Crunches won't fix it."
 - Calf raise filler, 12/25/2026, pulled by Josh as confusing: "Are your feet working on calf raises?" (no problem, no pain) -> "Calf raises doing nothing for you?"
 

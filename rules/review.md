@@ -27,16 +27,16 @@ The checklist (each piece):
 8. CTA: the column X line word for word where a caption needs it (a filler follows "Filler CTA" in rules/filler.md: FIX a closing question that isn't about what its own video shows); "free guide" only; no paid offer in a post, except the three OFFER SPOTS, which use the offer line word for word and no price but $400. No hashtags except #ad. (rules/guides_and_ctas.md)
 9. Nothing private: no client name, handle or health detail beyond what consent allows.
 10. Does it make sense with zero context? Subject lines especially.
-11. On screen text (story cards included): one plain idea, understood on the first read. FIX any line that gives both sides, uses a double negative or needs the caption. (On screen text carries one plain idea, rules/headlines.md)
+11. On screen text (story cards included): one plain idea, understood on the first read. FIX any line that argues both sides of the advice (a contrast in the pain line, "strong in the gym, but slow where it counts", is fine), uses a double negative or needs the caption. (On screen text carries one plain idea, rules/headlines.md)
 12. Viewpoint: if the piece takes a side, is it Josh's side, stated first and plainly, as advice to the viewer? FIX a piece that defends what he sees no value in, or puts his view as THE LIE. (Josh's view decides the advice, rules/headlines.md)
 13. Viewer first: does every line talk to one person about their problem? FIX any line about Josh, his clients or how he trains people. (Talk to the viewer, not about Josh, rules/headlines.md)
 14. Stories, step by step (rules/story_text_formula.md). Read "shows", then answer each one in the reason. FIX if any answer is no:
-    a. Problem: would a client complain about this to a friend, in these words?
-    b. Pain: does it say what the problem costs them?
-    c. Disrupt: does it name a likely reason they haven't thought of, and does it still make sense while watching what "shows" describes? A line that only says what the exercise or muscle does is a FIX.
-    d. Solution: does it help with the problem in line 1, for someone who never does the exercise on screen? A setup or form cue is a FIX (a cue card may use a cue they can try right away).
+    a. Problem: does it put the viewer in a real scene, and would a stranger answer it out loud?
+    b. Pain: does it make line 1 sting (what they gave up, the gap, the fix that never lasts) and not repeat it?
+    c. Disrupt: does it name the real reason, not only "it isn't being used", and does it still make sense while watching what "shows" describes? A line that only says what the exercise or muscle does is a FIX.
+    d. Solution: does it give a way out of line 1 that feels doable, for someone who never does the exercise on screen? A bare "train X to do Y" is a FIX. A setup or form cue is a FIX (a cue card may use a cue they can try right away).
     (A teaser has no solution line: the video holds it. On a talking clip, his spoken words can carry a step.)
-    e. Do the lines connect, each one about the same problem as line 1?
+    e. Read them out loud: do they sound like one short conversation about line 1?
 
 ## Step 3: fix and record
 

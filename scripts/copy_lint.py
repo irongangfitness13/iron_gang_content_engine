@@ -44,7 +44,7 @@ CHECKS = [
     (re.compile(r"\s--?\s"), "hyphen used as a dash", "BLOCK", None),
     (re.compile(r"\bJOSH:"), "JOSH: placeholder left in", "BLOCK", None),
     # Guides and CTAs (posts only; pieces marked "offer" skip the rules in OFFER_OK)
-    (re.compile(r"\b(plans?|programs?)\b", I), "say free guide, never plan or program", "BLOCK", POST_KINDS),
+    (re.compile(r"\b(plans?|(?<!your )(?<!your whole )(?<!your entire )(?<!your current )programs?)\b", I), "say free guide, never plan or program", "BLOCK", POST_KINDS),
     (re.compile(r"\b(rebuild plans?|low back rebuild|shoulder rebuild|knee rebuild|foundation build)\b", I),
      "paid offer named in a post", "BLOCK", POST_KINDS),
     (re.compile(r"\b(apply for coaching|book the consult|see if you'?re a fit)\b", I),
@@ -123,6 +123,12 @@ def lint_story(p, pid, text):
             out.append(("BLOCK", pid, "story step not on screen in order", step))
         else:
             at = found + len(said) + 1
+    for step in STORY_STEPS[card]:
+        n, cap = len(words(str(p.get(step) or ""))), 11 if step == "problem" else 14
+        if n > cap and card != "talking":
+            out.append(("BLOCK", pid, f"story line too long ({step}, {cap} words)", str(n)))
+    if len(words(text)) > 45:
+        out.append(("BLOCK", pid, "story over 45 words in all", str(len(words(text)))))
     if "disrupt" in STORY_STEPS[card] and flat(p.get("disrupt")) and not HEDGE.search(str(p["disrupt"])):
         out.append(("BLOCK", pid, "story disrupt needs one hedge", "none"))
     if len(HEDGE.findall(text)) > 1:
@@ -163,12 +169,12 @@ def lint(pieces, names=()):
             out.extend(lint_story(p, pid, text))
         elif kind in ("overlay", "story_text") and not offer and p.get("exempt") not in STORY_EXEMPT and STORY_ID.search(pid):
             out.append(("BLOCK", pid, "story must use kind story with its four steps", kind))
-        if kind == "overlay" or (kind == "story" and p.get("card") in ("clip", "talking", "photo")):
+        if kind == "overlay":
             for line in [l for l in re.split(r"\s*/\s*|\n", text) if l.strip()]:
                 n = len(words(line))
                 if n > 8:
                     out.append(("BLOCK", pid, "on screen line over 8 words", str(n)))
-        if (kind == "story_text" and not offer) or (kind == "story" and p.get("card") not in ("clip", "talking", "photo")):
+        if kind == "story_text" and not offer:
             for sentence in re.split(r"(?<=[.?!])\s+|\s+/\s+|\n|\b(?:THE LIE|THE TRUTH):", text):
                 n = len(words(sentence))
                 if n > 10:
@@ -234,6 +240,14 @@ def self_test():
           "disrupt": "It's probably how your foot moves.", "text": "Calf raises doing nothing for you? / It's probably how your foot moves."}, set()),
         ({"id": "s8", "kind": "story", "card": "talking", "shows": "Josh talks to camera.", "problem": "Do your hips feel tight", "pain": "even after stretching?",
           "disrupt": "It's probably not the muscle.", "solution": "Train your inner thighs.", "text": "DO YOUR HIPS FEEL TIGHT EVEN AFTER STRETCHING?"}, set()),
+        ({"id": "s9", "kind": "story", "card": "clip", "shows": "A fast split squat.", "problem": "Are your kids beating you in races?",
+          "pain": "Are you strong in the gym, but slow where it counts?", "disrupt": "You probably don't train your athleticism enough.",
+          "solution": "You don't have to change your whole program to rebuild it.",
+          "text": "Are your kids beating you in races? / Are you strong in the gym, but slow where it counts? / You probably don't train your athleticism enough. / You don't have to change your whole program to rebuild it."}, set()),
+        ({"id": "s10", "kind": "story", "card": "photo", "shows": "A squat.", "problem": "Do you ever get to the top of the stairs and feel completely worn out?",
+          "pain": "It happens daily.", "disrupt": "It's probably not your age.", "solution": "You can build it back.",
+          "text": "Do you ever get to the top of the stairs and feel completely worn out? / It happens daily. / It's probably not your age. / You can build it back."}, {"story line too long (problem, 11 words)"}),
+        ({"id": "s11", "kind": "caption", "text": "Join my program."}, {"say free guide, never plan or program"}),
         ({"id": "s7", "kind": "story", "text": "HELLO"}, {"story needs a card type"}),
     ]
     bad = 0
