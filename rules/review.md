@@ -17,7 +17,7 @@ Spawn ONE fresh subagent (Agent tool, general purpose) for the batch. Give it on
 If the Agent tool isn't available, do the checklist yourself as a separate pass: reread review.json from the file, not from memory, and answer the checklist for every piece before you fix anything.
 
 The checklist (each piece):
-1. Half asleep test: would someone scrolling with one thumb get the headline in one second and see their own problem? (rules/headlines.md)
+1. Clear before clever (Josh, 12/30/2026; rules/headlines.md). Do this first, before reading the rest of the piece: read each title once and write what it means in your own plain words. FIX if you had to read it twice, if it could mean two things, if it holds two thoughts, or if it points at something it doesn't name ("machine reps"). Then the half asleep test: would someone scrolling with one thumb get it in one second and see their own problem?
 2. Plain words: no anatomy or coaching jargon in a headline or the first three spoken lines.
 3. Full sentences: every line Josh says or posts has a subject and a verb. Labels (exercise names, card headers, end card) are exempt. (VOICE, rules/hard_rules.md)
 4. One idea per headline, and Problem → Pain → Disrupt → Solution in every piece (rules/headlines.md). FIX a one line headline with no felt problem and pain in it, and FIX a caption or script that skips a step or puts the hedge after the fix. The lint only sees that each step is there, so read the four steps it was given: FIX one whose words don't do that step's job ("Hooks and disrupts", rules/headlines.md), and FIX a feed caption or script filed under a kind that skips the steps.
@@ -40,4 +40,4 @@ The checklist (each piece):
 
 ## Step 3: fix and record
 
-Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. Item 14 has no override: rewrite the story until it passes, or leave the slot empty and say so. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.
+Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. Items 1 and 14 have no override: rewrite the piece until it passes, or leave the slot empty and say so. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.

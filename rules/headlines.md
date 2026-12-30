@@ -12,13 +12,22 @@ Josh's feedback: the first email subjects were weak, one didn't make sense, and 
 - Half asleep scroll test before using any headline: would someone half asleep, scrolling with one thumb, understand it in one second and recognize their own problem? If they'd have to think, rewrite it. Never stack two clever ideas.
 - Humor lives in captions and email bodies, not in headlines.
 
+## Clear before clever
+
+Josh, 12/30/2026, on the story card title "Does your hip drop on stairs after all those machine reps?": "the wording of this title is confusing. We need to make sure the message is clear before it's clever." This comes before every other wording rule here: a line that is clear but plain beats a line that hits all the steps and has to be read twice.
+
+- One title, one thought. That title held two: the hip drops on the stairs, and the machine work didn't fix it. Split it: title "Does your hip drop on the stairs?", next line "Has the hip machine never fixed it?"
+- Name the thing. "Machine reps" doesn't say which machine; "the hip machine" does. No shorthand only someone in the video would get, and no "it" or "those" in a title.
+- Use normal word order and keep the small words ("on the stairs", not "on stairs"). Say it out loud to a friend. If you'd never say it that way, rewrite it.
+- The retell test: someone who hasn't seen the video reads the title once and says what it means in their own words. If they'd need a second read, or could take it two ways, rewrite it. A joke, twist or callback goes only after the plain version already works.
+
 ## Problem → Pain → Disrupt → Solution
 
 Josh, 12/25/2026, after the 12/25 calf raise post (hook "Are your feet working on calf raises?"): "super confusing (not in an intriguing way). It still doesn't hit the "Problem → Pain → Disrupt → Solution" structure I asked for". This replaces the old rule that let covers, story cards and subject lines skip steps.
 
 - Problem: what the viewer already sees or feels, in their words. Pain: why it bugs them (wasted effort, no results, it keeps coming back, it hurts). Disrupt: it's probably not what they've been told, hedged once (see "Hedge the disrupt"). Solution: the one fix.
 - Applies to every title overlay, cover, YouTube title, trial reel hook, subject line, story card, caption, script, voiceover, carousel and email, feed posts and fillers alike.
-- One line pieces (title overlay, cover, YouTube title, subject line, story card title) carry Problem plus Pain in that one line ("Calf raises doing nothing for you?"). A neutral question with no problem and no pain in it fails ("Are your feet working on calf raises?"). The rest of the order follows right after it, in the caption, script or next slides.
+- One line pieces (title overlay, cover, YouTube title, subject line, story card title) carry Problem plus Pain in that one line only when it is still ONE simple thought ("Calf raises doing nothing for you?"). When the pain needs its own thought, the title is the problem alone and the pain is the very next line ("Clear before clever" below). A neutral question with no problem and no pain in it fails ("Are your feet working on calf raises?"). The rest of the order follows right after it, in the caption, script or next slides.
 - Captions (IG, FB, TikTok) and scripts walk all four in order, one step per line or sentence: the hook line (problem plus pain), the disrupt, then the fix, then the CTA. The hedge sits on the disrupt, before the fix, never tacked on after it.
 - Stories: one line per step, four lines, in order (rules/story_text_formula.md, which also covers the cards; only a teaser leaves the solution to the video it points to).
 - The hook test (Josh, 12/26/2026, on "HIPS FEEL WOBBLY ON ONE LEG?"): would a client complain about this to a friend, and does it cost them something? If not, it isn't a problem and pain yet.
@@ -108,6 +117,7 @@ Josh, 12/5/2026. Every talking head script, voiceover script and spoken hook (Pr
 - Carousel cover (Josh's own edit): "Crunches not working? / Your core (probably) isn't the problem"
 - "Weak Core? Your Ribs Might Be Flared (Self Test)" (YouTube) -> "Weak Core? Take This Test Before More Crunches"
 - Copenhagen side plank story, 12/25/2026, faulted by Josh on every line: "HIPS FEEL WOBBLY ON ONE LEG? / YOUR INNER THIGH PROBABLY HOLDS YOU UP. / PRESS YOUR TOP LEG INTO THE BOX." -> see Josh's examples in "Hooks and disrupts".
+- Story card title, 12/30/2026, faulted by Josh as confusing: "Does your hip drop on stairs after all those machine reps?" -> "Does your hip drop on the stairs?"
 - Email subject -> "Weak core? Crunches won't fix it."
 - Calf raise filler, 12/25/2026, pulled by Josh as confusing: "Are your feet working on calf raises?" (no problem, no pain) -> "Calf raises doing nothing for you?"
 
