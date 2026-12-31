@@ -37,7 +37,7 @@ The checklist (each piece):
     d. Solution: does it give a way out of line 1 that feels doable, for someone who never does the exercise on screen? A bare "train X to do Y" is a FIX. A setup or form cue is a FIX (a cue card may use a cue they can try right away).
     (A teaser has no solution line: the video holds it. On a talking clip, his spoken words can carry a step.)
     e. Read them out loud: do they sound like one short conversation about line 1?
-    f. First read test, every line and not only the first (Josh, 12/31/2026; "Every line in a video clip, not only the title", rules/headlines.md): write what each line means in your own plain words, as someone who doesn't train. FIX a line you had to read twice, one that doesn't name the thing it's about, or one that uses coaching shorthand or a figure of speech for what the body does ("chases the weight forward"). Do the same for the on screen lines of a reel.
+    f. First read test, every line and not only the first (Josh, 12/31/2026; "Every line on screen, not only the title", rules/headlines.md): write what each line means in your own plain words, as someone who doesn't train. FIX a line you had to read twice, one that doesn't name the thing it's about, or one that uses coaching shorthand or a figure of speech for what the body does ("chases the weight forward"). Story cards count in full, small body lines included ("aren't holding your ribs down" is a FIX). Do the same for the on screen lines of a reel.
 
 ## Step 3: fix and record
 

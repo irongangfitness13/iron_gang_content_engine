@@ -22,9 +22,9 @@ Josh, 12/30/2026, on the story card title "Does your hip drop on stairs after al
 - Use normal word order and keep the small words ("on the stairs", not "on stairs"). Say it out loud to a friend. If you'd never say it that way, rewrite it.
 - The retell test: someone who hasn't seen the video reads the title once and says what it means in their own words. If they'd need a second read, or could take it two ways, rewrite it. A joke, twist or callback goes only after the plain version already works.
 
-### Every line in a video clip, not only the title
+### Every line on screen, not only the title
 
-Josh, 12/31/2026, after two queued story clips needed new lines ("Reword both clips", "Swap the third line", "Add and merge the rule"). Applies to all on screen lines of a story clip or reel: problem, pain, disrupt and solution.
+Josh, 12/31/2026, after two queued story clips needed new lines ("Reword both clips", "Swap the third line", "Add and merge the rule"). Story cards added the same day, after the 12/29 free guide card ("it also needs to be reworded"). Applies to all on screen lines of a story clip, a reel and every story card (teaser, cue, myth, You Asked, guide and photo), body lines included: problem, pain, disrupt and solution. Fixed text (offer and weekly email stories) stays as written.
 
 - Name the thing. Say what gets thrown, lifted or felt. "It" may point to the line right before, only when there is one thing it could mean.
 - Say what the body does, in words people use for their own body. No coaching shorthand or figure of speech for a movement.
@@ -38,7 +38,9 @@ Josh, 12/31/2026, after two queued story clips needed new lines ("Reword both cl
 | "Have more presses never moved it to your chest?" | "Have you added more presses and still don't feel your chest?" |
 | "Your body probably chases the weight forward, so your shoulders take over." | "Your shoulders probably roll forward as you press, so they take over." |
 
-These show the direction. Don't paste them onto another clip. The lint can't catch a confusing line, so the reviewer does (rules/review.md item 14f).
+On a card (reworded for the 12/29 guide story): "Your abs probably aren't holding your ribs down, so your back does." is coaching shorthand, and the reader has to work out what the back does. "Your abs probably aren't helping enough, so your back works too hard." says it in plain words. A cue on a cue card follows this too: something the viewer can picture and try, in everyday words.
+
+These show the direction. Don't paste them onto another clip or card. The lint can't catch a confusing line, so the reviewer does (rules/review.md item 14f).
 
 ## Problem → Pain → Disrupt → Solution
 
