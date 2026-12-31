@@ -153,10 +153,10 @@ def lint_story(p, pid, text):
         n, cap = len(words(str(p.get(step) or ""))), 11 if step == "problem" else 14
         if n > cap and card != "talking":
             out.append(("BLOCK", pid, f"story line too long ({step}, {cap} words)", str(n)))
-    if card == "teaser" and flat(p.get("problem")):
+    if card in ("teaser", "myth") and flat(p.get("problem")):
         title = next((part for part in re.split(r"\s+/\s+|\n", text) if flat(p["problem"]) in flat(part)), "")
         if len(words(title)) > 8:
-            out.append(("WARN", pid, "long card title: is it one clear thought?", str(len(words(title)))))
+            out.append(("BLOCK", pid, "card title over 8 words: one clear thought", str(len(words(title)))))
     if len(words(text)) > 45:
         out.append(("BLOCK", pid, "story over 45 words in all", str(len(words(text)))))
     if "disrupt" in STORY_STEPS[card] and flat(p.get("disrupt")) and not HEDGE.search(str(p["disrupt"])):
@@ -278,7 +278,13 @@ def self_test():
         ({"id": "s6", "kind": "story", "card": "teaser", "shows": "A calf raise.", "problem": "Calf raises", "pain": "doing nothing for you?",
           "disrupt": "It's probably how your foot moves.", "text": "Calf raises doing nothing for you? / It's probably how your foot moves."}, set()),
         ({"id": "s12", "kind": "story", "card": "teaser", "shows": "A step.", "problem": "Does your hip drop on stairs", "pain": "after all those machine reps?",
-          "disrupt": "The seat probably holds you still.", "text": "Does your hip drop on stairs after all those machine reps? / The seat probably holds you still."}, {"long card title: is it one clear thought?"}),
+          "disrupt": "The seat probably holds you still.", "text": "Does your hip drop on stairs after all those machine reps? / The seat probably holds you still."}, {"card title over 8 words: one clear thought"}),
+        ({"id": "s14", "kind": "story", "card": "myth", "shows": "A damp shirt.", "problem": "Do you feel cheated when a workout leaves you barely sweating?", "pain": "Do you add cardio just to sweat more?",
+          "disrupt": "Sweat probably tells you how hot you got.", "solution": "Judge your workout by your lifts.",
+          "text": "Do you feel cheated when a workout leaves you barely sweating? / Do you add cardio just to sweat more? / Sweat probably tells you how hot you got. / Judge your workout by your lifts."}, {"card title over 8 words: one clear thought"}),
+        ({"id": "s15", "kind": "story", "card": "myth", "shows": "A damp shirt.", "problem": "Does a workout only count if you sweat?", "pain": "Do you add cardio just to sweat more?",
+          "disrupt": "Sweat probably tells you how hot you got.", "solution": "Judge your workout by your lifts.",
+          "text": "Does a workout only count if you sweat? / Do you add cardio just to sweat more? / Sweat probably tells you how hot you got. / Judge your workout by your lifts."}, set()),
         ({"id": "s13", "kind": "story", "card": "teaser", "shows": "A step.", "problem": "Does your hip drop on the stairs?", "pain": "Has the hip machine never fixed it?",
           "disrupt": "The seat probably holds you still, and the stairs don't.",
           "text": "Does your hip drop on the stairs? / Has the hip machine never fixed it? The seat probably holds you still, and the stairs don't."}, set()),

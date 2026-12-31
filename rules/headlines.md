@@ -18,6 +18,7 @@ Josh, 12/30/2026, on the story card title "Does your hip drop on stairs after al
 
 - One title, one thought. That title held two: the hip drops on the stairs, and the machine work didn't fix it. Split it: title "Does your hip drop on the stairs?", next line "Has the hip machine never fixed it?"
 - Name the thing. "Machine reps" doesn't say which machine; "the hip machine" does. No shorthand only someone in the video would get, and no "it" or "those" in a title.
+- Say the topic, not a feeling about it. Josh, 12/31/2026, on the myth card title "Do you feel cheated when a workout leaves you barely sweating?": "we should be seeking clarity over cleverness." The reader had to get through "cheated" before learning it was about sweat. Rewrite: "Does a workout only count if you sweat?" Teaser and myth card titles: 8 words at most (scripts/copy_lint.py blocks longer ones).
 - Use normal word order and keep the small words ("on the stairs", not "on stairs"). Say it out loud to a friend. If you'd never say it that way, rewrite it.
 - The retell test: someone who hasn't seen the video reads the title once and says what it means in their own words. If they'd need a second read, or could take it two ways, rewrite it. A joke, twist or callback goes only after the plain version already works.
 
@@ -91,7 +92,7 @@ Josh, 12/23/2026: "The wording was also confusing. Make the text overlays exceed
 
 - Applies to all on screen text: story cards (the body lines too, not only the title), story beats, reel overlays and covers.
 - One idea for the whole card or clip. The viewer gets it on the first read, with no caption and no earlier post.
-- 8 words or fewer per reel overlay or cover line. Stories: 11 words for the hook, 14 for each other line, 45 in all (scripts/copy_lint.py blocks longer ones).
+- 8 words or fewer per reel overlay or cover line. Stories: 11 words for the hook (8 for a teaser or myth card title), 14 for each other line, 45 in all (scripts/copy_lint.py blocks longer ones).
 - No double negatives, no "it does X but it doesn't Y", and no pronoun a viewer has to hunt for (in a story it may point to the line right before). A contrast inside the pain line is fine ("strong in the gym, but slow where it counts").
 - Exceptions, fair credit, the mechanism and the evidence go in the caption or a carousel. A story has no caption, so if the idea needs an exception explained, it is not a story. Make it a feed post or a carousel, and pick a simpler idea for the story.
 - Red flags and safety lines are never cut to save words. If one doesn't fit, the idea isn't a story.
