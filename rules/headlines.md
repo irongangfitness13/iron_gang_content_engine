@@ -5,7 +5,7 @@ Josh, 12/5/2026. Moved here from the two scheduled task prompts on 12/13/2026 so
 Josh's feedback: the first email subjects were weak, one didn't make sense, and some lead-up story titles were too complicated or too technical. Every title, subject and headline must be EXTREMELY simple and easy to understand.
 
 - Applies to: email subject lines and email headings, story cards and the story lines, reel title overlays and covers, carousel covers, trial reel on screen hooks, YouTube titles, and the first line of the Google Business post.
-- Plain words a tired client would use. No anatomy or coaching jargon in a headline (not "anterior", "lateral hip stability", "rib flare", "pressure management", "diaphragm"). Save the technical why for the body, caption or slide 3 onward.
+- Plain words a tired client would use. No anatomy or coaching jargon in a headline (not "anterior", "lateral hip stability", "rib flare", "pressure management", "diaphragm"). The why goes in the body, caption or slide 3 onward, in plain words too ("Clear and useful in all social copy" below).
 - One idea per headline. On screen: 3 to 8 words (story lines: see "Hooks and disrupts" for their lengths). Email subjects: under about 45 characters. YouTube titles: under about 60 characters, problem first.
 - Use Conor Harris' order, Problem → Pain → Disrupt → Solution (see "Problem → Pain → Disrupt → Solution" below). No piece skips a step.
 - Email subject lines, Alex Hormozi style: call out the problem or the person; one clear payoff or one curiosity gap; specific beats clever; contrast with what they've been told ("X won't fix it"); no puns, no inside jokes, no wordplay that needs a second read; it must make sense with zero context. Write 5 options, pick one, and list the other 4 in the summary to Josh. Run the pick through MailerLite validate_subject_lines when that tool is available.
@@ -41,6 +41,50 @@ Josh, 12/31/2026, after two queued story clips needed new lines ("Reword both cl
 On a card (reworded for the 12/29 guide story): "Your abs probably aren't holding your ribs down, so your back does." is coaching shorthand, and the reader has to work out what the back does. "Your abs probably aren't helping enough, so your back works too hard." says it in plain words. A cue on a cue card follows this too: something the viewer can picture and try, in everyday words.
 
 These show the direction. Don't paste them onto another clip or card. The lint can't catch a confusing line, so the reviewer does (rules/review.md item 14f).
+
+## Clear and useful in all social copy
+
+Josh, 12/31/2026: "Create a similar rule for all text used on any piece of social media content", then: "I want clarity over cleverness or technicality for any post. The 2 biggest things I want is clarity and usefulness for the copy being written. For captions, use short, email-style paragraphs to keep the ease of reading high. For carousel text, use to-the-point, shorter paragraphs that remove fluff".
+
+Covers every word the viewer reads or hears in a social post: titles, covers, overlays, stories, captions, carousel slides, YouTube titles and descriptions, Google Business posts, trial reels, reposts, fillers, scripts and voiceovers. It adds to "Clear before clever" and "Every line on screen, not only the title" above.
+
+Left as they are: column X CTAs, the offer line, "#ad" lines, exercise names, red flag and safety lines, quotes from Josh's own talking (never change what he said in a transcript), and emails, which follow their own rules.
+
+**Clear**
+- Every sentence passes the first read test: someone who doesn't train reads it once and can say what it means.
+- Everyday words win over technical ones, and the plain version wins over the clever one. A joke stays only when the point is just as clear without it.
+- When a post needs a technical word to teach the point, explain it in the same sentence ("your pelvis, the bowl of bone your hips attach to"). One such word per post. If the plain words do the job alone, drop it.
+- The sheet's cues and reasons are coaching notes. Keep their meaning, not their shorthand ("ribs flare", "QL", "anterior core", "stay stacked"). Plain can't change the coaching: if no plain version matches, leave the line out and list it under WORDING CHECKS.
+
+**Useful**
+- Before writing, finish this sentence in one line: "After this, the viewer can ___." Good endings: try something today, check something on themselves, stop doing something that isn't helping, or understand why their fix isn't working. If you can't finish it, pick another point.
+- The post itself delivers that, in enough detail to use. Never tease the answer and leave it out. (A teaser card points to its video, and a guide ask still gives one useful thing first.)
+- Specific beats general. "Slow the way down to three seconds" is useful. "Focus on form" isn't. The specifics come from Josh's documents (FEED WORDING SOURCES), never invented.
+- Cut test: take a sentence out. If the viewer loses nothing, leave it out.
+
+**Captions: short, email style paragraphs**
+- One or two short sentences per paragraph, 30 words at most, then a blank line. One thought per paragraph.
+- The hook is its own paragraph, and so is the CTA. The steps between them get a paragraph or two each.
+- Same on Instagram, Facebook and TikTok. YouTube descriptions and Google Business posts break the same way when they run past two sentences.
+- After scheduling, read one caption per platform back from Postiz and check that each paragraph is still its own <p> block.
+
+**Carousel slides: to the point**
+- One point per slide, said in the first sentence. One or two short paragraphs, 20 words at most each, 40 in all.
+- No warm up ("Let's talk about", "Here's the thing"), no repeating the slide before, no summary slide that only says it again.
+- Checks, cues, ladder and drill slides: one short full sentence per item. Red flag slides keep every flag.
+- Too long? Cut first. Split into two slides only when both halves are needed.
+
+Shape of a caption (the format, not lines to paste):
+
+> Does your low back ache after yard work?
+>
+> Do you stretch it every night and it still comes back?
+>
+> Your abs probably aren't helping enough, so your back works too hard.
+>
+> <one thing to try or check today, from Josh's documents>
+>
+> <column X CTA>
 
 ## Problem → Pain → Disrupt → Solution
 

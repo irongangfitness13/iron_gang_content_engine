@@ -18,7 +18,7 @@ If the Agent tool isn't available, do the checklist yourself as a separate pass:
 
 The checklist (each piece):
 1. Clear before clever (Josh, 12/30/2026; rules/headlines.md). Do this first, before reading the rest of the piece: read each title once and write what it means in your own plain words. FIX if you had to read it twice, if it could mean two things, if it holds two thoughts, or if it points at something it doesn't name ("machine reps"). Then the half asleep test: would someone scrolling with one thumb get it in one second and see their own problem?
-2. Plain words: no anatomy or coaching jargon in a headline or the first three spoken lines.
+2. Plain words everywhere: no anatomy or coaching jargon in a headline or the first three spoken lines, and none anywhere else unless the same sentence explains it (item 15).
 3. Full sentences: every line Josh says or posts has a subject and a verb. Labels (exercise names, card headers, end card) are exempt. (VOICE, rules/hard_rules.md)
 4. One idea per headline, and Problem → Pain → Disrupt → Solution in every piece (rules/headlines.md). FIX a one line headline with no felt problem in it (the pain may be the very next line, "Clear before clever"), and FIX a caption or script that skips a step or puts the hedge after the fix. The lint only sees that each step is there, so read the four steps it was given: FIX one whose words don't do that step's job ("Hooks and disrupts", rules/headlines.md), and FIX a feed caption or script filed under a kind that skips the steps.
 5. The disrupt carries exactly one hedge (probably, most likely, for most people). Safety lines, red flags and guardrails carry none.
@@ -38,7 +38,12 @@ The checklist (each piece):
     (A teaser has no solution line: the video holds it. On a talking clip, his spoken words can carry a step.)
     e. Read them out loud: do they sound like one short conversation about line 1?
     f. First read test, every line and not only the first (Josh, 12/31/2026; "Every line on screen, not only the title", rules/headlines.md): write what each line means in your own plain words, as someone who doesn't train. FIX a line you had to read twice, one that doesn't name the thing it's about, or one that uses coaching shorthand or a figure of speech for what the body does ("chases the weight forward"). Story cards count in full, small body lines included ("aren't holding your ribs down" is a FIX). Do the same for the on screen lines of a reel.
+15. Clear and useful, every social piece, the whole text (Josh, 12/31/2026; "Clear and useful in all social copy", rules/headlines.md). FIX if any answer is no:
+    a. Clear: could someone who doesn't train read each sentence once and say what it means? Quote the sentence that fails.
+    b. Useful: finish "After this, the viewer can ___" from the text alone. If you can't, or the ending is vague ("have better form"), it's a FIX.
+    c. No fluff: is there a sentence you could delete with nothing lost? Quote it.
+    d. Layout: captions in paragraphs of one or two short sentences with a blank line between them; slides with one point each, said first.
 
 ## Step 3: fix and record
 
-Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. Items 1 and 14 have no override: rewrite the piece until it passes, or leave the slot empty and say so. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.
+Fix every FIX, run the lint again, and only then schedule. If you disagree with a FIX, keep your version only when a rules file backs it, and name the rule in the summary. Items 1, 14 and 15 have no override: rewrite the piece until it passes, or leave the slot empty and say so. In the summary to Josh add one line per batch: "Review: N pieces, N fixed (lint N, reviewer N), N kept with reason." Keep review.json out of Dropbox and the repo.

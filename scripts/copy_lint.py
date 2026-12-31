@@ -11,7 +11,8 @@ Kinds:
   subject        email subject line
   youtube_title  YouTube title
   caption        Instagram or Facebook feed caption. Also needs "problem", "pain", "disrupt" and "solution",
-                 each in the exact words of "text", in that order
+                 each in the exact words of "text", in that order.
+                 Paragraphs of 30 words at most, with a blank line between them (same for TikTok)
   caption_tiktok TikTok feed caption (same four steps)
   description    YouTube description or trial reel caption (too short for the four steps; never a feed caption)
   slide          carousel slide body
@@ -80,6 +81,14 @@ OFFER_OK = {"say free guide, never plan or program", "paid offer named in a post
 OFFER_BAD = re.compile(r"\b(plans?|rebuild plans?|low back rebuild|shoulder rebuild|knee rebuild|book the consult|"
                        r"see if you'?re a fit|presale|discount|credited|spots? left)\b", I)
 PRICE = re.compile(r"\$\s?(\d+(?:,\d{3})*)")
+# Clear and useful in all social copy (Josh, 12/31/2026, rules/headlines.md)
+SHORTHAND = re.compile(r"\b(anterior|posterior|proximal|distal|rib flare|ribs? (flare[sd]?|flaring|down)|(hold|holds|holding|keep|keeps|keeping) your ribs down|"
+                       r"diaphragm|(internal|external)(ly)? rotat(e|es|ion)|femurs?|femoral|lumbar|thoracic|erectors?|QL|serratus|"
+                       r"scapulas?|scapular?|pronat(e|es|ion)|supinat(e|es|ion)|eccentric|concentric|isometric|hypertrophy|"
+                       r"propriocepti\w+|kinetic chain|(frontal|sagittal|transverse) plane|stay stacked|pressure management)\b", I)
+PARA_KINDS = {"caption", "caption_tiktok"}
+PARA_WORDS, SLIDE_WORDS = 30, 40
+
 KEYWORD = re.compile(r"\b(BACK|SHOULDER|KNEE)\b(?=.{0,40}\bguide\b)")
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿\U0001F000-\U0001F2FF]")
@@ -211,6 +220,16 @@ def lint(pieces, names=()):
                 n = len(words(sentence))
                 if n > 10:
                     out.append(("BLOCK", pid, "story card sentence over 10 words", str(n)))
+        if kind in POST_KINDS - {"label"}:
+            m = SHORTHAND.search(text)
+            if m:
+                out.append(("WARN", pid, "coaching term (say it plainly, or explain it in the same sentence)", m.group(0)))
+        if kind in PARA_KINDS and not offer:
+            for para in re.split(r"\n\s*\n", text):
+                if len(words(para)) > PARA_WORDS:
+                    out.append(("BLOCK", pid, "caption paragraph over 30 words (add a blank line)", str(len(words(para)))))
+        if kind == "slide" and len(words(text)) > SLIDE_WORDS:
+            out.append(("WARN", pid, "slide over 40 words (cut it, unless it lists red flags)", str(len(words(text)))))
         if kind == "subject" and len(text) > 45:
             out.append(("WARN", pid, "subject over about 45 characters", str(len(text))))
         if kind == "youtube_title" and len(text) > 60:
@@ -227,8 +246,8 @@ def lint(pieces, names=()):
 
 HIP = {"problem": "Does one hip drop when you climb the stairs?", "pain": "Does it still drop after all those reps on the hip machine?",
        "disrupt": "You probably don't need that machine.", "solution": "Train it standing up.",
-       "text": "Does one hip drop when you climb the stairs? Does it still drop after all those reps on the hip machine? "
-               "You probably don't need that machine. The seat holds you still, and the stairs don't. Train it standing up. "
+       "text": "Does one hip drop when you climb the stairs? Does it still drop after all those reps on the hip machine?\n\n"
+               "You probably don't need that machine. The seat holds you still, and the stairs don't.\n\nTrain it standing up.\n\n"
                "Send this to the friend who lives on the hip abduction machine"}
 
 
@@ -249,7 +268,7 @@ def self_test():
         ({"id": "m", "kind": "caption", "text": "Sam asked me this."}, {"client name in copy"}),
         ({"id": "o", "kind": "caption", "offer": True, "text": "Before I write you anything, I watch you move. The Foundation Build is a movement assessment and a custom four-week program. It's $400, one time, and I take six a month. Apply at irongangfit.com/apply. You'll hear back within two business days."}, set()),
         ({"id": "p", "kind": "caption", "text": "Before I write you anything, I watch you move. The Foundation Build is a movement assessment and a custom four-week program. It's $400, one time, and I take six a month. Apply at irongangfit.com/apply. You'll hear back within two business days."},
-         {"say free guide, never plan or program", "paid offer named in a post", "price or presale in a post"}),
+         {"say free guide, never plan or program", "paid offer named in a post", "price or presale in a post", "caption paragraph over 30 words (add a blank line)"}),
         ({"id": "q", "kind": "story_text", "offer": True, "text": "The Foundation Build is $350."}, {"only $400 is allowed in an offer spot"}),
         ({"id": "r", "kind": "email", "text": "Coaching is $50 a month."}, {"monthly price in public copy"}),
         ({"id": "s", "kind": "caption_tiktok", "text": "try this first #squat"}, {"hashtag where none belong"}),
@@ -309,6 +328,11 @@ def self_test():
         ({"id": "c8", "kind": "script", **HIP, "text": "# W06-Wed hip drop\n" + HIP["text"].replace("'", "\u2019")}, set()),
         ({"id": "c9", "kind": "description", "text": "Hip drops on the stairs? Train it standing up."}, set()),
         ({"id": "c10", "kind": "spoken_hook", "text": "Does your hip drop on the stairs?"}, set()),
+        ({"id": "p1", "kind": "caption", **HIP, "text": HIP["text"].replace("\n\n", " ")}, {"caption paragraph over 30 words (add a blank line)"}),
+        ({"id": "p2", "kind": "slide", "text": "Your ribs flare when you press."}, {"coaching term (say it plainly, or explain it in the same sentence)"}),
+        ({"id": "p3", "kind": "slide", "text": "word " * 41}, {"slide over 40 words (cut it, unless it lists red flags)"}),
+        ({"id": "p4", "kind": "label", "text": "Isometric Split Squat"}, set()),
+        ({"id": "p5", "kind": "slide", "text": "Slow the way down to three seconds."}, set()),
         ({"id": "s7", "kind": "story", "text": "HELLO"}, {"story needs a card type"}),
     ]
     bad = 0
