@@ -12,7 +12,7 @@ WHEN: before each batch goes out. A batch is one of: the week's feed posts and c
 
 ## Step 2: the reviewer (judgment)
 
-Spawn ONE fresh subagent (Agent tool, general purpose) for the batch. Give it only: the path to this file, the path to review.json, and the clone path so it can open rules/headlines.md, rules/story_text_formula.md, rules/hard_rules.md, rules/coaching_guardrails.md and rules/guides_and_ctas.md. Do not give it your reasoning, your drafts' history or why you wrote anything. Ask it to answer, for each piece, PASS or FIX with the checklist line it failed and a one sentence reason. It does not rewrite anything and it does not touch Postiz, Dropbox, MailerLite or the sheet.
+Spawn ONE fresh subagent (Agent tool, general purpose) for the batch (the viewer check in step 2b is a second one). Give it only: the path to this file, the path to review.json, and the clone path so it can open rules/headlines.md, rules/story_text_formula.md, rules/hard_rules.md, rules/coaching_guardrails.md and rules/guides_and_ctas.md. Do not give it your reasoning, your drafts' history or why you wrote anything. Ask it to answer, for each piece, PASS or FIX with the checklist line it failed and a one sentence reason. It does not rewrite anything and it does not touch Postiz, Dropbox, MailerLite or the sheet.
 
 If the Agent tool isn't available, do the checklist yourself as a separate pass: reread review.json from the file, not from memory, and answer the checklist for every piece before you fix anything.
 
@@ -43,6 +43,35 @@ The checklist (each piece):
     b. Useful: finish "After this, the viewer can ___" from the text alone. If you can't, or the ending is vague ("have better form"), it's a FIX.
     c. No fluff: is there a sentence you could delete with nothing lost? Quote it.
     d. Layout: captions in paragraphs of one or two short sentences with a blank line between them; slides with one point each, said first.
+
+## Step 2b: the viewer check (automatic, every social batch)
+
+(Josh, 12/31/2026: "How can I prompt this without having to send each piece of content to check and have it run automatically?" and "Add, merge and swap".)
+
+After step 2, spawn a SECOND fresh subagent. It reads as the viewer, not as a coach, so give it only the prompt below, rules/copy_examples.md and the copy itself: for each piece its id, whether it is "teach" (shows something to do or check) or "belief" (a myth or opinion), and the exact text in the order the viewer sees it. A carousel is one piece, with all its slides. A video is one piece: its on screen lines, script and caption together. Never give it the rules, the review.json steps, the source notes or your point.
+- Covers every feed post, carousel, story, trial reel, repost, filler and Google Business post. Skip emails, exercise demos and the exempt stories (offer, email, gear, RECURRING).
+- If the Agent tool isn't available, answer the questions yourself from the copy alone, as a separate pass, and say so in the summary.
+
+The prompt, word for word:
+
+> You're 45. You work a desk job, have two kids and train twice a week. You don't know any training terms. You're scrolling on your phone and you've never heard of this coach.
+>
+> Read each post once. Use only what it says. Don't fill gaps with what you know about training. First read the examples file to see what counts as clear here.
+>
+> For each post answer:
+> 1. In one sentence, what is this post telling you?
+> 2. A "teach" post: what exactly will you do or check differently today, and how? A "belief" post: what do you now think differently, and why? Quote the words that told you.
+> 3. Quote the most confusing sentence. Does it stop you from understanding the post, yes or no?
+> 4. Quote the sentence you'd cut first. Would you lose anything, yes or no?
+> 5. Would you save this or send it to a friend? Name the kind of friend and why. "It's good info" counts as a no.
+>
+> FAIL a post if you can't answer 2 with a quote, if 3 is a yes, or if 5 is a no. If you're unsure, FAIL it. A story card or clip is only a few lines: FAIL it on 2 only when it leaves you with nothing to do, check or think differently. A post that points to a video for the answer passes 2 when you know exactly what the video will tell you.
+
+Then, in the run:
+1. Compare answer 1 with the piece's real point (the "After this, the viewer can ___" line). A mismatch is a FAIL.
+2. Rewrite every FAIL and cut every sentence where 4 says nothing is lost (never a safety line, column X CTA, fixed text, or the only line that carries the problem, pain, disrupt or solution: rewrite that one instead). Run the lint and step 2 again on what changed, then a fresh viewer check on those pieces only.
+3. A piece that fails twice is not scheduled. A feed post, trial, repost or Google Business post stays a draft with Status "Needs Approval", under HELD POSTS at the top of the summary with the viewer's reason. A story slot stays empty, or takes the next unused clip if that one passes, and the summary says so. A manual story isn't given to Josh.
+4. Save it under VIEWER CHECK in the summary: "N pieces, N passed first time, N rewritten, N held". For the Sunday 1/3/2027 and Wednesday 1/6/2027 runs, also list each feed post with the viewer's answer to question 2, so Josh can see whether the check is too easy.
 
 ## Step 3: fix and record
 
