@@ -22,6 +22,24 @@ Josh, 12/30/2026, on the story card title "Does your hip drop on stairs after al
 - Use normal word order and keep the small words ("on the stairs", not "on stairs"). Say it out loud to a friend. If you'd never say it that way, rewrite it.
 - The retell test: someone who hasn't seen the video reads the title once and says what it means in their own words. If they'd need a second read, or could take it two ways, rewrite it. A joke, twist or callback goes only after the plain version already works.
 
+### Every line in a video clip, not only the title
+
+Josh, 12/31/2026, after two queued story clips needed new lines ("Reword both clips", "Swap the third line", "Add and merge the rule"). Applies to all on screen lines of a story clip or reel: problem, pain, disrupt and solution.
+
+- Name the thing. Say what gets thrown, lifted or felt. "It" may point to the line right before, only when there is one thing it could mean.
+- Say what the body does, in words people use for their own body. No coaching shorthand or figure of speech for a movement.
+- The first read test: someone who doesn't train reads the line once, after the lines before it, and can say what it means. If they'd have to work it out, rewrite it.
+- Plain can't change the coaching. If the plain version says something Josh's documents don't, keep looking for words that match, or ask him in the summary.
+
+| Unclear | Clear (approved by Josh) |
+|---|---|
+| "Does your throw barely make it across the yard anymore?" | "Can't throw a ball as far as you used to?" |
+| "Does chest day always end up in your shoulders?" | "Do you feel chest day mostly in your shoulders?" |
+| "Have more presses never moved it to your chest?" | "Have you added more presses and still don't feel your chest?" |
+| "Your body probably chases the weight forward, so your shoulders take over." | "Your shoulders probably roll forward as you press, so they take over." |
+
+These show the direction. Don't paste them onto another clip. The lint can't catch a confusing line, so the reviewer does (rules/review.md item 14f).
+
 ## Problem → Pain → Disrupt → Solution
 
 Josh, 12/25/2026, after the 12/25 calf raise post (hook "Are your feet working on calf raises?"): "super confusing (not in an intriguing way). It still doesn't hit the "Problem → Pain → Disrupt → Solution" structure I asked for". This replaces the old rule that let covers, story cards and subject lines skip steps.
